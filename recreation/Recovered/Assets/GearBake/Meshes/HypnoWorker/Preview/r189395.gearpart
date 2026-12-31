@@ -1,0 +1,1 @@
+{"source":"HypnoWorker","part":{"id":"r189395","offset":39074480,"length":130468,"mats":["resources.assets:989"]},"local":false,"floor":false,"basis":{"id":"r189395","n":2161,"native":18250254,"player":18332372,"fit":18263220},"tracks":[],"files":["Assets/StreamingAssets/HypnoWorker/Appearance/surface.rxb","Assets/StreamingAssets/HypnoWorker/meshes.rxb"],"fabric":"Outfit"}

@@ -1,0 +1,1 @@
+{"source":"NTRMaster","part":{"id":"r19065","offset":12866340,"length":1495064,"mats":["resources.assets:183","resources.assets:183"]},"local":true,"floor":false,"basis":{"id":"r19065","n":25927,"fit":-1,"native":-1,"player":1309800},"tracks":[],"files":["Assets/StreamingAssets/NTRMaster/Appearance/surface.rxb","Assets/StreamingAssets/NTRMaster/meshes.rxb"],"fabric":"Shirt"}

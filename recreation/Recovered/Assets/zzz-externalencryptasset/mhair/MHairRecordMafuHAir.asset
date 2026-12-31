@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b7c60e7a3d182fc26ccc44b37a833c6, type: 3}
+  m_Name: MHairRecordMafuHAir
+  m_EditorClassIdentifier:
+  Type: 9
+  <NameKey>k__BackingField: m_hair_mafu
+  <DescriptionKey>k__BackingField:
+  <Price>k__BackingField: 50
+  HairTextures:
+  - {fileID: 2800000, guid: bb2999cfd65f58d418b5533f074902d6, type: 3}
+  - {fileID: 2800000, guid: d095b573f2422a34a82456c2aea1f446, type: 3}
+  - {fileID: 2800000, guid: bd859b0cfd3b842479245e0707128125, type: 3}
+  - {fileID: 2800000, guid: 2729aeb01be99b34c990f0a2c6a73b27, type: 3}
+  - {fileID: 2800000, guid: ca446fc66ac4f0b44926924795b02055, type: 3}
+  - {fileID: 2800000, guid: cf880ac0c4d8df44ab6124b0aa7b2b0e, type: 3}
+  - {fileID: 2800000, guid: bab61b94af92e2c4797a0be35ccd9d9a, type: 3}
+  DefaultValue:
+    HairType: 0
+    TextureId: 5
+    R: 255
+    G: 255
+    B: 255
+    ShadeColor: 0
+  HatOffsetV: {x: 0, y: -0.024, z: -0.01}
+  HatOffsetR: {x: 0, y: 0, z: 0}
+  HatOffsetS: {x: 1, y: 1.12, z: 1.06}

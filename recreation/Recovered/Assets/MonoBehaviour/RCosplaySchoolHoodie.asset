@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1917b4b614546b91bbd85d495abd86, type: 3}
+  m_Name: RCosplaySchoolHoodie
+  m_EditorClassIdentifier:
+  Type: 19
+  SeriesNameKey: m_cosplay_category_hoodieset
+  PartsRecords:
+  - {fileID: 11400000, guid: 5e405ec9ab165bf4ab374c094293076f, type: 2}
+  - {fileID: 11400000, guid: b3212adb711b22243838bb6f0dfbff20, type: 2}
+  - {fileID: 11400000, guid: fd2682c3c6f44c143bd759c0d266f284, type: 2}
+  - {fileID: 11400000, guid: 1ba8330d2cd370e40b31d07c04715c37, type: 2}
+  - {fileID: 11400000, guid: 0780a4c5c264616419f4e4c423df4be2, type: 2}
+  - {fileID: 11400000, guid: 96f2063fb46c2f14d918878f4b5c6217, type: 2}
+  - {fileID: 11400000, guid: a0176ed47ec2e5c478b7d4e260f2823b, type: 2}
+  - {fileID: 11400000, guid: 58349c7346a6b174ab0f7e18d967ceba, type: 2}

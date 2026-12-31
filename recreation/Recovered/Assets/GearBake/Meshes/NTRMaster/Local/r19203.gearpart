@@ -1,0 +1,1 @@
+{"source":"NTRMaster","part":{"id":"r19203","offset":41653872,"length":797904,"mats":["resources.assets:334","resources.assets:334"]},"local":true,"floor":false,"basis":{"id":"r19203","n":12938,"fit":-1,"native":-1,"player":4356234},"tracks":[],"files":["Assets/StreamingAssets/NTRMaster/Appearance/surface.rxb","Assets/StreamingAssets/NTRMaster/meshes.rxb"],"fabric":"Coat"}

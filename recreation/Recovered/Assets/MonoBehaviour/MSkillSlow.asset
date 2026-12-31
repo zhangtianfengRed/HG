@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 413166430, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: MSkillSlow
+  m_EditorClassIdentifier:
+  records:
+  - {fileID: 11400000, guid: 18486ce270ab62142b5dae2f790497b5, type: 2}
+  - {fileID: 11400000, guid: 99aba721973dbe0499dcb04168ddd17d, type: 2}
+  - {fileID: 11400000, guid: 3b65ad14936798a4ba3d7d0716d94549, type: 2}
+  - {fileID: 11400000, guid: ddbaaa1d76f66fc4e8d283704a63eaaa, type: 2}
+  - {fileID: 11400000, guid: 112a999746dd3bb4d8441550c104d4e8, type: 2}
+  - {fileID: 11400000, guid: b2e108d4ce67bf147a060dafbf29af1d, type: 2}

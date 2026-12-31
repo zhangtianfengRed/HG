@@ -1,0 +1,1 @@
+{"source":"HypnoWorker","part":{"id":"r190069","offset":3710556,"length":123988,"mats":["resources.assets:3878"]},"local":true,"floor":false,"basis":{"id":"r190069","n":2119,"native":1827686,"player":1840400,"fit":-1},"tracks":[],"files":["Assets/StreamingAssets/HypnoWorker/Appearance/surface.rxb","Assets/StreamingAssets/HypnoWorker/meshes.rxb"],"hair":true,"headIndex":4}

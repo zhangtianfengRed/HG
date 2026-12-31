@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1917b4b614546b91bbd85d495abd86, type: 3}
+  m_Name: RCosplaySuccbussCosplay
+  m_EditorClassIdentifier:
+  Type: 10
+  SeriesNameKey: m_cosplay_category_succubus_cosplay
+  PartsRecords:
+  - {fileID: 11400000, guid: 0b18323bb6deef54e93fd856393f0392, type: 2}
+  - {fileID: 11400000, guid: 769b90047da15394192dec4c56f8f28b, type: 2}
+  - {fileID: 11400000, guid: 04a727d9ebf405b409493b7f10bf847f, type: 2}
+  - {fileID: 11400000, guid: a4d2e6a23c4c6e64dbc5edec999de61d, type: 2}
+  - {fileID: 11400000, guid: 91fa7c49316c3e1458852749224dc4f0, type: 2}
+  - {fileID: 11400000, guid: 01fdb06d21ac12040beca445e2a3ad35, type: 2}

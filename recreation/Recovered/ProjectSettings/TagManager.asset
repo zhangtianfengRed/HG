@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Road
+  - EncrypterCore
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - PlayerFace
+  - ColorOnlyVolume
+  - CameraVisible
+  - PostProcessVolume
+  - IgnoreSpotLight
+  - Npc
+  - NpcSightArea
+  - PlayerBlocker
+  - CollideOnlyPlayer
+  - NpcSightBlocker
+  - LensFlareBlocker
+  - Car
+  - ForeignObject
+  - Level
+  - ReceiveLight
+  - SpermBullet
+  - SpermCollider
+  - IgnoreSperm
+  - CensorFaceCamera
+  - IgnoreSpotLight
+  - XRayLevel
+  - IgnorePeeParticle
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

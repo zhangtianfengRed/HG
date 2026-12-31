@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 898110533, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: RDroneMissionMoveHandCuffKeyFindVibeCoatRandomStart
+  m_EditorClassIdentifier:
+  NameKey: m_drone_mission_final_title
+  MissionClassName: DroneMissionMoveClothesAndHandCuffKey
+  DescriptionKey: m_drone_mission_final_description
+  StartConditionDescriptionKey1: m_drone_mission_blind_condition1
+  StartConditionDescriptionKey2: m_drone_mission_coat_condition1
+  StartConditionDescriptionKey3: m_drone_mission_vibe_condition1
+  ClearConditionDescriptionKey: m_drone_mission_coat_goal
+  RewardRp: 800
+  ReleaseLevel: 1
+  FadePanelSecond: 3.5
+  IsPlayerRandomStart: 1
+  IsDisplayDirect: 0
+  IsVibe: 1
+  IsDropVibeRemocon: 1
+  GoalExternalMap: 0
+  StartExternalMap: 0

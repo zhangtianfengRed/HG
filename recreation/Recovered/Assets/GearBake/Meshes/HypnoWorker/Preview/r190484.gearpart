@@ -1,0 +1,1 @@
+{"source":"HypnoWorker","part":{"id":"r190484","offset":28764592,"length":561236,"mats":["resources.assets:361"]},"local":false,"floor":false,"basis":{"id":"r190484","n":9179,"native":12287398,"player":12636200,"fit":12342472},"tracks":[],"files":["Assets/StreamingAssets/HypnoWorker/Appearance/surface.rxb","Assets/StreamingAssets/HypnoWorker/meshes.rxb"],"fabric":"Coat"}

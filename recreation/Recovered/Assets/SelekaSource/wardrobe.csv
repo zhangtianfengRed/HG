@@ -1,0 +1,63 @@
+﻿category,id,zh,ja,en,price,Bareyasusa,MissionSatisfyBonus,DokiDokiBonus,NoisyLevel,Order,effectId,effect,key,source,objectOffset
+通用装备,0,围裙,前張り,Pasties,15,1.0,0.04,0.0,0.0,0.0,0,,master_acce_maebari,resources.assets#4848,52
+通用装备,1,无乳头,ニップレス,Nippless,15,2.0,0.03,0.0,0.0,1.0,0,,master_acce_nippless,resources.assets#4848,112
+通用装备,4,乳头转子,乳首ローター,Nipple vibrator,70,10.0,0.15,2.0,0.03,2.0,2,靠近的话可疑度就会上升,master_acce_tit_rotor,resources.assets#4848,172
+通用装备,35,腰带,ベルト,Belt,20,2.0,0.05,0.0,0.0,3.0,0,,master_acce_belt,resources.assets#4848,236
+通用装备,2,无插头,アナルプラグ,Butt plug,15,3.0,0.04,0.0,0.0,10.0,0,,master_acce_analplug,resources.assets#4848,292
+通用装备,3,尾巴插头,尻尾プラグ,Tail plug,60,10.0,0.1,0.0,0.0,11.0,0,,master_acce_tailplug,resources.assets#4848,352
+通用装备,10,安纳比斯,アナルビーズ,Anal beads,70,8.0,0.1,0.0,0.0,11.5,0,,master_acce_analbeads,resources.assets#4848,412
+通用装备,30,淫魔的尾巴,サキュバス尻尾,Succubus tail,80,5.0,0.1,0.0,0.0,11.6999998,0,,master_acce_succubus_tail,resources.assets#4848,476
+通用装备,7,无插头灯,アナルプラグライト,Light plug,100,20.0,0.15,0.0,0.0,12.0,0,,master_acce_analplug_light,resources.assets#4848,544
+通用装备,17,Vibe,バイブ,Dildo vibrator,80,10.0,0.2,0.0,0.06,20.0,2,靠近的话可疑度就会上升,master_acce_baibu,resources.assets#4848,612
+通用装备,5,裤子Vibe1,パンツバイブ1,Dildo panties 1,90,8.0,0.2,0.0,0.06,21.0,2,靠近的话可疑度就会上升,master_acce_pantsbaibu1,resources.assets#4848,672
+通用装备,6,裤子Vibe2,パンツバイブ2,Dildo panties 2,90,8.0,0.2,0.0,0.06,25.1499996,2,靠近的话可疑度就会上升,master_acce_pantsbaibu2,resources.assets#4848,736
+通用装备,20,内裤,パンツ,Underpants,15,0.0,0.03,0.0,0.0,30.0,0,,master_acce_pants,resources.assets#4848,800
+通用装备,36,迷你裙,ミニスカ,Short skirt,25,1.0,0.05,0.0,0.0,30.5,0,,master_acce_miniskirt,resources.assets#4848,860
+通用装备,32,固定电动机,固定電マ,Hitachi bondage,100,5.0,0.2,0.0,0.1,31.0,2,靠近的话可疑度就会上升,master_acce_demma,resources.assets#4848,924
+通用装备,11,已用完的避孕套,使用済みコンドーム,Used condom,20,3.0,0.02,0.0,0.0,32.0,0,,master_acce_contom,resources.assets#4848,984
+通用装备,16,吊袜带,ガーターベルト,Garter belt,15,1.0,0.03,0.0,0.0,33.0,0,,master_acce_gerter,resources.assets#4848,1044
+通用装备,9,女男共体,ふたなりちんぽ,Futanari dick,150,10.0,0.5,0.0,0.0,34.0,3,会一直维持露出前方的样子,master_acce_futanari,resources.assets#4848,1104
+袜类,100,无,なし,None,50,0.0,0.0,0.0,0.0,0.0,0,,master_acce_nothing,resources.assets#4848,1164
+袜类,101,丝袜,ストッキング,Stockings,15,0.0,0.0,0.0,0.0,1.0,0,,master_acce_standard,resources.assets#4848,1224
+袜类,102,丝袜,ニーソ,Knee high,15,0.0,0.0,0.0,0.0,2.0,0,,master_acce_niso,resources.assets#4848,1284
+袜类,103,条纹,しましま,Striped,15,0.0,0.0,0.0,0.0,3.0,0,,master_acce_border,resources.assets#4848,1340
+袜类,104,蕾丝,レース,Lace,15,0.0,0.0,0.0,0.0,4.0,0,,master_acce_race,resources.assets#4848,1400
+袜类,105,蕾丝（黑）,レース（暗）,Lace (dark),15,0.0,0.0,0.0,0.0,5.0,0,,master_acce_racedark,resources.assets#4848,1456
+袜类,106,网丝袜,あみあみ,Fishnet ,15,0.0,0.0,0.0,0.0,6.0,0,,master_acce_net,resources.assets#4848,1516
+袜类,107,网丝袜（细）,あみあみ細,Fishnet (thin),15,0.0,0.0,0.0,0.0,7.0,0,,master_acce_net_small,resources.assets#4848,1572
+袜类,108,网丝袜 （黑）,あみあみ（暗）,Fishnet (dark),15,0.0,0.0,0.0,0.0,8.0,0,,master_acce_net_dark,resources.assets#4848,1636
+袜类,109,网丝袜（黑，细）,あみあみ細（暗）,"Fishnet (thin, dark)",15,0.0,0.0,0.0,0.0,9.0,0,,master_acce_net_small_dark,resources.assets#4848,1696
+通用装备,19,动物耳朵,ケモ耳,Kemonomimi,15,2.0,0.02,0.0,0.0,60.0,0,,master_acce_animal_ear,resources.assets#4848,1764
+通用装备,28,角,角,Horn,15,3.0,0.03,0.0,0.0,61.0,0,,master_acce_horn,resources.assets#4848,1828
+通用装备,26,警察帽,警察帽,Police cap,25,3.0,0.05,0.0,0.0,62.0,0,,master_acce_police_cap,resources.assets#4848,1884
+通用装备,21,白色口罩,白マスク,White mask,15,0.0,0.01,0.0,0.0,70.0,0,,master_acce_mask_white,resources.assets#4848,1948
+通用装备,22,黑色口罩,黒マスク,Black mask,15,0.0,0.01,0.0,0.0,71.0,0,,master_acce_mask_black,resources.assets#4848,2012
+通用装备,23,黑色眼睛,黒メガネ,Black glasses,15,0.0,0.01,0.0,0.0,72.0,0,,master_acce_glass_black,resources.assets#4848,2076
+通用装备,24,红色眼镜,赤メガネ,Red glasses,15,0.0,0.01,0.0,0.0,73.0,0,,master_acce_glass_red,resources.assets#4848,2140
+通用装备,25,墨镜,サングラス,Sunglasses,20,5.0,0.01,0.02,0.0,74.0,0,,master_acce_sun_glass,resources.assets#4848,2204
+通用装备,14,眼罩,目隠し,Blindfold,100,10.0,0.2,0.0,0.0,75.0,0,,master_acce_eye_hider,resources.assets#4848,2268
+通用装备,13,口枷,口枷,Muzzle,80,10.0,0.1,0.0,0.0,76.0,0,,master_acce_mouse_hider,resources.assets#4848,2332
+通用装备,27,围巾,マフラー,Scarf hair,15,0.0,0.02,0.0,0.0,80.0,0,,master_acce_muffler,resources.assets#4848,2396
+通用装备,29,狗项链,首輪,Collar,30,3.0,0.05,0.0,0.0,81.0,0,,master_acce_kubiwa,resources.assets#4848,2456
+通用装备,31,领带,ネクタイ,Necktie,30,1.0,0.05,0.0,0.0,82.0,0,,master_acce_necktie,resources.assets#4848,2516
+通用装备,34,脖子项链,チョーカー,Choker,30,0.0,0.05,0.0,0.0,83.0,0,,master_acce_choker,resources.assets#4848,2576
+通用装备,12,手套,グローブ,Glove,30,0.0,0.05,0.0,0.0,89.0,0,,master_acce_glove,resources.assets#4848,2636
+通用装备,33,吊环,スリングショット,Sling,110,10.0,0.2,0.0,0.0,90.0,0,,master_acce_slingshot,resources.assets#4848,2696
+通用装备,37,围裙,エプロン,Apron,90,5.0,0.15,0.0,0.0,91.0,0,,master_acce_apron,resources.assets#4848,2760
+通用装备,18,公告板,看板,Signboard,60,20.0,0.2,0.0,0.0,91.5,0,,master_acce_kanban,resources.assets#4848,2820
+通用装备,15,龟甲捆绑,亀甲縛り,Bondage,150,15.0,0.3,0.0,0.0,92.0,0,,master_acce_nawa,resources.assets#4848,2880
+鞋类,39,高跟鞋,ヒール,High heels,50,0.0,0.0,0.0,0.0,100.0,0,,master_acce_heel,resources.assets#4848,2936
+鞋类,38,长筒靴,ブーツ,Boots,20,4.0,0.05,0.0,0.0,101.0,0,,master_acce_boots,resources.assets#4848,2992
+鞋类,8,光脚,裸足,Barefoot,250,0.0,0.0,0.0,0.0,102.0,4,听不见脚步声,master_acce_hadashi,resources.assets#4848,3052
+发型,0,短发,ショート,Short hair,20,,,,,,0,,master_hair_short,resources.assets#4852,48
+发型,1,短款鲍勃,ボブ,Short bob,20,,,,,,0,,master_hair_bob,resources.assets#4852,80
+发型,2,短发2,ウルフショート,Short hair 2,20,,,,,,0,,master_hair_wolf_short,resources.assets#4852,108
+发型,3,爆炸发型,マフラーヘア,Scarf hair,20,,,,,,0,,master_hair_mafu,resources.assets#4852,144
+发型,4,马尾,ストレートポニー,Ponytail,20,,,,,,0,,master_hair_straght_pony,resources.assets#4852,172
+发型,5,长发,ロングウェーブ,Long hair,20,,,,,,0,,master_hair_long_wave,resources.assets#4852,208
+发型,6,中短发,ミディアムウェーブ,Medium hair,20,,,,,,0,,master_hair_medium_wave,resources.assets#4852,244
+发型,7,马尾2,ウェーブポニー,Ponytail 2,20,,,,,,0,,master_hair_wave_pony,resources.assets#4852,280
+身体彩绘,0,无,なし,None,0,0.0,0.0,0.0,,,0,,master_paint_none,resources.assets#4850,52
+身体彩绘,1,淫纹,淫紋,Womb tattoo,150,0.0,0.2,0.0,,,0,,master_paint_inmon,resources.assets#4850,100
+身体彩绘,2,涂鸦,落書き,Scribbling,100,10.0,0.2,0.0,,,0,,master_paint_rakugaki,resources.assets#4850,148
+身体彩绘,3,衣服主体油漆,服ボディペイント,Body paint,500,0.0,0.0,0.0,,,1,"难以提高可疑度,但是秒内获得RP变为一半",master_paint_bodypaint,resources.assets#4850,200

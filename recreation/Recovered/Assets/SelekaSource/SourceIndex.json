@@ -1,0 +1,1975 @@
+{
+ "items": [
+  {
+   "name": "Suits_BlackShirt",
+   "group": "Prefab_SuitCharacter5",
+   "slot": 1,
+   "mesh": "Mesh/Suits_BlackShirt.asset",
+   "materials": [
+    "1b163649644f70742b342cb917178941"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5301",
+   "origin": "Suits_BlackShirt [sharedassets2.assets#449]"
+  },
+  {
+   "name": "School_Shoes",
+   "group": "Prefab_Character4",
+   "slot": 5,
+   "mesh": "Mesh/School_Shoes.asset",
+   "materials": [
+    "69573b2e9e339fd4880edd4efcae5d44"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5302",
+   "origin": "School_Shoes [sharedassets2.assets#514]"
+  },
+  {
+   "name": "Suits_Shoes",
+   "group": "Prefab_SuitCharacter4",
+   "slot": 5,
+   "mesh": "Mesh/Suits_Shoes.asset",
+   "materials": [
+    "69573b2e9e339fd4880edd4efcae5d44"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5303",
+   "origin": "Suits_Shoes [sharedassets2.assets#487]"
+  },
+  {
+   "name": "Base_Hair1",
+   "group": "Prefab_SuitCharacter3",
+   "slot": 6,
+   "mesh": "Mesh/Base_Hair1.asset",
+   "materials": [
+    "0de5999d9fd38e44ab64e96f96f20948"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5304",
+   "origin": "Base_Hair1 [sharedassets2.assets#494]"
+  },
+  {
+   "name": "Suits_Pants",
+   "group": "Prefab_SuitCharacter2",
+   "slot": 2,
+   "mesh": "Mesh/Suits_Pants.asset",
+   "materials": [
+    "1a3f9364b7aab7e46a21a654179ba40d"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5306",
+   "origin": "Suits_Pants [sharedassets2.assets#505]"
+  },
+  {
+   "name": "Suits_suit",
+   "group": "Prefab_SuitCharacter5",
+   "slot": 1,
+   "mesh": "Mesh/Suits_suit.asset",
+   "materials": [
+    "649fcda906b20084aaddf084da72c64f"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5307",
+   "origin": "Suits_suit [sharedassets2.assets#501]"
+  },
+  {
+   "name": "School_SUIT_A",
+   "group": "Prefab_Character4",
+   "slot": 0,
+   "mesh": "Mesh/School_SUIT_A.asset",
+   "materials": [
+    "81d67ff2cbb10944bbb91b0984a36913",
+    "1a3f9364b7aab7e46a21a654179ba40d"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5308",
+   "origin": "School_SUIT_A [sharedassets2.assets#516]"
+  },
+  {
+   "name": "Suits_shirt",
+   "group": "Prefab_SuitCharacter4",
+   "slot": 1,
+   "mesh": "Mesh/Suits_shirt.asset",
+   "materials": [
+    "c821a4af52e493943b3c85bda3722081"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5309",
+   "origin": "Suits_shirt [sharedassets2.assets#495]"
+  },
+  {
+   "name": "School_SUIT_A",
+   "group": "Prefab_Character1",
+   "slot": 0,
+   "mesh": "Mesh/School_SUIT_A.asset",
+   "materials": [
+    "81d67ff2cbb10944bbb91b0984a36913",
+    "c3690a952ef0fa142b9635fc2e5bdbf4"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5311",
+   "origin": "School_SUIT_A [sharedassets2.assets#516]"
+  },
+  {
+   "name": "Base_Hair1",
+   "group": "Prefab_Character5",
+   "slot": 6,
+   "mesh": "Mesh/Base_Hair1.asset",
+   "materials": [
+    "d67ebf3d879d7354d8f9ff18f028f074"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5315",
+   "origin": "Base_Hair1 [sharedassets2.assets#494]"
+  },
+  {
+   "name": "Suits_Shoes",
+   "group": "Prefab_SuitCharacter6",
+   "slot": 5,
+   "mesh": "Mesh/Suits_Shoes.asset",
+   "materials": [
+    "9e7c337f714b34743959f81b6d0e78a4"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5318",
+   "origin": "Suits_Shoes [sharedassets2.assets#487]"
+  },
+  {
+   "name": "Base_Hair1",
+   "group": "Prefab_Character4",
+   "slot": 6,
+   "mesh": "Mesh/Base_Hair1.asset",
+   "materials": [
+    "fa6afc0940f8f9e4ca5df2a69c9ac853"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5320",
+   "origin": "Base_Hair1 [sharedassets2.assets#494]"
+  },
+  {
+   "name": "Base_Hair2",
+   "group": "Prefab_Character2",
+   "slot": 6,
+   "mesh": "Mesh/Base_Hair2.asset",
+   "materials": [
+    "0de5999d9fd38e44ab64e96f96f20948"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5326",
+   "origin": "Base_Hair2 [sharedassets2.assets#508]"
+  },
+  {
+   "name": "Suits_ShirtAndJacket",
+   "group": "Prefab_SuitCharacter1",
+   "slot": 1,
+   "mesh": "Mesh/Suits_ShirtAndJacket.asset",
+   "materials": [
+    "c821a4af52e493943b3c85bda3722081",
+    "649fcda906b20084aaddf084da72c64f"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5328",
+   "origin": "Suits_ShirtAndJacket [sharedassets2.assets#478]"
+  },
+  {
+   "name": "Suits_Pants",
+   "group": "Prefab_SuitCharacter4",
+   "slot": 2,
+   "mesh": "Mesh/Suits_Pants.asset",
+   "materials": [
+    "c3690a952ef0fa142b9635fc2e5bdbf4"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5331",
+   "origin": "Suits_Pants [sharedassets2.assets#505]"
+  },
+  {
+   "name": "Suits_suit",
+   "group": "Prefab_SuitCharacter6",
+   "slot": 1,
+   "mesh": "Mesh/Suits_suit.asset",
+   "materials": [
+    "2cf40c211fc25474bb77f784e3ff2d57"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5339",
+   "origin": "Suits_suit [sharedassets2.assets#501]"
+  },
+  {
+   "name": "School_SUIT_C",
+   "group": "Prefab_Character6",
+   "slot": 0,
+   "mesh": "Mesh/School_SUIT_C.asset",
+   "materials": [
+    "89821dcf9e966a14391775a468c63c6f",
+    "1a3f9364b7aab7e46a21a654179ba40d"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5340",
+   "origin": "School_SUIT_C [sharedassets2.assets#518]"
+  },
+  {
+   "name": "School_SUIT_B",
+   "group": "Prefab_Character5",
+   "slot": 0,
+   "mesh": "Mesh/School_SUIT_B.asset",
+   "materials": [
+    "ed45857e08a03eb4facaa03dfbd824e7",
+    "1a3f9364b7aab7e46a21a654179ba40d"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5343",
+   "origin": "School_SUIT_B [sharedassets2.assets#515]"
+  },
+  {
+   "name": "Suits_ShirtAndJacket",
+   "group": "Prefab_SuitCharacter5",
+   "slot": 1,
+   "mesh": "Mesh/Suits_ShirtAndJacket.asset",
+   "materials": [
+    "c821a4af52e493943b3c85bda3722081",
+    "2cf40c211fc25474bb77f784e3ff2d57"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5344",
+   "origin": "Suits_ShirtAndJacket [sharedassets2.assets#478]"
+  },
+  {
+   "name": "School_SUIT_B",
+   "group": "Prefab_Character2",
+   "slot": 0,
+   "mesh": "Mesh/School_SUIT_B.asset",
+   "materials": [
+    "ed45857e08a03eb4facaa03dfbd824e7",
+    "c3690a952ef0fa142b9635fc2e5bdbf4"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5348",
+   "origin": "School_SUIT_B [sharedassets2.assets#515]"
+  },
+  {
+   "name": "Base_Hair2",
+   "group": "Prefab_SuitCharacter6",
+   "slot": 6,
+   "mesh": "Mesh/Base_Hair2.asset",
+   "materials": [
+    "9a263dbf74fc11d4aba7f07709780b44"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5350",
+   "origin": "Base_Hair2 [sharedassets2.assets#508]"
+  },
+  {
+   "name": "School_SUIT_C",
+   "group": "Prefab_Character3",
+   "slot": 0,
+   "mesh": "Mesh/School_SUIT_C.asset",
+   "materials": [
+    "89821dcf9e966a14391775a468c63c6f",
+    "c3690a952ef0fa142b9635fc2e5bdbf4"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 31,
+   "source": "sharedassets2.assets#5369",
+   "origin": "School_SUIT_C [sharedassets2.assets#518]"
+  },
+  {
+   "name": "Hair1",
+   "group": "Casual8",
+   "slot": 6,
+   "mesh": "Mesh/Hair1.asset",
+   "materials": [
+    "28e4678518f19664996fc411e6d728f8"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5373",
+   "origin": "Hair1 [sharedassets2.assets#481]"
+  },
+  {
+   "name": "Casual10_Hat",
+   "group": "Casual10",
+   "slot": 7,
+   "mesh": "Mesh/Casual10_Hat.asset",
+   "materials": [
+    "bc4fe0835396e8b448144c79d25cb3ab"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5374",
+   "origin": "Casual10_Hat [sharedassets2.assets#451]"
+  },
+  {
+   "name": "Casual10",
+   "group": "Casual10",
+   "slot": 0,
+   "mesh": "Mesh/Casual10.asset",
+   "materials": [
+    "bc4fe0835396e8b448144c79d25cb3ab"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5376",
+   "origin": "Casual10 [sharedassets2.assets#479]"
+  },
+  {
+   "name": "Casual9",
+   "group": "Casual9",
+   "slot": 0,
+   "mesh": "Mesh/Casual9.asset",
+   "materials": [
+    "673e06cacfdc8664d92140b5e4a978b6"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5378",
+   "origin": "Casual9 [sharedassets2.assets#470]"
+  },
+  {
+   "name": "Hair4",
+   "group": "Nurse",
+   "slot": 6,
+   "mesh": "Mesh/Hair4.asset",
+   "materials": [
+    "28e4678518f19664996fc411e6d728f8"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5379",
+   "origin": "Hair4 [sharedassets2.assets#506]"
+  },
+  {
+   "name": "NurseHat",
+   "group": "Nurse",
+   "slot": 7,
+   "mesh": "Mesh/NurseHat.asset",
+   "materials": [
+    "3460145a60fd5fc43a8146a729ff247c"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5380",
+   "origin": "NurseHat [sharedassets2.assets#484]"
+  },
+  {
+   "name": "NurseOutfit",
+   "group": "Nurse",
+   "slot": 0,
+   "mesh": "Mesh/NurseOutfit.asset",
+   "materials": [
+    "3460145a60fd5fc43a8146a729ff247c"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5381",
+   "origin": "NurseOutfit [sharedassets2.assets#492]"
+  },
+  {
+   "name": "Nurse_Mask",
+   "group": "Nurse",
+   "slot": 7,
+   "mesh": "Mesh/Nurse_Mask.asset",
+   "materials": [
+    "81ff326f449c0884b9df192c1b94b759"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5384",
+   "origin": "Nurse_Mask [sharedassets2.assets#441]"
+  },
+  {
+   "name": "NurseDoctor",
+   "group": "Nurse",
+   "slot": 0,
+   "mesh": "Mesh/NurseDoctor.asset",
+   "materials": [
+    "bea6ce1996473244c9e6ed4e8e0e3326"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5385",
+   "origin": "NurseDoctor [sharedassets2.assets#458]"
+  },
+  {
+   "name": "Casual4",
+   "group": "Casual4",
+   "slot": 0,
+   "mesh": "Mesh/Casual4.asset",
+   "materials": [
+    "b49e973e9be3efd4ab2abd703211727a"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5387",
+   "origin": "Casual4 [sharedassets2.assets#460]"
+  },
+  {
+   "name": "Hair6Hat",
+   "group": "Casual10",
+   "slot": 6,
+   "mesh": "Mesh/Hair6Hat.asset",
+   "materials": [
+    "b58c34b8abf790e4dae31e27a1ffd546"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5388",
+   "origin": "Hair6Hat [sharedassets2.assets#517]"
+  },
+  {
+   "name": "Casual8",
+   "group": "Casual8",
+   "slot": 0,
+   "mesh": "Mesh/Casual8.asset",
+   "materials": [
+    "4c19c9e7ec34b4c4998390a84e596878"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5389",
+   "origin": "Casual8 [sharedassets2.assets#461]"
+  },
+  {
+   "name": "Casual2",
+   "group": "Casual2",
+   "slot": 0,
+   "mesh": "Mesh/Casual2.asset",
+   "materials": [
+    "a43b53c7855fa3148b653a01a0c69da1"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5392",
+   "origin": "Casual2 [sharedassets2.assets#462]"
+  },
+  {
+   "name": "School_shirt",
+   "group": "SchoolGirl3",
+   "slot": 1,
+   "mesh": "Mesh/School_shirt.asset",
+   "materials": [
+    "127cf5a2ffa29ae4cbc052aeed9a73cb",
+    "320136b823d9fe54faed1821b0c7567c",
+    "f6076dc3214699341858a01d4653da42",
+    "f6076dc3214699341858a01d4653da42"
+   ],
+   "keep": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5394",
+   "origin": "School_shirt [sharedassets2.assets#498]"
+  },
+  {
+   "name": "SchoolShirt2",
+   "group": "SchoolGirl3",
+   "slot": 1,
+   "mesh": "Mesh/SchoolShirt2.asset",
+   "materials": [
+    "b76c80a387f29cd409374f1f6ea84f23",
+    "0a697a751979aa6469f3e06445336b1d",
+    "804afc497a66a4d41908876b9891f54d",
+    "097bf3ed9ea19e54a985b115e4905fd8"
+   ],
+   "keep": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5396",
+   "origin": "SchoolShirt2 [sharedassets2.assets#491]"
+  },
+  {
+   "name": "School_Skirt",
+   "group": "SchoolGirl3",
+   "slot": 2,
+   "mesh": "Mesh/School_Skirt.asset",
+   "materials": [
+    "f6076dc3214699341858a01d4653da42"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5397",
+   "origin": "School_Skirt [sharedassets2.assets#503]"
+  },
+  {
+   "name": "SchoolSkirt2",
+   "group": "SchoolGirl3",
+   "slot": 2,
+   "mesh": "Mesh/SchoolSkirt2.asset",
+   "materials": [
+    "043bbd666443fa449ac82f532d8d52eb",
+    "043bbd666443fa449ac82f532d8d52eb"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5398",
+   "origin": "SchoolSkirt2 [sharedassets2.assets#483]"
+  },
+  {
+   "name": "SchoolShoes",
+   "group": "SchoolGirl3",
+   "slot": 5,
+   "mesh": "Mesh/SchoolShoes.asset",
+   "materials": [
+    "ffc92d04ba7c7dc469a22a5f11ee9162",
+    "f2f9de4f69ffb5242a0c86627eac45a0"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5399",
+   "origin": "SchoolShoes [sharedassets2.assets#474]"
+  },
+  {
+   "name": "School_PEShirt",
+   "group": "SchoolGirl3",
+   "slot": 1,
+   "mesh": "Mesh/School_PEShirt.asset",
+   "materials": [
+    "0a697a751979aa6469f3e06445336b1d",
+    "f6076dc3214699341858a01d4653da42"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5401",
+   "origin": "School_PEShirt [sharedassets2.assets#507]"
+  },
+  {
+   "name": "MaidDress1",
+   "group": "Maid1",
+   "slot": 0,
+   "mesh": "Mesh/MaidDress1.asset",
+   "materials": [
+    "c5fe448751ba57f4e9b7828643af94c2"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5404",
+   "origin": "MaidDress1 [sharedassets2.assets#477]"
+  },
+  {
+   "name": "MaidDress2",
+   "group": "Maid1",
+   "slot": 0,
+   "mesh": "Mesh/MaidDress2.asset",
+   "materials": [
+    "91648b302570bbd408dab6a221db6137"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5405",
+   "origin": "MaidDress2 [sharedassets2.assets#486]"
+  },
+  {
+   "name": "Hair2",
+   "group": "Maid2",
+   "slot": 6,
+   "mesh": "Mesh/Hair2.asset",
+   "materials": [
+    "28e4678518f19664996fc411e6d728f8"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5406",
+   "origin": "Hair2 [sharedassets2.assets#471]"
+  },
+  {
+   "name": "Hair3",
+   "group": "Casual4",
+   "slot": 6,
+   "mesh": "Mesh/Hair3.asset",
+   "materials": [
+    "28e4678518f19664996fc411e6d728f8"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5407",
+   "origin": "Hair3 [sharedassets2.assets#489]"
+  },
+  {
+   "name": "Hair2",
+   "group": "Casual2",
+   "slot": 6,
+   "mesh": "Mesh/Hair2.asset",
+   "materials": [
+    "57beb5517f2f08947a90a584ff7c53b7"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5408",
+   "origin": "Hair2 [sharedassets2.assets#471]"
+  },
+  {
+   "name": "Hair3",
+   "group": "Casual9",
+   "slot": 6,
+   "mesh": "Mesh/Hair3.asset",
+   "materials": [
+    "57beb5517f2f08947a90a584ff7c53b7"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5409",
+   "origin": "Hair3 [sharedassets2.assets#489]"
+  },
+  {
+   "name": "Hair5",
+   "group": "Casual6",
+   "slot": 6,
+   "mesh": "Mesh/Hair5.asset",
+   "materials": [
+    "28e4678518f19664996fc411e6d728f8"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5410",
+   "origin": "Hair5 [sharedassets2.assets#510]"
+  },
+  {
+   "name": "GothBodySkirt",
+   "group": "Goth3",
+   "slot": 2,
+   "mesh": "Mesh/GothBodySkirt.asset",
+   "materials": [
+    "3c00221f2fc4c34468d4819cc55da7df"
+   ],
+   "keep": [
+    1
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5420",
+   "origin": "GothBodySkirt [sharedassets2.assets#459]"
+  },
+  {
+   "name": "GothShoes",
+   "group": "Goth3",
+   "slot": 5,
+   "mesh": "Mesh/GothShoes.asset",
+   "materials": [
+    "0236d933e781a0e4d9cb24590e004bf0",
+    "0236d933e781a0e4d9cb24590e004bf0"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5422",
+   "origin": "GothShoes [sharedassets2.assets#504]"
+  },
+  {
+   "name": "GothBodyTankTop",
+   "group": "Goth3",
+   "slot": 1,
+   "mesh": "Mesh/GothBodyTankTop.asset",
+   "materials": [
+    "7f8873416fb0b344887b419f0b63bcb3"
+   ],
+   "keep": [
+    10
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5423",
+   "origin": "GothBodyTankTop [sharedassets2.assets#476]"
+  },
+  {
+   "name": "GothDress",
+   "group": "Goth3",
+   "slot": 0,
+   "mesh": "Mesh/GothDress.asset",
+   "materials": [
+    "e95fe2baa2c01c447a19233895edad69"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5425",
+   "origin": "GothDress [sharedassets2.assets#493]"
+  },
+  {
+   "name": "Base_underwear",
+   "group": "Goth3",
+   "slot": 8,
+   "mesh": "Mesh/Base_underwear.asset",
+   "materials": [
+    "05dbee2076694b649b4db47abeb266f2"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5426",
+   "origin": "Base_underwear [sharedassets2.assets#513]"
+  },
+  {
+   "name": "GothBodyShirt",
+   "group": "Goth3",
+   "slot": 1,
+   "mesh": "Mesh/GothBodyShirt.asset",
+   "materials": [
+    "b12d4fe50d9fb384391aa653f7bc45c0"
+   ],
+   "keep": [
+    10
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5427",
+   "origin": "GothBodyShirt [sharedassets2.assets#485]"
+  },
+  {
+   "name": "Casual6",
+   "group": "Casual6",
+   "slot": 0,
+   "mesh": "Mesh/Casual6.asset",
+   "materials": [
+    "15a6a9b6f4ed48c4a808ca8edfc7a5eb"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5432",
+   "origin": "Casual6 [sharedassets2.assets#467]"
+  },
+  {
+   "name": "dancer_headset",
+   "group": "Dancer2",
+   "slot": 7,
+   "mesh": "Mesh/dancer_headset.asset",
+   "materials": [
+    "d1492ea7c9e54f243bae29ad978b8fd1"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5434",
+   "origin": "dancer_headset [sharedassets2.assets#497]"
+  },
+  {
+   "name": "dancer_2",
+   "group": "Dancer2",
+   "slot": 0,
+   "mesh": "Mesh/dancer_2.asset",
+   "materials": [
+    "a9ca0e9f574238448b03adf9d180f4de"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5435",
+   "origin": "dancer_2 [sharedassets2.assets#482]"
+  },
+  {
+   "name": "dancer_1",
+   "group": "Dancer2",
+   "slot": 0,
+   "mesh": "Mesh/dancer_1.asset",
+   "materials": [
+    "997d3eeaa765caf4ab0c85e82268a295"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5437",
+   "origin": "dancer_1 [sharedassets2.assets#454]"
+  },
+  {
+   "name": "Casual7",
+   "group": "Casual7",
+   "slot": 0,
+   "mesh": "Mesh/Casual7.asset",
+   "materials": [
+    "a0e4fba3dc3ff2c46a273a301fcd1ed3"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5440",
+   "origin": "Casual7 [sharedassets2.assets#440]"
+  },
+  {
+   "name": "Hair4",
+   "group": "Casual5",
+   "slot": 6,
+   "mesh": "Mesh/Hair4.asset",
+   "materials": [
+    "57beb5517f2f08947a90a584ff7c53b7"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5442",
+   "origin": "Hair4 [sharedassets2.assets#506]"
+  },
+  {
+   "name": "Casual5",
+   "group": "Casual5",
+   "slot": 0,
+   "mesh": "Mesh/Casual5.asset",
+   "materials": [
+    "437dc280ed97c034aa823fcf4b869ec2"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5443",
+   "origin": "Casual5 [sharedassets2.assets#455]"
+  },
+  {
+   "name": "Casual1",
+   "group": "Casual1",
+   "slot": 0,
+   "mesh": "Mesh/Casual1.asset",
+   "materials": [
+    "1793dc277567d8b45b05b5103f4af403"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5446",
+   "origin": "Casual1 [sharedassets2.assets#446]"
+  },
+  {
+   "name": "Casual3",
+   "group": "Casual3",
+   "slot": 0,
+   "mesh": "Mesh/Casual3.asset",
+   "materials": [
+    "4e3be68a9003f85429ad76a1c847c9de"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5449",
+   "origin": "Casual3 [sharedassets2.assets#448]"
+  },
+  {
+   "name": "Hair1",
+   "group": "Casual3",
+   "slot": 6,
+   "mesh": "Mesh/Hair1.asset",
+   "materials": [
+    "b58c34b8abf790e4dae31e27a1ffd546"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5450",
+   "origin": "Hair1 [sharedassets2.assets#481]"
+  },
+  {
+   "name": "Police_1",
+   "group": "Police2",
+   "slot": 0,
+   "mesh": "Mesh/Police_1.asset",
+   "materials": [
+    "aadf6ac11c989e94d84407b381bbfd97"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5452",
+   "origin": "Police_1 [sharedassets2.assets#469]"
+  },
+  {
+   "name": "Police_2",
+   "group": "Police2",
+   "slot": 0,
+   "mesh": "Mesh/Police_2.asset",
+   "materials": [
+    "7a7cd7b690830e24ab859375ff9f7829"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5454",
+   "origin": "Police_2 [sharedassets2.assets#452]"
+  },
+  {
+   "name": "Police_Hat1",
+   "group": "Police2",
+   "slot": 7,
+   "mesh": "Mesh/Police_Hat1.asset",
+   "materials": [
+    "7a7cd7b690830e24ab859375ff9f7829"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5456",
+   "origin": "Police_Hat1 [sharedassets2.assets#488]"
+  },
+  {
+   "name": "Police_Hat2",
+   "group": "Police2",
+   "slot": 7,
+   "mesh": "Mesh/Police_Hat2.asset",
+   "materials": [
+    "aadf6ac11c989e94d84407b381bbfd97"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5457",
+   "origin": "Police_Hat2 [sharedassets2.assets#480]"
+  },
+  {
+   "name": "Police_2",
+   "group": "Police1",
+   "slot": 0,
+   "mesh": "Mesh/Police_2.asset",
+   "materials": [
+    "ba1f1bdc54100fc4e87bd94b793c70a2"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5459",
+   "origin": "Police_2 [sharedassets2.assets#452]"
+  },
+  {
+   "name": "Police_Hat1",
+   "group": "Police1",
+   "slot": 7,
+   "mesh": "Mesh/Police_Hat1.asset",
+   "materials": [
+    "aadf6ac11c989e94d84407b381bbfd97"
+   ],
+   "keep": [
+    0
+   ],
+   "bones": 38,
+   "source": "sharedassets2.assets#5463",
+   "origin": "Police_Hat1 [sharedassets2.assets#488]"
+  },
+  {
+   "name": "SchoolShirt2",
+   "group": "SchoolGirl3",
+   "slot": 1,
+   "mesh": "Mesh/SchoolShirt2.asset",
+   "materials": [
+    "0a697a751979aa6469f3e06445336b1d",
+    "0a697a751979aa6469f3e06445336b1d",
+    "804afc497a66a4d41908876b9891f54d",
+    "097bf3ed9ea19e54a985b115e4905fd8"
+   ],
+   "keep": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "bones": 38,
+   "source": "level5#31717",
+   "origin": "SchoolShirt2 [sharedassets2.assets#491]"
+  },
+  {
+   "name": "School_shirt",
+   "group": "SchoolGirl3",
+   "slot": 1,
+   "mesh": "Mesh/School_shirt.asset",
+   "materials": [
+    "127cf5a2ffa29ae4cbc052aeed9a73cb",
+    "0a697a751979aa6469f3e06445336b1d",
+    "f6076dc3214699341858a01d4653da42",
+    "f6076dc3214699341858a01d4653da42"
+   ],
+   "keep": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "bones": 38,
+   "source": "level5#31719",
+   "origin": "School_shirt [sharedassets2.assets#498]"
+  },
+  {
+   "name": "SchoolSkirt2",
+   "group": "SchoolGirl2",
+   "slot": 2,
+   "mesh": "Mesh/SchoolSkirt2.asset",
+   "materials": [
+    "0a697a751979aa6469f3e06445336b1d",
+    "0a697a751979aa6469f3e06445336b1d"
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "bones": 38,
+   "source": "level5#31806",
+   "origin": "SchoolSkirt2 [sharedassets2.assets#483]"
+  },
+  {
+   "name": "School_shirt",
+   "group": "SchoolGirl2",
+   "slot": 1,
+   "mesh": "Mesh/School_shirt.asset",
+   "materials": [
+    "127cf5a2ffa29ae4cbc052aeed9a73cb",
+    "5872360d2c1a52246903dc1bad90b150",
+    "f6076dc3214699341858a01d4653da42",
+    "f6076dc3214699341858a01d4653da42"
+   ],
+   "keep": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "bones": 38,
+   "source": "level5#31810",
+   "origin": "School_shirt [sharedassets2.assets#498]"
+  }
+ ],
+ "materials": [
+  {
+   "id": "1b163649644f70742b342cb917178941",
+   "name": "shirt blcak",
+   "tex": "Textures/shirt blcak.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\shirt blcak.mat"
+  },
+  {
+   "id": "69573b2e9e339fd4880edd4efcae5d44",
+   "name": "shoes",
+   "tex": "Textures/shoes.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\shoes.mat"
+  },
+  {
+   "id": "0de5999d9fd38e44ab64e96f96f20948",
+   "name": "Hair1",
+   "tex": "Textures/Image_22.png",
+   "color": [
+    0.16037735,
+    0.16037735,
+    0.16037735,
+    1.0
+   ],
+   "source": "Material\\Hair1.mat"
+  },
+  {
+   "id": "1a3f9364b7aab7e46a21a654179ba40d",
+   "name": "Pants",
+   "tex": "Textures/Pants.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Pants.mat"
+  },
+  {
+   "id": "649fcda906b20084aaddf084da72c64f",
+   "name": "suit",
+   "tex": "Textures/suit.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\suit.mat"
+  },
+  {
+   "id": "81d67ff2cbb10944bbb91b0984a36913",
+   "name": "suitA",
+   "tex": "Textures/SUIT_A.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\suitA.mat"
+  },
+  {
+   "id": "c821a4af52e493943b3c85bda3722081",
+   "name": "shirt",
+   "tex": "Textures/shirt.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\shirt.mat"
+  },
+  {
+   "id": "c3690a952ef0fa142b9635fc2e5bdbf4",
+   "name": "Pants_black",
+   "tex": "Textures/Pants_black.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Pants_black.mat"
+  },
+  {
+   "id": "d67ebf3d879d7354d8f9ff18f028f074",
+   "name": "Hair3",
+   "tex": "Textures/Image_22.png",
+   "color": [
+    0.30196077,
+    0.22352937,
+    0.105882324,
+    1.0
+   ],
+   "source": "Material\\Hair3.mat"
+  },
+  {
+   "id": "9e7c337f714b34743959f81b6d0e78a4",
+   "name": "shoes2",
+   "tex": "Textures/shoes2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\shoes2.mat"
+  },
+  {
+   "id": "fa6afc0940f8f9e4ca5df2a69c9ac853",
+   "name": "Hair4",
+   "tex": "Textures/Image_22.png",
+   "color": [
+    0.4470588,
+    0.38823527,
+    0.31372547,
+    1.0
+   ],
+   "source": "Material\\Hair4.mat"
+  },
+  {
+   "id": "2cf40c211fc25474bb77f784e3ff2d57",
+   "name": "suit_black",
+   "tex": "Textures/suit_black.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\suit_black.mat"
+  },
+  {
+   "id": "89821dcf9e966a14391775a468c63c6f",
+   "name": "suitC",
+   "tex": "Textures/suit_C.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\suitC.mat"
+  },
+  {
+   "id": "ed45857e08a03eb4facaa03dfbd824e7",
+   "name": "suitB",
+   "tex": "Textures/SUIT_B.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\suitB.mat"
+  },
+  {
+   "id": "9a263dbf74fc11d4aba7f07709780b44",
+   "name": "Hair2",
+   "tex": "Textures/Image_22.png",
+   "color": [
+    0.37647057,
+    0.019607844,
+    0.019607844,
+    1.0
+   ],
+   "source": "Material\\Hair2.mat"
+  },
+  {
+   "id": "28e4678518f19664996fc411e6d728f8",
+   "name": "Mat_Hair_1_hair",
+   "tex": "Textures/Tex_Hair1_hair.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Hair_1_hair.mat"
+  },
+  {
+   "id": "bc4fe0835396e8b448144c79d25cb3ab",
+   "name": "Mat_0",
+   "tex": "Textures/Casual10.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_0.mat"
+  },
+  {
+   "id": "673e06cacfdc8664d92140b5e4a978b6",
+   "name": "Mat_8",
+   "tex": "Textures/Casual9.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_8.mat"
+  },
+  {
+   "id": "3460145a60fd5fc43a8146a729ff247c",
+   "name": "Mat_Outfit2_0",
+   "tex": "Textures/Tex_Outfit2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Outfit2_0.mat"
+  },
+  {
+   "id": "81ff326f449c0884b9df192c1b94b759",
+   "name": "Mat_Mask",
+   "tex": "Textures/Nurse_Mask.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Mask.mat"
+  },
+  {
+   "id": "bea6ce1996473244c9e6ed4e8e0e3326",
+   "name": "Mat_Outfit1_0",
+   "tex": "Textures/Tex_Outfit1_0.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Outfit1_0.mat"
+  },
+  {
+   "id": "b49e973e9be3efd4ab2abd703211727a",
+   "name": "Mat_3",
+   "tex": "Textures/Casual4.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_3.mat"
+  },
+  {
+   "id": "b58c34b8abf790e4dae31e27a1ffd546",
+   "name": "Mat_Hair_2_hair",
+   "tex": "Textures/Tex_Hair2_hair.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Hair_2_hair.mat"
+  },
+  {
+   "id": "4c19c9e7ec34b4c4998390a84e596878",
+   "name": "Mat_7",
+   "tex": "Textures/Casual8.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_7.mat"
+  },
+  {
+   "id": "a43b53c7855fa3148b653a01a0c69da1",
+   "name": "Mat_1",
+   "tex": "Textures/Casual2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_1.mat"
+  },
+  {
+   "id": "127cf5a2ffa29ae4cbc052aeed9a73cb",
+   "name": "Mat_ShirtRed",
+   "tex": "",
+   "color": [
+    0.5568628,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "source": "Material\\Mat_ShirtRed.mat"
+  },
+  {
+   "id": "320136b823d9fe54faed1821b0c7567c",
+   "name": "Shirt_0",
+   "tex": "",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "source": "Material\\Shirt_0.mat"
+  },
+  {
+   "id": "f6076dc3214699341858a01d4653da42",
+   "name": "Mat_ShirtBlue",
+   "tex": "Textures/Tex_SkirtPattern.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_ShirtBlue.mat"
+  },
+  {
+   "id": "b76c80a387f29cd409374f1f6ea84f23",
+   "name": "Button",
+   "tex": "",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "source": "Material\\Button.mat"
+  },
+  {
+   "id": "0a697a751979aa6469f3e06445336b1d",
+   "name": "Mat_Shirt2_White",
+   "tex": "Textures/Tex_ShirtPattern.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Shirt2_White.mat"
+  },
+  {
+   "id": "804afc497a66a4d41908876b9891f54d",
+   "name": "Mat_Shirt2_Black",
+   "tex": "",
+   "color": [
+    0.1333333,
+    0.11764703,
+    0.11764703,
+    1.0
+   ],
+   "source": "Material\\Mat_Shirt2_Black.mat"
+  },
+  {
+   "id": "097bf3ed9ea19e54a985b115e4905fd8",
+   "name": "Mat_Shirt2_red",
+   "tex": "Textures/Tex_ShirtPattern.png",
+   "color": [
+    0.5490196,
+    0.1568627,
+    0.1568627,
+    1.0
+   ],
+   "source": "Material\\Mat_Shirt2_red.mat"
+  },
+  {
+   "id": "043bbd666443fa449ac82f532d8d52eb",
+   "name": "Mat_Skirt2Pattern",
+   "tex": "Textures/Tex_SkirtPattern.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Skirt2Pattern.mat"
+  },
+  {
+   "id": "ffc92d04ba7c7dc469a22a5f11ee9162",
+   "name": "Mat_Shoes",
+   "tex": "",
+   "color": [
+    0.03137255,
+    0.03137255,
+    0.03137255,
+    1.0
+   ],
+   "source": "Material\\Mat_Shoes.mat"
+  },
+  {
+   "id": "f2f9de4f69ffb5242a0c86627eac45a0",
+   "name": "Mat_Shoes2",
+   "tex": "",
+   "color": [
+    0.19999996,
+    0.19999996,
+    0.19999996,
+    1.0
+   ],
+   "source": "Material\\Mat_Shoes2.mat"
+  },
+  {
+   "id": "c5fe448751ba57f4e9b7828643af94c2",
+   "name": "Mat_MaidDress1",
+   "tex": "Textures/Tex_MaidDress1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_MaidDress1.mat"
+  },
+  {
+   "id": "91648b302570bbd408dab6a221db6137",
+   "name": "Mat_MaidDress2",
+   "tex": "Textures/Tex_MaidDress2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_MaidDress2.mat"
+  },
+  {
+   "id": "57beb5517f2f08947a90a584ff7c53b7",
+   "name": "Mat_Hair_3_hair",
+   "tex": "Textures/Tex_Hair3_hair.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Hair_3_hair.mat"
+  },
+  {
+   "id": "3c00221f2fc4c34468d4819cc55da7df",
+   "name": "Mat_Clothes_Skirt",
+   "tex": "Textures/Tex_Clothes_Skirt.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Clothes_Skirt.mat"
+  },
+  {
+   "id": "0236d933e781a0e4d9cb24590e004bf0",
+   "name": "Mat_Clothes_Shoes",
+   "tex": "",
+   "color": [
+    0.15294114,
+    0.15294114,
+    0.15294114,
+    1.0
+   ],
+   "source": "Material\\Mat_Clothes_Shoes.mat"
+  },
+  {
+   "id": "7f8873416fb0b344887b419f0b63bcb3",
+   "name": "Mat_Clothes_TankTop",
+   "tex": "Textures/Tex_Clothes_SkullShirt.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Clothes_TankTop.mat"
+  },
+  {
+   "id": "e95fe2baa2c01c447a19233895edad69",
+   "name": "Mat_Clothes_Dress",
+   "tex": "Textures/Tex_Clothes_Dress.png",
+   "color": [
+    0.6838235,
+    0.6838235,
+    0.6838235,
+    1.0
+   ],
+   "source": "Material\\Mat_Clothes_Dress.mat"
+  },
+  {
+   "id": "05dbee2076694b649b4db47abeb266f2",
+   "name": "Mat_underwear_3",
+   "tex": "Textures/Tex_underwear_1.png",
+   "color": [
+    0.25645247,
+    0.29040095,
+    0.4811321,
+    1.0
+   ],
+   "source": "Material\\Mat_underwear_3.mat"
+  },
+  {
+   "id": "b12d4fe50d9fb384391aa653f7bc45c0",
+   "name": "Mat_Clothes_Shirt",
+   "tex": "Textures/Tex_Clothes_Shirt.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Clothes_Shirt.mat"
+  },
+  {
+   "id": "15a6a9b6f4ed48c4a808ca8edfc7a5eb",
+   "name": "Mat_5",
+   "tex": "Textures/Casual6.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_5.mat"
+  },
+  {
+   "id": "d1492ea7c9e54f243bae29ad978b8fd1",
+   "name": "Mat_prop",
+   "tex": "Textures/Tex_prop1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_prop.mat"
+  },
+  {
+   "id": "a9ca0e9f574238448b03adf9d180f4de",
+   "name": "Mat_outfit2",
+   "tex": "Textures/Tex_outfit2_1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_outfit2.mat"
+  },
+  {
+   "id": "997d3eeaa765caf4ab0c85e82268a295",
+   "name": "Mat_outfit1",
+   "tex": "Textures/Tex_outfit1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_outfit1.mat"
+  },
+  {
+   "id": "a0e4fba3dc3ff2c46a273a301fcd1ed3",
+   "name": "Mat_6",
+   "tex": "Textures/Casual7.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_6.mat"
+  },
+  {
+   "id": "437dc280ed97c034aa823fcf4b869ec2",
+   "name": "Mat_4",
+   "tex": "Textures/Casual5.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_4.mat"
+  },
+  {
+   "id": "1793dc277567d8b45b05b5103f4af403",
+   "name": "Mat",
+   "tex": "Textures/Casual1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "source": "Material\\Mat.mat"
+  },
+  {
+   "id": "4e3be68a9003f85429ad76a1c847c9de",
+   "name": "Mat_2",
+   "tex": "Textures/Casual3.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_2.mat"
+  },
+  {
+   "id": "aadf6ac11c989e94d84407b381bbfd97",
+   "name": "Mat_Outfit1_1",
+   "tex": "Textures/Tex_Outfit1_1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Outfit1_1.mat"
+  },
+  {
+   "id": "7a7cd7b690830e24ab859375ff9f7829",
+   "name": "Mat_Outfit2_1",
+   "tex": "Textures/Tex_Outfit2_0.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Mat_Outfit2_1.mat"
+  },
+  {
+   "id": "ba1f1bdc54100fc4e87bd94b793c70a2",
+   "name": "cloht_police_1",
+   "tex": "",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "source": "Material\\cloht_police_1.mat"
+  },
+  {
+   "id": "5872360d2c1a52246903dc1bad90b150",
+   "name": "Shirt_1",
+   "tex": "",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "source": "Material\\Shirt_1.mat"
+  },
+  {
+   "id": "0557ad6a29141ad4f9989e2461fabab2",
+   "name": "Benches",
+   "tex": "Textures/park_bench_AlbedoTransparency.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Benches.mat"
+  },
+  {
+   "id": "08c017650c7a7bd4cbae82efa4759a54",
+   "name": "Vending_Machine",
+   "tex": "Textures/Vending_Machine_A.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Vending_Machine.mat"
+  },
+  {
+   "id": "fc6c65f4c2bfca24eb694cb140958db7",
+   "name": "Glass_House_Fade",
+   "tex": "Textures/Glass_House_A.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.69411767
+   ],
+   "source": "Material\\Glass_House_Fade.mat"
+  },
+  {
+   "id": "c511b1a67a05b654d96fbd7c441dc634",
+   "name": "Front_Door_01",
+   "tex": "Textures/Front_Door_01_A.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Front_Door_01.mat"
+  },
+  {
+   "id": "2a7af763bf9985e4aa5501161fd54d79",
+   "name": "Front_Door_02",
+   "tex": "Textures/Front_Door_02_A.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source": "Material\\Front_Door_02.mat"
+  }
+ ],
+ "props": [
+  {
+   "name": "park_bench_LOD0",
+   "mesh": "Mesh/park_bench_LOD0.asset",
+   "materials": [
+    "0557ad6a29141ad4f9989e2461fabab2"
+   ],
+   "source": "City park - exterior props Night"
+  },
+  {
+   "name": "Vending_Machine_02_LOD0",
+   "mesh": "Mesh/Vending_Machine_02_LOD0.asset",
+   "materials": [
+    "08c017650c7a7bd4cbae82efa4759a54",
+    "fc6c65f4c2bfca24eb694cb140958db7"
+   ],
+   "source": "Night_Demo"
+  },
+  {
+   "name": "Doorbell_02",
+   "mesh": "Mesh/Doorbell_02.asset",
+   "materials": [
+    "c511b1a67a05b654d96fbd7c441dc634"
+   ],
+   "source": "Night_Demo"
+  },
+  {
+   "name": "Doorbell_01",
+   "mesh": "Mesh/Doorbell_01.asset",
+   "materials": [
+    "c511b1a67a05b654d96fbd7c441dc634"
+   ],
+   "source": "Night_Demo"
+  },
+  {
+   "name": "Vending_Machine_01_LOD0",
+   "mesh": "Mesh/Vending_Machine_01_LOD0.asset",
+   "materials": [
+    "08c017650c7a7bd4cbae82efa4759a54",
+    "fc6c65f4c2bfca24eb694cb140958db7"
+   ],
+   "source": "Night_Demo"
+  },
+  {
+   "name": "Doorbell_03",
+   "mesh": "Mesh/Doorbell_03.asset",
+   "materials": [
+    "2a7af763bf9985e4aa5501161fd54d79"
+   ],
+   "source": "Night_Demo"
+  }
+ ],
+ "clips": [
+  "Clips/Armature_Idle.anim",
+  "Clips/BuyFromMachine.anim",
+  "Clips/Female_Idle_AFK1.anim",
+  "Clips/Female_Idle_AFK3.anim",
+  "Clips/Female_Idle_AFK4.anim",
+  "Clips/Female_Stagger_Small_Back.anim",
+  "Clips/Female_Stagger_Small_Forward.anim",
+  "Clips/Female_Stagger_Small_Left.anim",
+  "Clips/Female_Stagger_Small_Right.anim",
+  "Clips/Female_Walk_Forward_Npc.anim",
+  "Clips/FoundStranger.anim",
+  "Clips/FoundStrangerMale.anim",
+  "Clips/OpenCloseWithPinpon.anim",
+  "Clips/OpenDoorWithPinpon.anim",
+  "Clips/SitDownChairPark.anim",
+  "Clips/StandUpChairPark.anim",
+  "Clips/WalkMale.anim"
+ ]
+}

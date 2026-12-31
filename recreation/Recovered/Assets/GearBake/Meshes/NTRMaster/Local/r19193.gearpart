@@ -1,0 +1,1 @@
+{"source":"NTRMaster","part":{"id":"r19193","offset":1554476,"length":193840,"mats":["resources.assets:138","resources.assets:149"]},"local":true,"floor":false,"basis":{"id":"r19193","n":3330,"fit":-1,"native":-1,"player":162540},"tracks":[],"files":["Assets/StreamingAssets/NTRMaster/Appearance/surface.rxb","Assets/StreamingAssets/NTRMaster/meshes.rxb"],"fabric":"Outfit"}

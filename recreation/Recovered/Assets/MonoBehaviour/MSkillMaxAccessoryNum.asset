@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1375720164, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: MSkillMaxAccessoryNum
+  m_EditorClassIdentifier:
+  records:
+  - {fileID: 11400000, guid: 5f11b16934c669f4f89df9c663608239, type: 2}
+  - {fileID: 11400000, guid: 4bb9ea275cf493640a3cf2cf4354b455, type: 2}
+  - {fileID: 11400000, guid: 1af85b77bc449cd4fb013c24897ce315, type: 2}
+  - {fileID: 11400000, guid: 97d2321d56b9e3d4d835d0f3a874cc5b, type: 2}

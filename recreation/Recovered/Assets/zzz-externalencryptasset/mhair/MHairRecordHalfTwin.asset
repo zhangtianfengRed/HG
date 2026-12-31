@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b7c60e7a3d182fc26ccc44b37a833c6, type: 3}
+  m_Name: MHairRecordHalfTwin
+  m_EditorClassIdentifier:
+  Type: 5
+  <NameKey>k__BackingField: m_hair_half_twin
+  <DescriptionKey>k__BackingField:
+  <Price>k__BackingField: 300
+  HairTextures:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  DefaultValue:
+    HairType: 0
+    TextureId: 3
+    R: 235
+    G: 226
+    B: 224
+    ShadeColor: 0
+  HatOffsetV: {x: 0, y: -0.012, z: -0.035}
+  HatOffsetR: {x: 9.6, y: 0, z: 0}
+  HatOffsetS: {x: 1.06, y: 1.15, z: 1.15}

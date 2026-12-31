@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1887916515, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: MAchievement
+  m_EditorClassIdentifier:
+  records:
+  - {fileID: 11400000, guid: 3d43c2ce2e7d99c4f92380b56e4cc4c6, type: 2}
+  - {fileID: 11400000, guid: 37ab4503a81c26245a32c306232e7da1, type: 2}
+  - {fileID: 11400000, guid: 33b43946b2885ab408ad8f0e4fb1e35f, type: 2}
+  - {fileID: 11400000, guid: 7c6003dfa656cd740aab006bec278d6d, type: 2}
+  - {fileID: 11400000, guid: ae7c76b02b04ccf4a9162eaa00398aa1, type: 2}
+  - {fileID: 11400000, guid: 29d85c3d90d771d47bda59cb0c68a67f, type: 2}
+  - {fileID: 11400000, guid: d6fd6e761c8478249af2adf2d6effdf5, type: 2}
+  - {fileID: 11400000, guid: 0b40ac8053d8c2b40be93ab0438c4bef, type: 2}
+  - {fileID: 11400000, guid: cbe3173886f7d8e43bac329ee9544636, type: 2}
+  - {fileID: 11400000, guid: 5e21e20d3ce11af45b2885ea3902dc05, type: 2}
+  - {fileID: 11400000, guid: 8f2285d04da98df42b71e6595b225fd0, type: 2}

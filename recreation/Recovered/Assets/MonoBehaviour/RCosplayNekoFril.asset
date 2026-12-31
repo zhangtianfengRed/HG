@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1917b4b614546b91bbd85d495abd86, type: 3}
+  m_Name: RCosplayNekoFril
+  m_EditorClassIdentifier:
+  Type: 13
+  SeriesNameKey: m_cosplay_category_kemono
+  PartsRecords:
+  - {fileID: 11400000, guid: 1d11c0c573cdf8c4eaa15e6495097e3c, type: 2}
+  - {fileID: 11400000, guid: 09fb7210e167ad64ba991e7de45d33fa, type: 2}
+  - {fileID: 11400000, guid: 0ca577bcc185efd43a8e25f1177d75f0, type: 2}
+  - {fileID: 11400000, guid: 4cc5a9bb75c159c46b09b037b8cff015, type: 2}
+  - {fileID: 11400000, guid: 8418a8ebfc9b35a40879f63504939a9a, type: 2}

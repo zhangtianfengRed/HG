@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SpermDecal
+  m_Shader: {fileID: 4800000, guid: 0cdcd0fec4b2a4147baec94563aedb26, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ALPHABLEND_ON
+  - _DIFFUSE
+  - _NORMALMAP
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: 0d49e1b96276e6e47bf29e160c1a7a42, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BumpScale: 1
+      _Cutoff: 0.023
+      _DetailNormalMapScale: 1
+      _DstBlend: 10
+      _Factor: 1
+      _Glossiness: 1
+      _GrungeFactor: 0.84
+      _InvFade: 1
+      _Metallic: 0
+      _Mode: 2
+      _NormalMultiplier: 1
+      _NormalStrength: 1
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _SSDMasking: 1
+      _Shininess: 0.7
+      _Smoothness: 0
+      _SmoothnessMultiplier: 0.5
+      _SpecularMultiplier: 1
+      _Specularity: 1
+      _SrcBlend: 5
+      _Threshold: 0
+      _UVSec: 0
+      _ZWrite: 0
+    m_Colors:
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _Emission: {r: 0, g: 0, b: 0, a: 0}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 0}
+      _SpecColor: {r: 1, g: 1, b: 1, a: 0}
+      _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
+      _Tint: {r: 1, g: 0.994186, b: 0.88372093, a: 0.6666667}
+  m_BuildTextureStacks: []

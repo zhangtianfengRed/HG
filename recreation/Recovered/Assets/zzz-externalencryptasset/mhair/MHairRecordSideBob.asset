@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b7c60e7a3d182fc26ccc44b37a833c6, type: 3}
+  m_Name: MHairRecordSideBob
+  m_EditorClassIdentifier:
+  Type: 3
+  <NameKey>k__BackingField: m_hair_side_bob
+  <DescriptionKey>k__BackingField:
+  <Price>k__BackingField: 50
+  HairTextures:
+  - {fileID: 2800000, guid: 5f4678a226feadb4095882d42aaf0031, type: 3}
+  - {fileID: 2800000, guid: 6e3b241408f73bc4784a7807bc3eb417, type: 3}
+  - {fileID: 2800000, guid: 7a6956db3393ba6459637a0907619796, type: 3}
+  - {fileID: 2800000, guid: de892e2f077e7394fb3ec9a176f50e04, type: 3}
+  - {fileID: 2800000, guid: e5cef90db6e095e4f942382e4ff87574, type: 3}
+  DefaultValue:
+    HairType: 0
+    TextureId: 3
+    R: 255
+    G: 255
+    B: 255
+    ShadeColor: 0
+  HatOffsetV: {x: 0, y: 0.005, z: -0.02}
+  HatOffsetR: {x: -2.9, y: 0, z: 0}
+  HatOffsetS: {x: 1, y: 1.09, z: 1.17}

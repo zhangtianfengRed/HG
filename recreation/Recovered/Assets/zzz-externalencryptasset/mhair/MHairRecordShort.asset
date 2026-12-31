@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b7c60e7a3d182fc26ccc44b37a833c6, type: 3}
+  m_Name: MHairRecordShort
+  m_EditorClassIdentifier:
+  Type: 0
+  <NameKey>k__BackingField: m_hair_short
+  <DescriptionKey>k__BackingField:
+  <Price>k__BackingField: 10
+  HairTextures:
+  - {fileID: 2800000, guid: 84973f933a23fbd48a94e70982141e2a, type: 3}
+  - {fileID: 2800000, guid: 40f1473c2825ff1499bd771da8de0e8a, type: 3}
+  - {fileID: 2800000, guid: 1a875f3592e4c6a428ffac349a1b1fad, type: 3}
+  - {fileID: 2800000, guid: 05e98a68fe61eb94ab0f475c56fab405, type: 3}
+  - {fileID: 2800000, guid: 5e9c4b576013cc346b16445729d5e4ae, type: 3}
+  - {fileID: 2800000, guid: eb78dda48173fc6438fb7fea336c31c3, type: 3}
+  - {fileID: 2800000, guid: bf7a881d792d3ad4283e806a9059da6b, type: 3}
+  DefaultValue:
+    HairType: 0
+    TextureId: 4
+    R: 255
+    G: 223
+    B: 187
+    ShadeColor: 0
+  HatOffsetV: {x: 0, y: -0.028, z: -0.015}
+  HatOffsetR: {x: 0, y: 0, z: 0}
+  HatOffsetS: {x: 1, y: 1.15, z: 1.12}

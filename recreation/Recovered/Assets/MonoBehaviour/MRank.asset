@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 748248e83ebd52dba09ffc44d5d8ab5d, type: 3}
+  m_Name: MRank
+  m_EditorClassIdentifier:
+  records:
+  - {fileID: 11400000, guid: eb985efe1a0ddcb4ba82aded2406d926, type: 2}
+  - {fileID: 11400000, guid: fde876c655a6c814b94d2bb717409f42, type: 2}
+  - {fileID: 11400000, guid: c7b19adff4ff25443ab76c1e8f1420ee, type: 2}
+  - {fileID: 11400000, guid: 55625944a6e501b43b01df95b8706799, type: 2}
+  - {fileID: 11400000, guid: 8a692108cfe3f6a488fe8983b33c0f9c, type: 2}
+  - {fileID: 11400000, guid: cbf8d08ec89019c409ae496cd9a86e8f, type: 2}
+  - {fileID: 11400000, guid: 3ebcb4407a7b8f141bb1e6764ee7e7b2, type: 2}
+  - {fileID: 11400000, guid: 8bcb45e0dd758534e8b29f16d2b236b3, type: 2}

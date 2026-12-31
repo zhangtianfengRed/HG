@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -587643791, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: MConversation
+  m_EditorClassIdentifier:
+  conversations:
+  - {fileID: 11400000, guid: 7bcea78dafbb3254fbc76d54cff7e765, type: 2}
+  - {fileID: 11400000, guid: 71f81f8999543d0499dde072ca8303c0, type: 2}

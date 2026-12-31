@@ -1,0 +1,4002 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c1514a6bd24e1e882cebbe1904ce04, type: 3}
+  m_Name: NotoSerifThai-VariableFont_wdth,wght SDF
+  m_EditorClassIdentifier:
+  hashCode: -1610797028
+  material: {fileID: 2100000, guid: 39a80f262afbb1b4e9a8cfa030889548, type: 2}
+  materialHashCode: -1071482564
+  m_Version: 1.1.0
+  m_SourceFontFileGUID: c0189643a4eb64f9fbc14c998fe3b062
+  m_SourceFontFile: {fileID: 0}
+  m_AtlasPopulationMode: 0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: Noto Serif Thai
+    m_StyleName: Regular
+    m_PointSize: 70
+    m_Scale: 1
+    m_UnitsPerEM: 1000
+    m_LineHeight: 111.86
+    m_AscentLine: 74.48
+    m_CapLine: 50
+    m_MeanLine: 38
+    m_Baseline: 0
+    m_DescentLine: -37.38
+    m_SuperscriptOffset: 74.48
+    m_SuperscriptSize: 0.5
+    m_SubscriptOffset: -37.38
+    m_SubscriptSize: 0.5
+    m_UnderlineOffset: -8.75
+    m_UnderlineThickness: 3.5
+    m_StrikethroughOffset: 15.2
+    m_StrikethroughThickness: 3.5
+    m_TabWidth: 18
+  m_GlyphTable:
+  - m_Index: 3
+    m_Metrics:
+      m_Width: 0
+      m_Height: 0
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 0
+      m_HorizontalAdvance: 18.203125
+    m_GlyphRect:
+      m_X: 0
+      m_Y: 0
+      m_Width: 0
+      m_Height: 0
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 4
+    m_Metrics:
+      m_Width: 30.375
+      m_Height: 39.484375
+      m_HorizontalBearingX: 5.671875
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 42.703125
+    m_GlyphRect:
+      m_X: 555
+      m_Y: 309
+      m_Width: 32
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 5
+    m_Metrics:
+      m_Width: 30.390625
+      m_Height: 39.765625
+      m_HorizontalBearingX: 5.453125
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 42.765625
+    m_GlyphRect:
+      m_X: 787
+      m_Y: 79
+      m_Width: 31
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 6
+    m_Metrics:
+      m_Width: 35.984375
+      m_Height: 39.6875
+      m_HorizontalBearingX: 2.453125
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 45.078125
+    m_GlyphRect:
+      m_X: 398
+      m_Y: 319
+      m_Width: 37
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 7
+    m_Metrics:
+      m_Width: 30.390625
+      m_Height: 55.859375
+      m_HorizontalBearingX: 5.453125
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 42.765625
+    m_GlyphRect:
+      m_X: 108
+      m_Y: 212
+      m_Width: 31
+      m_Height: 57
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 13
+    m_Metrics:
+      m_Width: 35.984375
+      m_Height: 56.5625
+      m_HorizontalBearingX: 2.453125
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 45.078125
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 783
+      m_Width: 37
+      m_Height: 58
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 17
+    m_Metrics:
+      m_Width: 48.4375
+      m_Height: 56.140625
+      m_HorizontalBearingX: 6.15625
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 61.25
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 214
+      m_Width: 49
+      m_Height: 58
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 19
+    m_Metrics:
+      m_Width: 31.296875
+      m_Height: 39.6875
+      m_HorizontalBearingX: 1.609375
+      m_HorizontalBearingY: 38.984375
+      m_HorizontalAdvance: 39.546875
+    m_GlyphRect:
+      m_X: 602
+      m_Y: 308
+      m_Width: 32
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 21
+    m_Metrics:
+      m_Width: 35.140625
+      m_Height: 41.65625
+      m_HorizontalBearingX: 1.609375
+      m_HorizontalBearingY: 40.953125
+      m_HorizontalAdvance: 40.59375
+    m_GlyphRect:
+      m_X: 833
+      m_Y: 77
+      m_Width: 36
+      m_Height: 42
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 22
+    m_Metrics:
+      m_Width: 36.390625
+      m_Height: 41.65625
+      m_HorizontalBearingX: 2.3125
+      m_HorizontalBearingY: 40.953125
+      m_HorizontalAdvance: 42.5625
+    m_GlyphRect:
+      m_X: 884
+      m_Y: 73
+      m_Width: 37
+      m_Height: 42
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 23
+    m_Metrics:
+      m_Width: 31.703125
+      m_Height: 39.484375
+      m_HorizontalBearingX: 5.953125
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 44.3125
+    m_GlyphRect:
+      m_X: 554
+      m_Y: 365
+      m_Width: 33
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 25
+    m_Metrics:
+      m_Width: 37.03125
+      m_Height: 41.859375
+      m_HorizontalBearingX: 5.953125
+      m_HorizontalBearingY: 41.4375
+      m_HorizontalAdvance: 45.5625
+    m_GlyphRect:
+      m_X: 472
+      m_Y: 141
+      m_Width: 38
+      m_Height: 43
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 26
+    m_Metrics:
+      m_Width: 32.484375
+      m_Height: 39.484375
+      m_HorizontalBearingX: 5.59375
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 44.734375
+    m_GlyphRect:
+      m_X: 506
+      m_Y: 309
+      m_Width: 34
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 27
+    m_Metrics:
+      m_Width: 32.484375
+      m_Height: 39.484375
+      m_HorizontalBearingX: 5.59375
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 44.734375
+    m_GlyphRect:
+      m_X: 525
+      m_Y: 197
+      m_Width: 34
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 28
+    m_Metrics:
+      m_Width: 37.109375
+      m_Height: 39.265625
+      m_HorizontalBearingX: 1.8125
+      m_HorizontalBearingY: 38.84375
+      m_HorizontalAdvance: 45.5625
+    m_GlyphRect:
+      m_X: 345
+      m_Y: 321
+      m_Width: 38
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 29
+    m_Metrics:
+      m_Width: 38.703125
+      m_Height: 39.34375
+      m_HorizontalBearingX: 2.3125
+      m_HorizontalBearingY: 38.921875
+      m_HorizontalAdvance: 47.671875
+    m_GlyphRect:
+      m_X: 448
+      m_Y: 254
+      m_Width: 40
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 30
+    m_Metrics:
+      m_Width: 41.734375
+      m_Height: 39.484375
+      m_HorizontalBearingX: 1.8125
+      m_HorizontalBearingY: 38.78125
+      m_HorizontalAdvance: 46.203125
+    m_GlyphRect:
+      m_X: 364
+      m_Y: 143
+      m_Width: 43
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 31
+    m_Metrics:
+      m_Width: 33.875
+      m_Height: 39.484375
+      m_HorizontalBearingX: 4.90625
+      m_HorizontalBearingY: 38.78125
+      m_HorizontalAdvance: 45.78125
+    m_GlyphRect:
+      m_X: 422
+      m_Y: 143
+      m_Width: 35
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 33
+    m_Metrics:
+      m_Width: 56.28125
+      m_Height: 39.765625
+      m_HorizontalBearingX: 5.453125
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 64.40625
+    m_GlyphRect:
+      m_X: 163
+      m_Y: 8
+      m_Width: 57
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 35
+    m_Metrics:
+      m_Width: 35.078125
+      m_Height: 39.625
+      m_HorizontalBearingX: 3.703125
+      m_HorizontalBearingY: 38.921875
+      m_HorizontalAdvance: 45.78125
+    m_GlyphRect:
+      m_X: 169
+      m_Y: 341
+      m_Width: 36
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 36
+    m_Metrics:
+      m_Width: 30.234375
+      m_Height: 39.0625
+      m_HorizontalBearingX: 4.90625
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 40.046875
+    m_GlyphRect:
+      m_X: 602
+      m_Y: 363
+      m_Width: 32
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 37
+    m_Metrics:
+      m_Width: 28.84375
+      m_Height: 39.6875
+      m_HorizontalBearingX: 2.453125
+      m_HorizontalBearingY: 38.984375
+      m_HorizontalAdvance: 34.796875
+    m_GlyphRect:
+      m_X: 503
+      m_Y: 254
+      m_Width: 30
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 38
+    m_Metrics:
+      m_Width: 29.1875
+      m_Height: 39.765625
+      m_HorizontalBearingX: 4.203125
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 40.046875
+    m_GlyphRect:
+      m_X: 574
+      m_Y: 196
+      m_Width: 30
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 39
+    m_Metrics:
+      m_Width: 27.796875
+      m_Height: 39.765625
+      m_HorizontalBearingX: 1.75
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 36.1875
+    m_GlyphRect:
+      m_X: 525
+      m_Y: 141
+      m_Width: 29
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 40
+    m_Metrics:
+      m_Width: 25.890625
+      m_Height: 39.484375
+      m_HorizontalBearingX: 2.453125
+      m_HorizontalBearingY: 38.78125
+      m_HorizontalAdvance: 35
+    m_GlyphRect:
+      m_X: 220
+      m_Y: 334
+      m_Width: 27
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 41
+    m_Metrics:
+      m_Width: 35.90625
+      m_Height: 60.203125
+      m_HorizontalBearingX: 2.796875
+      m_HorizontalBearingY: 41.578125
+      m_HorizontalAdvance: 40.453125
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 707
+      m_Width: 37
+      m_Height: 61
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 43
+    m_Metrics:
+      m_Width: 39.90625
+      m_Height: 39.765625
+      m_HorizontalBearingX: 3.84375
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 46.203125
+    m_GlyphRect:
+      m_X: 731
+      m_Y: 79
+      m_Width: 41
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 44
+    m_Metrics:
+      m_Width: 30.09375
+      m_Height: 39.828125
+      m_HorizontalBearingX: 4.90625
+      m_HorizontalBearingY: 39.203125
+      m_HorizontalAdvance: 42
+    m_GlyphRect:
+      m_X: 569
+      m_Y: 140
+      m_Width: 31
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 45
+    m_Metrics:
+      m_Width: 35.40625
+      m_Height: 42.203125
+      m_HorizontalBearingX: 4.90625
+      m_HorizontalBearingY: 41.578125
+      m_HorizontalAdvance: 42.90625
+    m_GlyphRect:
+      m_X: 345
+      m_Y: 263
+      m_Width: 37
+      m_Height: 43
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 46
+    m_Metrics:
+      m_Width: 35.203125
+      m_Height: 38.78125
+      m_HorizontalBearingX: 1.890625
+      m_HorizontalBearingY: 38.78125
+      m_HorizontalAdvance: 43.75
+    m_GlyphRect:
+      m_X: 450
+      m_Y: 362
+      m_Width: 37
+      m_Height: 39
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 47
+    m_Metrics:
+      m_Width: 35.203125
+      m_Height: 54.046875
+      m_HorizontalBearingX: 2.59375
+      m_HorizontalBearingY: 54.046875
+      m_HorizontalAdvance: 44.453125
+    m_GlyphRect:
+      m_X: 380
+      m_Y: 73
+      m_Width: 36
+      m_Height: 55
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 48
+    m_Metrics:
+      m_Width: 44.171875
+      m_Height: 38.78125
+      m_HorizontalBearingX: 2.734375
+      m_HorizontalBearingY: 38.78125
+      m_HorizontalAdvance: 48.296875
+    m_GlyphRect:
+      m_X: 304
+      m_Y: 138
+      m_Width: 45
+      m_Height: 39
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 49
+    m_Metrics:
+      m_Width: 30.171875
+      m_Height: 39.546875
+      m_HorizontalBearingX: 5.3125
+      m_HorizontalBearingY: 38.84375
+      m_HorizontalAdvance: 41.71875
+    m_GlyphRect:
+      m_X: 191
+      m_Y: 396
+      m_Width: 31
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 50
+    m_Metrics:
+      m_Width: 32.6875
+      m_Height: 39.484375
+      m_HorizontalBearingX: 6.65625
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 45.984375
+    m_GlyphRect:
+      m_X: 593
+      m_Y: 252
+      m_Width: 34
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 51
+    m_Metrics:
+      m_Width: 32.6875
+      m_Height: 54.46875
+      m_HorizontalBearingX: 6.65625
+      m_HorizontalBearingY: 54.046875
+      m_HorizontalAdvance: 45.984375
+    m_GlyphRect:
+      m_X: 150
+      m_Y: 134
+      m_Width: 34
+      m_Height: 56
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 52
+    m_Metrics:
+      m_Width: 42
+      m_Height: 54.46875
+      m_HorizontalBearingX: 1.8125
+      m_HorizontalBearingY: 54.046875
+      m_HorizontalAdvance: 50.46875
+    m_GlyphRect:
+      m_X: 740
+      m_Y: 8
+      m_Width: 43
+      m_Height: 56
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 53
+    m_Metrics:
+      m_Width: 42
+      m_Height: 39.203125
+      m_HorizontalBearingX: 1.8125
+      m_HorizontalBearingY: 38.78125
+      m_HorizontalAdvance: 50.46875
+    m_GlyphRect:
+      m_X: 241
+      m_Y: 270
+      m_Width: 43
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 54
+    m_Metrics:
+      m_Width: 37.25
+      m_Height: 39.203125
+      m_HorizontalBearingX: 1.8125
+      m_HorizontalBearingY: 38.78125
+      m_HorizontalAdvance: 43.890625
+    m_GlyphRect:
+      m_X: 471
+      m_Y: 199
+      m_Width: 39
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 57
+    m_Metrics:
+      m_Width: 29.1875
+      m_Height: 39.765625
+      m_HorizontalBearingX: 5.25
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 40.734375
+    m_GlyphRect:
+      m_X: 548
+      m_Y: 253
+      m_Width: 30
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 58
+    m_Metrics:
+      m_Width: 35.0625
+      m_Height: 42.28125
+      m_HorizontalBearingX: 4.90625
+      m_HorizontalBearingY: 41.578125
+      m_HorizontalAdvance: 40.734375
+    m_GlyphRect:
+      m_X: 397
+      m_Y: 261
+      m_Width: 36
+      m_Height: 43
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 59
+    m_Metrics:
+      m_Width: 26.390625
+      m_Height: 39.484375
+      m_HorizontalBearingX: 1.40625
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 34.4375
+    m_GlyphRect:
+      m_X: 429
+      m_Y: 198
+      m_Width: 27
+      m_Height: 41
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 60
+    m_Metrics:
+      m_Width: 48.796875
+      m_Height: 57.546875
+      m_HorizontalBearingX: -21
+      m_HorizontalBearingY: 57.125
+      m_HorizontalAdvance: 34.4375
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 140
+      m_Width: 49
+      m_Height: 59
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 62
+    m_Metrics:
+      m_Width: 26.953125
+      m_Height: 32.90625
+      m_HorizontalBearingX: 3.5
+      m_HorizontalBearingY: 34.796875
+      m_HorizontalAdvance: 33.59375
+    m_GlyphRect:
+      m_X: 642
+      m_Y: 241
+      m_Width: 28
+      m_Height: 34
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 63
+    m_Metrics:
+      m_Width: 13.71875
+      m_Height: 38.640625
+      m_HorizontalBearingX: 7.703125
+      m_HorizontalBearingY: 38.640625
+      m_HorizontalAdvance: 23.875
+    m_GlyphRect:
+      m_X: 936
+      m_Y: 73
+      m_Width: 15
+      m_Height: 39
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 64
+    m_Metrics:
+      m_Width: 35.484375
+      m_Height: 38.640625
+      m_HorizontalBearingX: 7.703125
+      m_HorizontalBearingY: 38.640625
+      m_HorizontalAdvance: 45.640625
+    m_GlyphRect:
+      m_X: 502
+      m_Y: 365
+      m_Width: 37
+      m_Height: 39
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 65
+    m_Metrics:
+      m_Width: 26.171875
+      m_Height: 71.671875
+      m_HorizontalBearingX: -2.796875
+      m_HorizontalBearingY: 71.328125
+      m_HorizontalAdvance: 24.078125
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 375
+      m_Width: 27
+      m_Height: 73
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 66
+    m_Metrics:
+      m_Width: 23.59375
+      m_Height: 71.671875
+      m_HorizontalBearingX: -1.046875
+      m_HorizontalBearingY: 71.328125
+      m_HorizontalAdvance: 24.984375
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 463
+      m_Width: 25
+      m_Height: 73
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 67
+    m_Metrics:
+      m_Width: 28.21875
+      m_Height: 71.671875
+      m_HorizontalBearingX: -1.40625
+      m_HorizontalBearingY: 71.328125
+      m_HorizontalAdvance: 26.453125
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 287
+      m_Width: 29
+      m_Height: 73
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 79
+    m_Metrics:
+      m_Width: 18.203125
+      m_Height: 5.25
+      m_HorizontalBearingX: 1.75
+      m_HorizontalBearingY: 21.703125
+      m_HorizontalAdvance: 21.703125
+    m_GlyphRect:
+      m_X: 413
+      m_Y: 410
+      m_Width: 19
+      m_Height: 6
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 84
+    m_Metrics:
+      m_Width: 28.078125
+      m_Height: 55.859375
+      m_HorizontalBearingX: 2.796875
+      m_HorizontalBearingY: 39.0625
+      m_HorizontalAdvance: 36.46875
+    m_GlyphRect:
+      m_X: 106
+      m_Y: 140
+      m_Width: 29
+      m_Height: 57
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 87
+    m_Metrics:
+      m_Width: 0
+      m_Height: 0
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 0
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 0
+      m_Y: 0
+      m_Width: 0
+      m_Height: 0
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 96
+    m_Metrics:
+      m_Width: 29.40625
+      m_Height: 13.375
+      m_HorizontalBearingX: -22.546875
+      m_HorizontalBearingY: 56.84375
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 661
+      m_Y: 158
+      m_Width: 30
+      m_Height: 14
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 98
+    m_Metrics:
+      m_Width: 5.734375
+      m_Height: 15.75
+      m_HorizontalBearingX: -12.390625
+      m_HorizontalBearingY: 59.921875
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 724
+      m_Y: 383
+      m_Width: 7
+      m_Height: 16
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 101
+    m_Metrics:
+      m_Width: 24.921875
+      m_Height: 16.109375
+      m_HorizontalBearingX: -28.28125
+      m_HorizontalBearingY: 60.625
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 58
+      m_Y: 999
+      m_Width: 26
+      m_Height: 17
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 104
+    m_Metrics:
+      m_Width: 33.453125
+      m_Height: 16.734375
+      m_HorizontalBearingX: -33.109375
+      m_HorizontalBearingY: 60.90625
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 999
+      m_Width: 35
+      m_Height: 17
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 107
+    m_Metrics:
+      m_Width: 16.578125
+      m_Height: 16.734375
+      m_HorizontalBearingX: -23.234375
+      m_HorizontalBearingY: 61.25
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 691
+      m_Y: 380
+      m_Width: 18
+      m_Height: 18
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 109
+    m_Metrics:
+      m_Width: 20.296875
+      m_Height: 18.90625
+      m_HorizontalBearingX: -23.59375
+      m_HorizontalBearingY: 62.375
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 413
+      m_Y: 375
+      m_Width: 21
+      m_Height: 20
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 112
+    m_Metrics:
+      m_Width: 26.25
+      m_Height: 17.5
+      m_HorizontalBearingX: -31.5
+      m_HorizontalBearingY: 61.25
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 649
+      m_Y: 371
+      m_Width: 27
+      m_Height: 19
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 115
+    m_Metrics:
+      m_Width: 29.671875
+      m_Height: 11.6875
+      m_HorizontalBearingX: -36.328125
+      m_HorizontalBearingY: 56.203125
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 695
+      m_Y: 319
+      m_Width: 31
+      m_Height: 13
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 117
+    m_Metrics:
+      m_Width: 29.671875
+      m_Height: 12.46875
+      m_HorizontalBearingX: -36.328125
+      m_HorizontalBearingY: 56.984375
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 369
+      m_Y: 431
+      m_Width: 31
+      m_Height: 13
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 119
+    m_Metrics:
+      m_Width: 34.71875
+      m_Height: 12.46875
+      m_HorizontalBearingX: -38.21875
+      m_HorizontalBearingY: 56.984375
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 616
+      m_Y: 129
+      m_Width: 36
+      m_Height: 13
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 121
+    m_Metrics:
+      m_Width: 31.21875
+      m_Height: 12.46875
+      m_HorizontalBearingX: -37.875
+      m_HorizontalBearingY: 56.984375
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 122
+      m_Y: 351
+      m_Width: 32
+      m_Height: 13
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 126
+    m_Metrics:
+      m_Width: 11.75
+      m_Height: 16.875
+      m_HorizontalBearingX: -18.40625
+      m_HorizontalBearingY: -3.640625
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 415
+      m_Y: 431
+      m_Width: 13
+      m_Height: 18
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 128
+    m_Metrics:
+      m_Width: 22.953125
+      m_Height: 17.296875
+      m_HorizontalBearingX: -29.609375
+      m_HorizontalBearingY: -3.21875
+      m_HorizontalAdvance: 0
+    m_GlyphRect:
+      m_X: 691
+      m_Y: 347
+      m_Width: 24
+      m_Height: 18
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 132
+    m_Metrics:
+      m_Width: 49.34375
+      m_Height: 49.984375
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 49.34375
+    m_GlyphRect:
+      m_X: 366
+      m_Y: 8
+      m_Width: 50
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 143
+    m_Metrics:
+      m_Width: 38.859375
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 45.78125
+    m_GlyphRect:
+      m_X: 217
+      m_Y: 73
+      m_Width: 40
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 144
+    m_Metrics:
+      m_Width: 36.609375
+      m_Height: 51.390625
+      m_HorizontalBearingX: 3.984375
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 42.984375
+    m_GlyphRect:
+      m_X: 431
+      m_Y: 74
+      m_Width: 38
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 152
+    m_Metrics:
+      m_Width: 38.015625
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 43.609375
+    m_GlyphRect:
+      m_X: 272
+      m_Y: 73
+      m_Width: 39
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 163
+    m_Metrics:
+      m_Width: 35.640625
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 41.296875
+    m_GlyphRect:
+      m_X: 252
+      m_Y: 138
+      m_Width: 37
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 164
+    m_Metrics:
+      m_Width: 44.671875
+      m_Height: 51.390625
+      m_HorizontalBearingX: 3.984375
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 49.984375
+    m_GlyphRect:
+      m_X: 619
+      m_Y: 8
+      m_Width: 46
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 169
+    m_Metrics:
+      m_Width: 50.1875
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 55.515625
+    m_GlyphRect:
+      m_X: 235
+      m_Y: 8
+      m_Width: 51
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 171
+    m_Metrics:
+      m_Width: 20.375
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 25.6875
+    m_GlyphRect:
+      m_X: 579
+      m_Y: 73
+      m_Width: 22
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 182
+    m_Metrics:
+      m_Width: 38.015625
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 43.609375
+    m_GlyphRect:
+      m_X: 326
+      m_Y: 73
+      m_Width: 39
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 187
+    m_Metrics:
+      m_Width: 60.34375
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 65.65625
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 8
+      m_Width: 61
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 188
+    m_Metrics:
+      m_Width: 48.796875
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 53.40625
+    m_GlyphRect:
+      m_X: 301
+      m_Y: 8
+      m_Width: 50
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 193
+    m_Metrics:
+      m_Width: 44.03125
+      m_Height: 51.453125
+      m_HorizontalBearingX: 3.921875
+      m_HorizontalBearingY: 50.75
+      m_HorizontalAdvance: 51.9375
+    m_GlyphRect:
+      m_X: 680
+      m_Y: 8
+      m_Width: 45
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 203
+    m_Metrics:
+      m_Width: 36.890625
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 42.28125
+    m_GlyphRect:
+      m_X: 199
+      m_Y: 203
+      m_Width: 38
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 205
+    m_Metrics:
+      m_Width: 43.6875
+      m_Height: 49.984375
+      m_HorizontalBearingX: 2.65625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 45.921875
+    m_GlyphRect:
+      m_X: 855
+      m_Y: 8
+      m_Width: 45
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 209
+    m_Metrics:
+      m_Width: 31.15625
+      m_Height: 51.390625
+      m_HorizontalBearingX: 3.359375
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 38.078125
+    m_GlyphRect:
+      m_X: 532
+      m_Y: 73
+      m_Width: 32
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 218
+    m_Metrics:
+      m_Width: 48.09375
+      m_Height: 50.6875
+      m_HorizontalBearingX: 1.046875
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 50.1875
+    m_GlyphRect:
+      m_X: 431
+      m_Y: 8
+      m_Width: 49
+      m_Height: 51
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 228
+    m_Metrics:
+      m_Width: 47.25
+      m_Height: 49.984375
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 47.25
+    m_GlyphRect:
+      m_X: 495
+      m_Y: 8
+      m_Width: 48
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 234
+    m_Metrics:
+      m_Width: 45.078125
+      m_Height: 49.984375
+      m_HorizontalBearingX: 0.5625
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 46.203125
+    m_GlyphRect:
+      m_X: 558
+      m_Y: 8
+      m_Width: 46
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 235
+    m_Metrics:
+      m_Width: 44.296875
+      m_Height: 49.984375
+      m_HorizontalBearingX: -0.34375
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 43.75
+    m_GlyphRect:
+      m_X: 915
+      m_Y: 8
+      m_Width: 45
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 244
+    m_Metrics:
+      m_Width: 32.90625
+      m_Height: 38.921875
+      m_HorizontalBearingX: 3.5
+      m_HorizontalBearingY: 38.21875
+      m_HorizontalAdvance: 39.40625
+    m_GlyphRect:
+      m_X: 142
+      m_Y: 396
+      m_Width: 34
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 258
+    m_Metrics:
+      m_Width: 31.5
+      m_Height: 12.25
+      m_HorizontalBearingX: 3.78125
+      m_HorizontalBearingY: 31.078125
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 667
+      m_Y: 129
+      m_Width: 33
+      m_Height: 14
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 265
+    m_Metrics:
+      m_Width: 22.953125
+      m_Height: 62.15625
+      m_HorizontalBearingX: 3.5
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 29.953125
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 551
+      m_Width: 24
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 266
+    m_Metrics:
+      m_Width: 22.953125
+      m_Height: 62.15625
+      m_HorizontalBearingX: 3.5
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 29.953125
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 629
+      m_Width: 24
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 272
+    m_Metrics:
+      m_Width: 27.859375
+      m_Height: 38.921875
+      m_HorizontalBearingX: 3.84375
+      m_HorizontalBearingY: 38.21875
+      m_HorizontalAdvance: 34.4375
+    m_GlyphRect:
+      m_X: 369
+      m_Y: 376
+      m_Width: 29
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 284
+    m_Metrics:
+      m_Width: 8.8125
+      m_Height: 38.359375
+      m_HorizontalBearingX: 5.671875
+      m_HorizontalBearingY: 37.875
+      m_HorizontalAdvance: 20.015625
+    m_GlyphRect:
+      m_X: 262
+      m_Y: 325
+      m_Width: 10
+      m_Height: 39
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 285
+    m_Metrics:
+      m_Width: 11.484375
+      m_Height: 19.8125
+      m_HorizontalBearingX: 2.09375
+      m_HorizontalBearingY: 9.03125
+      m_HorizontalAdvance: 17.5
+    m_GlyphRect:
+      m_X: 730
+      m_Y: 347
+      m_Width: 12
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 289
+    m_Metrics:
+      m_Width: 37.875
+      m_Height: 53.90625
+      m_HorizontalBearingX: 3.84375
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 42.984375
+    m_GlyphRect:
+      m_X: 163
+      m_Y: 64
+      m_Width: 39
+      m_Height: 55
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 299
+    m_Metrics:
+      m_Width: 30.109375
+      m_Height: 38.921875
+      m_HorizontalBearingX: 3.84375
+      m_HorizontalBearingY: 38.21875
+      m_HorizontalAdvance: 37.453125
+    m_GlyphRect:
+      m_X: 237
+      m_Y: 389
+      m_Width: 31
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 306
+    m_Metrics:
+      m_Width: 32.6875
+      m_Height: 51.390625
+      m_HorizontalBearingX: 3.21875
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 252
+      m_Y: 203
+      m_Width: 33
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 307
+    m_Metrics:
+      m_Width: 48.859375
+      m_Height: 9.515625
+      m_HorizontalBearingX: 5.59375
+      m_HorizontalBearingY: 9.03125
+      m_HorizontalAdvance: 60.0625
+    m_GlyphRect:
+      m_X: 52
+      m_Y: 365
+      m_Width: 50
+      m_Height: 11
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 313
+    m_Metrics:
+      m_Width: 30.03125
+      m_Height: 17.921875
+      m_HorizontalBearingX: 4.546875
+      m_HorizontalBearingY: 33.953125
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 615
+      m_Y: 157
+      m_Width: 31
+      m_Height: 18
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 316
+    m_Metrics:
+      m_Width: 8.828125
+      m_Height: 50.46875
+      m_HorizontalBearingX: 7.203125
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 23.234375
+    m_GlyphRect:
+      m_X: 216
+      m_Y: 268
+      m_Width: 10
+      m_Height: 51
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 318
+    m_Metrics:
+      m_Width: 28.84375
+      m_Height: 53.90625
+      m_HorizontalBearingX: 1.890625
+      m_HorizontalBearingY: 53.90625
+      m_HorizontalAdvance: 25.828125
+    m_GlyphRect:
+      m_X: 154
+      m_Y: 205
+      m_Width: 30
+      m_Height: 54
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 319
+    m_Metrics:
+      m_Width: 30.171875
+      m_Height: 50.6875
+      m_HorizontalBearingX: 3.84375
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 50
+      m_Y: 391
+      m_Width: 32
+      m_Height: 51
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 320
+    m_Metrics:
+      m_Width: 36.96875
+      m_Height: 49.984375
+      m_HorizontalBearingX: 1.1875
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 199
+      m_Y: 138
+      m_Width: 38
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 321
+    m_Metrics:
+      m_Width: 35.203125
+      m_Height: 56.484375
+      m_HorizontalBearingX: 1.609375
+      m_HorizontalBearingY: 39.6875
+      m_HorizontalAdvance: 37.65625
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 856
+      m_Width: 36
+      m_Height: 57
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 328
+    m_Metrics:
+      m_Width: 30.03125
+      m_Height: 34.71875
+      m_HorizontalBearingX: 4.546875
+      m_HorizontalBearingY: 42.421875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 665
+      m_Y: 187
+      m_Width: 31
+      m_Height: 36
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 333
+    m_Metrics:
+      m_Width: 41.21875
+      m_Height: 53.203125
+      m_HorizontalBearingX: 1.265625
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 44.453125
+    m_GlyphRect:
+      m_X: 798
+      m_Y: 8
+      m_Width: 42
+      m_Height: 54
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 337
+    m_Metrics:
+      m_Width: 19.875
+      m_Height: 53.203125
+      m_HorizontalBearingX: 1.609375
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 22.40625
+    m_GlyphRect:
+      m_X: 127
+      m_Y: 62
+      m_Width: 21
+      m_Height: 54
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 347
+    m_Metrics:
+      m_Width: 39.75
+      m_Height: 53.203125
+      m_HorizontalBearingX: 1.265625
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 40.953125
+    m_GlyphRect:
+      m_X: 975
+      m_Y: 8
+      m_Width: 41
+      m_Height: 54
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 349
+    m_Metrics:
+      m_Width: 19.890625
+      m_Height: 53.203125
+      m_HorizontalBearingX: 0.90625
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 21.703125
+    m_GlyphRect:
+      m_X: 72
+      m_Y: 218
+      m_Width: 21
+      m_Height: 54
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 353
+    m_Metrics:
+      m_Width: 30.03125
+      m_Height: 34.71875
+      m_HorizontalBearingX: 4.546875
+      m_HorizontalBearingY: 42.421875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 619
+      m_Y: 190
+      m_Width: 31
+      m_Height: 36
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 355
+    m_Metrics:
+      m_Width: 62.234375
+      m_Height: 38.21875
+      m_HorizontalBearingX: 1.953125
+      m_HorizontalBearingY: 38.21875
+      m_HorizontalAdvance: 66.15625
+    m_GlyphRect:
+      m_X: 84
+      m_Y: 8
+      m_Width: 64
+      m_Height: 39
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 358
+    m_Metrics:
+      m_Width: 29.125
+      m_Height: 29.1875
+      m_HorizontalBearingX: 4.96875
+      m_HorizontalBearingY: 39.6875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 649
+      m_Y: 290
+      m_Width: 31
+      m_Height: 30
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 359
+    m_Metrics:
+      m_Width: 41.234375
+      m_Height: 38.21875
+      m_HorizontalBearingX: 1.953125
+      m_HorizontalBearingY: 38.21875
+      m_HorizontalAdvance: 45.15625
+    m_GlyphRect:
+      m_X: 616
+      m_Y: 75
+      m_Width: 43
+      m_Height: 39
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 363
+    m_Metrics:
+      m_Width: 31.296875
+      m_Height: 51.453125
+      m_HorizontalBearingX: 3.5625
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 169
+      m_Y: 274
+      m_Width: 32
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 366
+    m_Metrics:
+      m_Width: 32.703125
+      m_Height: 38.921875
+      m_HorizontalBearingX: 3.84375
+      m_HorizontalBearingY: 38.21875
+      m_HorizontalAdvance: 40.390625
+    m_GlyphRect:
+      m_X: 287
+      m_Y: 336
+      m_Width: 34
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 376
+    m_Metrics:
+      m_Width: 28.765625
+      m_Height: 50.265625
+      m_HorizontalBearingX: 4.625
+      m_HorizontalBearingY: 50.265625
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 97
+      m_Y: 391
+      m_Width: 30
+      m_Height: 51
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 382
+    m_Metrics:
+      m_Width: 38.21875
+      m_Height: 55.015625
+      m_HorizontalBearingX: 0.90625
+      m_HorizontalBearingY: 38.21875
+      m_HorizontalAdvance: 42.984375
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 928
+      m_Width: 40
+      m_Height: 56
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 384
+    m_Metrics:
+      m_Width: 18
+      m_Height: 62.15625
+      m_HorizontalBearingX: 3.984375
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 24.21875
+    m_GlyphRect:
+      m_X: 52
+      m_Y: 287
+      m_Width: 19
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 385
+    m_Metrics:
+      m_Width: 18
+      m_Height: 62.15625
+      m_HorizontalBearingX: 2.234375
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 24.21875
+    m_GlyphRect:
+      m_X: 72
+      m_Y: 140
+      m_Width: 19
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 386
+    m_Metrics:
+      m_Width: 56.40625
+      m_Height: 51.390625
+      m_HorizontalBearingX: 3.15625
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 62.71875
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 73
+      m_Width: 57
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 387
+    m_Metrics:
+      m_Width: 8.8125
+      m_Height: 9.515625
+      m_HorizontalBearingX: 4.34375
+      m_HorizontalBearingY: 9.03125
+      m_HorizontalAdvance: 17.5
+    m_GlyphRect:
+      m_X: 649
+      m_Y: 405
+      m_Width: 10
+      m_Height: 11
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 389
+    m_Metrics:
+      m_Width: 30.03125
+      m_Height: 30.03125
+      m_HorizontalBearingX: 4.546875
+      m_HorizontalBearingY: 40.046875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 685
+      m_Y: 238
+      m_Width: 31
+      m_Height: 31
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 391
+    m_Metrics:
+      m_Width: 28.203125
+      m_Height: 51.171875
+      m_HorizontalBearingX: 2.3125
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 33.1875
+    m_GlyphRect:
+      m_X: 300
+      m_Y: 203
+      m_Width: 29
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 395
+    m_Metrics:
+      m_Width: 25.484375
+      m_Height: 19.8125
+      m_HorizontalBearingX: 3.921875
+      m_HorizontalBearingY: 50.046875
+      m_HorizontalAdvance: 31.5
+    m_GlyphRect:
+      m_X: 649
+      m_Y: 335
+      m_Width: 27
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 396
+    m_Metrics:
+      m_Width: 25.484375
+      m_Height: 19.8125
+      m_HorizontalBearingX: 2.09375
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 31.5
+    m_GlyphRect:
+      m_X: 695
+      m_Y: 284
+      m_Width: 26
+      m_Height: 20
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 401
+    m_Metrics:
+      m_Width: 29.609375
+      m_Height: 38.21875
+      m_HorizontalBearingX: 2.3125
+      m_HorizontalBearingY: 38.21875
+      m_HorizontalAdvance: 32.96875
+    m_GlyphRect:
+      m_X: 283
+      m_Y: 391
+      m_Width: 30
+      m_Height: 39
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 408
+    m_Metrics:
+      m_Width: 25.328125
+      m_Height: 38.859375
+      m_HorizontalBearingX: 3.15625
+      m_HorizontalBearingY: 38.15625
+      m_HorizontalAdvance: 31.5625
+    m_GlyphRect:
+      m_X: 328
+      m_Y: 391
+      m_Width: 26
+      m_Height: 40
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 415
+    m_Metrics:
+      m_Width: 31.640625
+      m_Height: 49.984375
+      m_HorizontalBearingX: 4.125
+      m_HorizontalBearingY: 49.984375
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 344
+      m_Y: 198
+      m_Width: 32
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 416
+    m_Metrics:
+      m_Width: 31.296875
+      m_Height: 51.390625
+      m_HorizontalBearingX: 4.265625
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 122
+      m_Y: 284
+      m_Width: 32
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 417
+    m_Metrics:
+      m_Width: 20.15625
+      m_Height: 61.671875
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 53.203125
+      m_HorizontalAdvance: 20.15625
+    m_GlyphRect:
+      m_X: 86
+      m_Y: 287
+      m_Width: 21
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 419
+    m_Metrics:
+      m_Width: 21.703125
+      m_Height: 46.828125
+      m_HorizontalBearingX: 1.328125
+      m_HorizontalBearingY: 46.125
+      m_HorizontalAdvance: 24.640625
+    m_GlyphRect:
+      m_X: 391
+      m_Y: 198
+      m_Width: 23
+      m_Height: 48
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 423
+    m_Metrics:
+      m_Width: 31
+      m_Height: 51.390625
+      m_HorizontalBearingX: 4.0625
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 80
+      m_Y: 73
+      m_Width: 32
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 426
+    m_Metrics:
+      m_Width: 30.453125
+      m_Height: 50.6875
+      m_HorizontalBearingX: 4.265625
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 299
+      m_Y: 270
+      m_Width: 31
+      m_Height: 51
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 427
+    m_Metrics:
+      m_Width: 41.234375
+      m_Height: 38.21875
+      m_HorizontalBearingX: 1.609375
+      m_HorizontalBearingY: 37.515625
+      m_HorizontalAdvance: 44.453125
+    m_GlyphRect:
+      m_X: 674
+      m_Y: 75
+      m_Width: 42
+      m_Height: 39
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 438
+    m_Metrics:
+      m_Width: 40.03125
+      m_Height: 37.515625
+      m_HorizontalBearingX: 0.28125
+      m_HorizontalBearingY: 37.515625
+      m_HorizontalAdvance: 40.53125
+    m_GlyphRect:
+      m_X: 966
+      m_Y: 77
+      m_Width: 41
+      m_Height: 38
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 444
+    m_Metrics:
+      m_Width: 39.765625
+      m_Height: 37.515625
+      m_HorizontalBearingX: 0.34375
+      m_HorizontalBearingY: 37.515625
+      m_HorizontalAdvance: 40.453125
+    m_GlyphRect:
+      m_X: 450
+      m_Y: 309
+      m_Width: 41
+      m_Height: 38
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 455
+    m_Metrics:
+      m_Width: 32.828125
+      m_Height: 51.390625
+      m_HorizontalBearingX: 3.15625
+      m_HorizontalBearingY: 50.6875
+      m_HorizontalAdvance: 39.125
+    m_GlyphRect:
+      m_X: 484
+      m_Y: 74
+      m_Width: 33
+      m_Height: 52
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  m_CharacterTable:
+  - m_ElementType: 1
+    m_Unicode: 32
+    m_GlyphIndex: 3
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 33
+    m_GlyphIndex: 316
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 37
+    m_GlyphIndex: 386
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 40
+    m_GlyphIndex: 384
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 41
+    m_GlyphIndex: 385
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 43
+    m_GlyphIndex: 389
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 44
+    m_GlyphIndex: 285
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 45
+    m_GlyphIndex: 79
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 46
+    m_GlyphIndex: 387
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 47
+    m_GlyphIndex: 417
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 48
+    m_GlyphIndex: 455
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 49
+    m_GlyphIndex: 376
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 50
+    m_GlyphIndex: 426
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 51
+    m_GlyphIndex: 423
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 52
+    m_GlyphIndex: 320
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 53
+    m_GlyphIndex: 319
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 54
+    m_GlyphIndex: 416
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 55
+    m_GlyphIndex: 415
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 56
+    m_GlyphIndex: 306
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 57
+    m_GlyphIndex: 363
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 58
+    m_GlyphIndex: 284
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 60
+    m_GlyphIndex: 353
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 61
+    m_GlyphIndex: 313
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 62
+    m_GlyphIndex: 328
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 63
+    m_GlyphIndex: 391
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 65
+    m_GlyphIndex: 132
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 66
+    m_GlyphIndex: 143
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 67
+    m_GlyphIndex: 144
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 69
+    m_GlyphIndex: 152
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 70
+    m_GlyphIndex: 163
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 71
+    m_GlyphIndex: 164
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 72
+    m_GlyphIndex: 169
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 73
+    m_GlyphIndex: 171
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 76
+    m_GlyphIndex: 182
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 77
+    m_GlyphIndex: 187
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 78
+    m_GlyphIndex: 188
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 79
+    m_GlyphIndex: 193
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 80
+    m_GlyphIndex: 203
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 82
+    m_GlyphIndex: 205
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 83
+    m_GlyphIndex: 209
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 85
+    m_GlyphIndex: 218
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 86
+    m_GlyphIndex: 228
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 88
+    m_GlyphIndex: 234
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 89
+    m_GlyphIndex: 235
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 97
+    m_GlyphIndex: 244
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 99
+    m_GlyphIndex: 272
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 100
+    m_GlyphIndex: 289
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 101
+    m_GlyphIndex: 299
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 102
+    m_GlyphIndex: 318
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 103
+    m_GlyphIndex: 321
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 104
+    m_GlyphIndex: 333
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 105
+    m_GlyphIndex: 337
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 107
+    m_GlyphIndex: 347
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 108
+    m_GlyphIndex: 349
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 109
+    m_GlyphIndex: 355
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 110
+    m_GlyphIndex: 359
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 111
+    m_GlyphIndex: 366
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 112
+    m_GlyphIndex: 382
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 114
+    m_GlyphIndex: 401
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 115
+    m_GlyphIndex: 408
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 116
+    m_GlyphIndex: 419
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 117
+    m_GlyphIndex: 427
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 118
+    m_GlyphIndex: 438
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 120
+    m_GlyphIndex: 444
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 123
+    m_GlyphIndex: 265
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 125
+    m_GlyphIndex: 266
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 126
+    m_GlyphIndex: 258
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 215
+    m_GlyphIndex: 358
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3585
+    m_GlyphIndex: 4
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3586
+    m_GlyphIndex: 19
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3588
+    m_GlyphIndex: 23
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3590
+    m_GlyphIndex: 35
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3591
+    m_GlyphIndex: 40
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3592
+    m_GlyphIndex: 38
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3593
+    m_GlyphIndex: 43
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3594
+    m_GlyphIndex: 21
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3595
+    m_GlyphIndex: 22
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3597
+    m_GlyphIndex: 17
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3599
+    m_GlyphIndex: 13
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3600
+    m_GlyphIndex: 41
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3601
+    m_GlyphIndex: 29
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3603
+    m_GlyphIndex: 33
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3604
+    m_GlyphIndex: 26
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3605
+    m_GlyphIndex: 27
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3606
+    m_GlyphIndex: 5
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3607
+    m_GlyphIndex: 28
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3608
+    m_GlyphIndex: 36
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3609
+    m_GlyphIndex: 30
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3610
+    m_GlyphIndex: 46
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3611
+    m_GlyphIndex: 47
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3612
+    m_GlyphIndex: 50
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3613
+    m_GlyphIndex: 51
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3614
+    m_GlyphIndex: 53
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3615
+    m_GlyphIndex: 52
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3616
+    m_GlyphIndex: 6
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3617
+    m_GlyphIndex: 31
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3618
+    m_GlyphIndex: 49
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3619
+    m_GlyphIndex: 37
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3620
+    m_GlyphIndex: 7
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3621
+    m_GlyphIndex: 44
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3623
+    m_GlyphIndex: 39
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3624
+    m_GlyphIndex: 25
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3625
+    m_GlyphIndex: 48
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3626
+    m_GlyphIndex: 45
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3627
+    m_GlyphIndex: 54
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3629
+    m_GlyphIndex: 57
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3630
+    m_GlyphIndex: 58
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3632
+    m_GlyphIndex: 62
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3633
+    m_GlyphIndex: 96
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3634
+    m_GlyphIndex: 59
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3635
+    m_GlyphIndex: 60
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3636
+    m_GlyphIndex: 115
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3637
+    m_GlyphIndex: 117
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3638
+    m_GlyphIndex: 119
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3639
+    m_GlyphIndex: 121
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3640
+    m_GlyphIndex: 126
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3641
+    m_GlyphIndex: 128
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3648
+    m_GlyphIndex: 63
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3649
+    m_GlyphIndex: 64
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3650
+    m_GlyphIndex: 67
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3651
+    m_GlyphIndex: 66
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3652
+    m_GlyphIndex: 65
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3654
+    m_GlyphIndex: 84
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3655
+    m_GlyphIndex: 112
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3656
+    m_GlyphIndex: 98
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3657
+    m_GlyphIndex: 101
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3658
+    m_GlyphIndex: 104
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3659
+    m_GlyphIndex: 107
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 3660
+    m_GlyphIndex: 109
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 8203
+    m_GlyphIndex: 87
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 8220
+    m_GlyphIndex: 395
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 8221
+    m_GlyphIndex: 396
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 8230
+    m_GlyphIndex: 307
+    m_Scale: 1
+  m_AtlasTextures:
+  - {fileID: 2800000, guid: 6b5047867808d2f4ea9b949ca15ef80d, type: 3}
+  m_AtlasTextureIndex: 0
+  m_IsMultiAtlasTexturesEnabled: 0
+  m_ClearDynamicDataOnBuild: 0
+  m_UsedGlyphRects:
+  - m_X: 0
+    m_Y: 0
+    m_Width: 89
+    m_Height: 67
+  - m_X: 0
+    m_Y: 67
+    m_Width: 85
+    m_Height: 69
+  - m_X: 0
+    m_Y: 136
+    m_Width: 84
+    m_Height: 70
+  - m_X: 0
+    m_Y: 206
+    m_Width: 64
+    m_Height: 89
+  - m_X: 0
+    m_Y: 295
+    m_Width: 62
+    m_Height: 85
+  - m_X: 89
+    m_Y: 0
+    m_Width: 80
+    m_Height: 70
+  - m_X: 169
+    m_Y: 0
+    m_Width: 78
+    m_Height: 74
+  - m_X: 247
+    m_Y: 0
+    m_Width: 75
+    m_Height: 76
+  - m_X: 322
+    m_Y: 0
+    m_Width: 73
+    m_Height: 75
+  - m_X: 0
+    m_Y: 380
+    m_Width: 62
+    m_Height: 84
+  - m_X: 395
+    m_Y: 0
+    m_Width: 78
+    m_Height: 67
+  - m_X: 473
+    m_Y: 0
+    m_Width: 78
+    m_Height: 67
+  - m_X: 0
+    m_Y: 464
+    m_Width: 65
+    m_Height: 82
+  - m_X: 0
+    m_Y: 546
+    m_Width: 65
+    m_Height: 82
+  - m_X: 0
+    m_Y: 628
+    m_Width: 65
+    m_Height: 81
+  - m_X: 0
+    m_Y: 709
+    m_Width: 68
+    m_Height: 81
+  - m_X: 0
+    m_Y: 790
+    m_Width: 65
+    m_Height: 79
+  - m_X: 551
+    m_Y: 0
+    m_Width: 81
+    m_Height: 62
+  - m_X: 0
+    m_Y: 869
+    m_Width: 72
+    m_Height: 72
+  - m_X: 0
+    m_Y: 941
+    m_Width: 55
+    m_Height: 82
+  - m_X: 632
+    m_Y: 0
+    m_Width: 78
+    m_Height: 59
+  - m_X: 85
+    m_Y: 70
+    m_Width: 75
+    m_Height: 63
+  - m_X: 710
+    m_Y: 0
+    m_Width: 79
+    m_Height: 52
+  - m_X: 789
+    m_Y: 0
+    m_Width: 75
+    m_Height: 53
+  - m_X: 864
+    m_Y: 0
+    m_Width: 74
+    m_Height: 52
+  - m_X: 938
+    m_Y: 0
+    m_Width: 74
+    m_Height: 51
+  - m_X: 160
+    m_Y: 74
+    m_Width: 71
+    m_Height: 63
+  - m_X: 231
+    m_Y: 76
+    m_Width: 70
+    m_Height: 69
+  - m_X: 64
+    m_Y: 206
+    m_Width: 33
+    m_Height: 89
+  - m_X: 62
+    m_Y: 295
+    m_Width: 37
+    m_Height: 90
+  - m_X: 62
+    m_Y: 385
+    m_Width: 47
+    m_Height: 74
+  - m_X: 65
+    m_Y: 459
+    m_Width: 44
+    m_Height: 80
+  - m_X: 65
+    m_Y: 539
+    m_Width: 55
+    m_Height: 80
+  - m_X: 65
+    m_Y: 619
+    m_Width: 55
+    m_Height: 74
+  - m_X: 68
+    m_Y: 693
+    m_Width: 55
+    m_Height: 74
+  - m_X: 55
+    m_Y: 941
+    m_Width: 50
+    m_Height: 74
+  - m_X: 301
+    m_Y: 76
+    m_Width: 47
+    m_Height: 69
+  - m_X: 348
+    m_Y: 75
+    m_Width: 47
+    m_Height: 70
+  - m_X: 395
+    m_Y: 67
+    m_Width: 70
+    m_Height: 67
+  - m_X: 465
+    m_Y: 67
+    m_Width: 69
+    m_Height: 67
+  - m_X: 534
+    m_Y: 67
+    m_Width: 67
+    m_Height: 68
+  - m_X: 601
+    m_Y: 62
+    m_Width: 45
+    m_Height: 73
+  - m_X: 646
+    m_Y: 59
+    m_Width: 62
+    m_Height: 72
+  - m_X: 84
+    m_Y: 136
+    m_Width: 33
+    m_Height: 70
+  - m_X: 97
+    m_Y: 206
+    m_Width: 33
+    m_Height: 89
+  - m_X: 117
+    m_Y: 133
+    m_Width: 35
+    m_Height: 73
+  - m_X: 152
+    m_Y: 137
+    m_Width: 69
+    m_Height: 67
+  - m_X: 221
+    m_Y: 145
+    m_Width: 69
+    m_Height: 65
+  - m_X: 290
+    m_Y: 145
+    m_Width: 68
+    m_Height: 67
+  - m_X: 99
+    m_Y: 295
+    m_Width: 36
+    m_Height: 83
+  - m_X: 130
+    m_Y: 206
+    m_Width: 37
+    m_Height: 83
+  - m_X: 167
+    m_Y: 204
+    m_Width: 54
+    m_Height: 73
+  - m_X: 221
+    m_Y: 210
+    m_Width: 66
+    m_Height: 68
+  - m_X: 287
+    m_Y: 212
+    m_Width: 65
+    m_Height: 68
+  - m_X: 135
+    m_Y: 289
+    m_Width: 40
+    m_Height: 83
+  - m_X: 358
+    m_Y: 145
+    m_Width: 44
+    m_Height: 67
+  - m_X: 402
+    m_Y: 134
+    m_Width: 65
+    m_Height: 69
+  - m_X: 467
+    m_Y: 134
+    m_Width: 64
+    m_Height: 69
+  - m_X: 531
+    m_Y: 135
+    m_Width: 65
+    m_Height: 68
+  - m_X: 352
+    m_Y: 212
+    m_Width: 54
+    m_Height: 71
+  - m_X: 406
+    m_Y: 203
+    m_Width: 63
+    m_Height: 70
+  - m_X: 469
+    m_Y: 203
+    m_Width: 65
+    m_Height: 67
+  - m_X: 534
+    m_Y: 203
+    m_Width: 62
+    m_Height: 69
+  - m_X: 596
+    m_Y: 135
+    m_Width: 50
+    m_Height: 74
+  - m_X: 646
+    m_Y: 131
+    m_Width: 62
+    m_Height: 70
+  - m_X: 596
+    m_Y: 209
+    m_Width: 50
+    m_Height: 67
+  - m_X: 646
+    m_Y: 201
+    m_Width: 62
+    m_Height: 70
+  - m_X: 175
+    m_Y: 277
+    m_Width: 37
+    m_Height: 72
+  - m_X: 212
+    m_Y: 278
+    m_Width: 65
+    m_Height: 67
+  - m_X: 277
+    m_Y: 280
+    m_Width: 67
+    m_Height: 62
+  - m_X: 344
+    m_Y: 283
+    m_Width: 63
+    m_Height: 65
+  - m_X: 407
+    m_Y: 273
+    m_Width: 59
+    m_Height: 72
+  - m_X: 109
+    m_Y: 378
+    m_Width: 49
+    m_Height: 74
+  - m_X: 109
+    m_Y: 452
+    m_Width: 50
+    m_Height: 74
+  - m_X: 120
+    m_Y: 526
+    m_Width: 47
+    m_Height: 74
+  - m_X: 120
+    m_Y: 600
+    m_Width: 54
+    m_Height: 73
+  - m_X: 123
+    m_Y: 673
+    m_Width: 55
+    m_Height: 73
+  - m_X: 158
+    m_Y: 372
+    m_Width: 47
+    m_Height: 73
+  - m_X: 159
+    m_Y: 445
+    m_Width: 50
+    m_Height: 73
+  - m_X: 167
+    m_Y: 518
+    m_Width: 50
+    m_Height: 73
+  - m_X: 174
+    m_Y: 591
+    m_Width: 48
+    m_Height: 72
+  - m_X: 178
+    m_Y: 663
+    m_Width: 58
+    m_Height: 72
+  - m_X: 68
+    m_Y: 767
+    m_Width: 55
+    m_Height: 53
+  - m_X: 123
+    m_Y: 746
+    m_Width: 57
+    m_Height: 72
+  - m_X: 180
+    m_Y: 735
+    m_Width: 55
+    m_Height: 72
+  - m_X: 65
+    m_Y: 820
+    m_Width: 48
+    m_Height: 47
+  - m_X: 72
+    m_Y: 867
+    m_Width: 54
+    m_Height: 71
+  - m_X: 105
+    m_Y: 938
+    m_Width: 34
+    m_Height: 72
+  - m_X: 710
+    m_Y: 52
+    m_Width: 71
+    m_Height: 20
+  - m_X: 708
+    m_Y: 72
+    m_Width: 62
+    m_Height: 69
+  - m_X: 708
+    m_Y: 141
+    m_Width: 62
+    m_Height: 67
+  - m_X: 708
+    m_Y: 208
+    m_Width: 63
+    m_Height: 67
+  - m_X: 770
+    m_Y: 72
+    m_Width: 55
+    m_Height: 71
+  - m_X: 770
+    m_Y: 143
+    m_Width: 55
+    m_Height: 63
+  - m_X: 771
+    m_Y: 206
+    m_Width: 54
+    m_Height: 71
+  - m_X: 825
+    m_Y: 53
+    m_Width: 50
+    m_Height: 71
+  - m_X: 875
+    m_Y: 52
+    m_Width: 63
+    m_Height: 67
+  - m_X: 938
+    m_Y: 51
+    m_Width: 63
+    m_Height: 67
+  - m_X: 825
+    m_Y: 124
+    m_Width: 55
+    m_Height: 71
+  - m_X: 825
+    m_Y: 195
+    m_Width: 57
+    m_Height: 70
+  - m_X: 880
+    m_Y: 119
+    m_Width: 57
+    m_Height: 70
+  - m_X: 882
+    m_Y: 189
+    m_Width: 55
+    m_Height: 70
+  - m_X: 1001
+    m_Y: 51
+    m_Width: 22
+    m_Height: 39
+  - m_X: 126
+    m_Y: 818
+    m_Width: 57
+    m_Height: 69
+  - m_X: 126
+    m_Y: 887
+    m_Width: 57
+    m_Height: 51
+  - m_X: 139
+    m_Y: 938
+    m_Width: 50
+    m_Height: 70
+  - m_X: 183
+    m_Y: 807
+    m_Width: 52
+    m_Height: 70
+  - m_X: 183
+    m_Y: 877
+    m_Width: 59
+    m_Height: 59
+  - m_X: 189
+    m_Y: 936
+    m_Width: 61
+    m_Height: 68
+  - m_X: 466
+    m_Y: 273
+    m_Width: 47
+    m_Height: 70
+  - m_X: 513
+    m_Y: 272
+    m_Width: 63
+    m_Height: 67
+  - m_X: 576
+    m_Y: 276
+    m_Width: 63
+    m_Height: 67
+  - m_X: 639
+    m_Y: 276
+    m_Width: 47
+    m_Height: 68
+  - m_X: 686
+    m_Y: 275
+    m_Width: 61
+    m_Height: 68
+  - m_X: 747
+    m_Y: 277
+    m_Width: 59
+    m_Height: 67
+  - m_X: 806
+    m_Y: 277
+    m_Width: 48
+    m_Height: 68
+  - m_X: 854
+    m_Y: 265
+    m_Width: 48
+    m_Height: 70
+  - m_X: 902
+    m_Y: 259
+    m_Width: 50
+    m_Height: 70
+  - m_X: 952
+    m_Y: 118
+    m_Width: 71
+    m_Height: 24
+  - m_X: 937
+    m_Y: 142
+    m_Width: 59
+    m_Height: 67
+  - m_X: 937
+    m_Y: 209
+    m_Width: 48
+    m_Height: 47
+  - m_X: 952
+    m_Y: 256
+    m_Width: 47
+    m_Height: 69
+  - m_X: 999
+    m_Y: 142
+    m_Width: 24
+    m_Height: 69
+  - m_X: 999
+    m_Y: 211
+    m_Width: 24
+    m_Height: 69
+  - m_X: 235
+    m_Y: 735
+    m_Width: 31
+    m_Height: 70
+  - m_X: 235
+    m_Y: 805
+    m_Width: 47
+    m_Height: 69
+  - m_X: 242
+    m_Y: 874
+    m_Width: 62
+    m_Height: 56
+  - m_X: 250
+    m_Y: 930
+    m_Width: 56
+    m_Height: 67
+  - m_X: 212
+    m_Y: 345
+    m_Width: 65
+    m_Height: 51
+  - m_X: 277
+    m_Y: 342
+    m_Width: 65
+    m_Height: 51
+  - m_X: 342
+    m_Y: 348
+    m_Width: 70
+    m_Height: 53
+  - m_X: 412
+    m_Y: 345
+    m_Width: 56
+    m_Height: 67
+  - m_X: 468
+    m_Y: 343
+    m_Width: 47
+    m_Height: 69
+  - m_X: 515
+    m_Y: 339
+    m_Width: 56
+    m_Height: 67
+  - m_X: 571
+    m_Y: 343
+    m_Width: 57
+    m_Height: 63
+  - m_X: 628
+    m_Y: 344
+    m_Width: 55
+    m_Height: 67
+  - m_X: 205
+    m_Y: 396
+    m_Width: 51
+    m_Height: 35
+  - m_X: 209
+    m_Y: 431
+    m_Width: 47
+    m_Height: 69
+  - m_X: 256
+    m_Y: 396
+    m_Width: 36
+    m_Height: 69
+  - m_X: 292
+    m_Y: 393
+    m_Width: 50
+    m_Height: 67
+  - m_X: 342
+    m_Y: 401
+    m_Width: 69
+    m_Height: 53
+  - m_X: 411
+    m_Y: 412
+    m_Width: 58
+    m_Height: 51
+  - m_X: 469
+    m_Y: 412
+    m_Width: 47
+    m_Height: 67
+  - m_X: 516
+    m_Y: 406
+    m_Width: 55
+    m_Height: 67
+  - m_X: 571
+    m_Y: 406
+    m_Width: 55
+    m_Height: 67
+  - m_X: 626
+    m_Y: 411
+    m_Width: 55
+    m_Height: 67
+  - m_X: 217
+    m_Y: 500
+    m_Width: 54
+    m_Height: 67
+  - m_X: 222
+    m_Y: 567
+    m_Width: 54
+    m_Height: 67
+  - m_X: 236
+    m_Y: 634
+    m_Width: 53
+    m_Height: 67
+  - m_X: 236
+    m_Y: 701
+    m_Width: 48
+    m_Height: 27
+  - m_X: 266
+    m_Y: 728
+    m_Width: 37
+    m_Height: 69
+  - m_X: 282
+    m_Y: 797
+    m_Width: 37
+    m_Height: 67
+  - m_X: 683
+    m_Y: 344
+    m_Width: 55
+    m_Height: 67
+  - m_X: 681
+    m_Y: 411
+    m_Width: 57
+    m_Height: 52
+  - m_X: 738
+    m_Y: 344
+    m_Width: 57
+    m_Height: 51
+  - m_X: 738
+    m_Y: 395
+    m_Width: 55
+    m_Height: 52
+  - m_X: 795
+    m_Y: 345
+    m_Width: 54
+    m_Height: 51
+  - m_X: 793
+    m_Y: 396
+    m_Width: 54
+    m_Height: 52
+  - m_X: 738
+    m_Y: 447
+    m_Width: 54
+    m_Height: 51
+  - m_X: 792
+    m_Y: 448
+    m_Width: 54
+    m_Height: 51
+  - m_X: 304
+    m_Y: 864
+    m_Width: 40
+    m_Height: 63
+  - m_X: 306
+    m_Y: 927
+    m_Width: 47
+    m_Height: 53
+  - m_X: 681
+    m_Y: 463
+    m_Width: 52
+    m_Height: 52
+  - m_X: 733
+    m_Y: 498
+    m_Width: 52
+    m_Height: 51
+  - m_X: 785
+    m_Y: 499
+    m_Width: 52
+    m_Height: 53
+  - m_X: 306
+    m_Y: 980
+    m_Width: 48
+    m_Height: 20
+  - m_X: 837
+    m_Y: 499
+    m_Width: 42
+    m_Height: 53
+  - m_X: 846
+    m_Y: 448
+    m_Width: 48
+    m_Height: 51
+  - m_X: 847
+    m_Y: 396
+    m_Width: 45
+    m_Height: 52
+  - m_X: 849
+    m_Y: 345
+    m_Width: 49
+    m_Height: 51
+  - m_X: 879
+    m_Y: 499
+    m_Width: 47
+    m_Height: 53
+  - m_X: 256
+    m_Y: 465
+    m_Width: 29
+    m_Height: 29
+  - m_X: 271
+    m_Y: 494
+    m_Width: 26
+    m_Height: 54
+  - m_X: 297
+    m_Y: 460
+    m_Width: 50
+    m_Height: 53
+  - m_X: 347
+    m_Y: 454
+    m_Width: 51
+    m_Height: 53
+  - m_X: 297
+    m_Y: 513
+    m_Width: 50
+    m_Height: 53
+  - m_X: 347
+    m_Y: 507
+    m_Width: 50
+    m_Height: 53
+  - m_X: 398
+    m_Y: 463
+    m_Width: 50
+    m_Height: 53
+  - m_X: 397
+    m_Y: 516
+    m_Width: 47
+    m_Height: 53
+  - m_X: 276
+    m_Y: 566
+    m_Width: 47
+    m_Height: 53
+  - m_X: 323
+    m_Y: 566
+    m_Width: 43
+    m_Height: 53
+  - m_X: 289
+    m_Y: 619
+    m_Width: 47
+    m_Height: 53
+  - m_X: 336
+    m_Y: 619
+    m_Width: 45
+    m_Height: 53
+  - m_X: 289
+    m_Y: 672
+    m_Width: 47
+    m_Height: 53
+  - m_X: 336
+    m_Y: 672
+    m_Width: 46
+    m_Height: 51
+  - m_X: 303
+    m_Y: 725
+    m_Width: 44
+    m_Height: 51
+  - m_X: 347
+    m_Y: 723
+    m_Width: 39
+    m_Height: 42
+  - m_X: 366
+    m_Y: 560
+    m_Width: 30
+    m_Height: 41
+  - m_X: 396
+    m_Y: 569
+    m_Width: 42
+    m_Height: 38
+  - m_X: 448
+    m_Y: 479
+    m_Width: 41
+    m_Height: 38
+  - m_X: 444
+    m_Y: 517
+    m_Width: 35
+    m_Height: 39
+  - m_X: 175
+    m_Y: 349
+    m_Width: 33
+    m_Height: 20
+  - m_X: 489
+    m_Y: 479
+    m_Width: 26
+    m_Height: 25
+  m_FreeGlyphRects:
+  - m_X: 85
+    m_Y: 67
+    m_Width: 4
+    m_Height: 3
+  - m_X: 160
+    m_Y: 70
+    m_Width: 9
+    m_Height: 4
+  - m_X: 231
+    m_Y: 74
+    m_Width: 16
+    m_Height: 2
+  - m_X: 62
+    m_Y: 459
+    m_Width: 3
+    m_Height: 5
+  - m_X: 65
+    m_Y: 693
+    m_Width: 3
+    m_Height: 16
+  - m_X: 55
+    m_Y: 1015
+    m_Width: 968
+    m_Height: 8
+  - m_X: 322
+    m_Y: 75
+    m_Width: 26
+    m_Height: 1
+  - m_X: 551
+    m_Y: 62
+    m_Width: 50
+    m_Height: 5
+  - m_X: 632
+    m_Y: 59
+    m_Width: 14
+    m_Height: 3
+  - m_X: 85
+    m_Y: 133
+    m_Width: 32
+    m_Height: 3
+  - m_X: 152
+    m_Y: 133
+    m_Width: 8
+    m_Height: 4
+  - m_X: 221
+    m_Y: 137
+    m_Width: 10
+    m_Height: 8
+  - m_X: 152
+    m_Y: 204
+    m_Width: 15
+    m_Height: 2
+  - m_X: 287
+    m_Y: 210
+    m_Width: 3
+    m_Height: 2
+  - m_X: 130
+    m_Y: 289
+    m_Width: 5
+    m_Height: 6
+  - m_X: 395
+    m_Y: 134
+    m_Width: 7
+    m_Height: 11
+  - m_X: 531
+    m_Y: 134
+    m_Width: 3
+    m_Height: 1
+  - m_X: 402
+    m_Y: 203
+    m_Width: 4
+    m_Height: 9
+  - m_X: 167
+    m_Y: 277
+    m_Width: 8
+    m_Height: 12
+  - m_X: 212
+    m_Y: 277
+    m_Width: 9
+    m_Height: 1
+  - m_X: 277
+    m_Y: 278
+    m_Width: 10
+    m_Height: 2
+  - m_X: 344
+    m_Y: 280
+    m_Width: 8
+    m_Height: 3
+  - m_X: 406
+    m_Y: 273
+    m_Width: 1
+    m_Height: 10
+  - m_X: 99
+    m_Y: 378
+    m_Width: 10
+    m_Height: 7
+  - m_X: 109
+    m_Y: 526
+    m_Width: 11
+    m_Height: 13
+  - m_X: 120
+    m_Y: 673
+    m_Width: 3
+    m_Height: 20
+  - m_X: 135
+    m_Y: 372
+    m_Width: 23
+    m_Height: 6
+  - m_X: 158
+    m_Y: 445
+    m_Width: 1
+    m_Height: 7
+  - m_X: 159
+    m_Y: 518
+    m_Width: 8
+    m_Height: 8
+  - m_X: 167
+    m_Y: 591
+    m_Width: 7
+    m_Height: 9
+  - m_X: 174
+    m_Y: 663
+    m_Width: 4
+    m_Height: 10
+  - m_X: 178
+    m_Y: 735
+    m_Width: 2
+    m_Height: 11
+  - m_X: 65
+    m_Y: 790
+    m_Width: 3
+    m_Height: 30
+  - m_X: 65
+    m_Y: 867
+    m_Width: 7
+    m_Height: 2
+  - m_X: 72
+    m_Y: 938
+    m_Width: 33
+    m_Height: 3
+  - m_X: 105
+    m_Y: 1010
+    m_Width: 918
+    m_Height: 13
+  - m_X: 708
+    m_Y: 59
+    m_Width: 2
+    m_Height: 13
+  - m_X: 781
+    m_Y: 52
+    m_Width: 8
+    m_Height: 20
+  - m_X: 770
+    m_Y: 206
+    m_Width: 1
+    m_Height: 2
+  - m_X: 781
+    m_Y: 53
+    m_Width: 44
+    m_Height: 19
+  - m_X: 864
+    m_Y: 52
+    m_Width: 11
+    m_Height: 1
+  - m_X: 875
+    m_Y: 119
+    m_Width: 5
+    m_Height: 5
+  - m_X: 880
+    m_Y: 189
+    m_Width: 2
+    m_Height: 6
+  - m_X: 1012
+    m_Y: 0
+    m_Width: 11
+    m_Height: 51
+  - m_X: 123
+    m_Y: 818
+    m_Width: 3
+    m_Height: 49
+  - m_X: 113
+    m_Y: 820
+    m_Width: 13
+    m_Height: 47
+  - m_X: 139
+    m_Y: 1008
+    m_Width: 884
+    m_Height: 15
+  - m_X: 180
+    m_Y: 807
+    m_Width: 3
+    m_Height: 11
+  - m_X: 183
+    m_Y: 936
+    m_Width: 6
+    m_Height: 2
+  - m_X: 189
+    m_Y: 1004
+    m_Width: 834
+    m_Height: 19
+  - m_X: 469
+    m_Y: 270
+    m_Width: 65
+    m_Height: 2
+  - m_X: 469
+    m_Y: 270
+    m_Width: 44
+    m_Height: 3
+  - m_X: 576
+    m_Y: 272
+    m_Width: 20
+    m_Height: 4
+  - m_X: 646
+    m_Y: 271
+    m_Width: 62
+    m_Height: 4
+  - m_X: 646
+    m_Y: 271
+    m_Width: 40
+    m_Height: 5
+  - m_X: 747
+    m_Y: 275
+    m_Width: 24
+    m_Height: 2
+  - m_X: 825
+    m_Y: 265
+    m_Width: 29
+    m_Height: 12
+  - m_X: 882
+    m_Y: 259
+    m_Width: 20
+    m_Height: 6
+  - m_X: 1001
+    m_Y: 90
+    m_Width: 22
+    m_Height: 28
+  - m_X: 938
+    m_Y: 118
+    m_Width: 14
+    m_Height: 24
+  - m_X: 937
+    m_Y: 119
+    m_Width: 15
+    m_Height: 23
+  - m_X: 952
+    m_Y: 325
+    m_Width: 71
+    m_Height: 698
+  - m_X: 937
+    m_Y: 256
+    m_Width: 15
+    m_Height: 3
+  - m_X: 996
+    m_Y: 142
+    m_Width: 3
+    m_Height: 114
+  - m_X: 985
+    m_Y: 209
+    m_Width: 14
+    m_Height: 47
+  - m_X: 999
+    m_Y: 280
+    m_Width: 24
+    m_Height: 743
+  - m_X: 235
+    m_Y: 874
+    m_Width: 7
+    m_Height: 3
+  - m_X: 242
+    m_Y: 930
+    m_Width: 8
+    m_Height: 6
+  - m_X: 342
+    m_Y: 342
+    m_Width: 2
+    m_Height: 6
+  - m_X: 407
+    m_Y: 345
+    m_Width: 5
+    m_Height: 3
+  - m_X: 466
+    m_Y: 343
+    m_Width: 2
+    m_Height: 2
+  - m_X: 513
+    m_Y: 339
+    m_Width: 2
+    m_Height: 4
+  - m_X: 571
+    m_Y: 339
+    m_Width: 5
+    m_Height: 4
+  - m_X: 628
+    m_Y: 343
+    m_Width: 11
+    m_Height: 1
+  - m_X: 205
+    m_Y: 431
+    m_Width: 4
+    m_Height: 14
+  - m_X: 277
+    m_Y: 393
+    m_Width: 15
+    m_Height: 3
+  - m_X: 411
+    m_Y: 401
+    m_Width: 1
+    m_Height: 11
+  - m_X: 515
+    m_Y: 406
+    m_Width: 1
+    m_Height: 6
+  - m_X: 516
+    m_Y: 473
+    m_Width: 110
+    m_Height: 550
+  - m_X: 626
+    m_Y: 406
+    m_Width: 2
+    m_Height: 5
+  - m_X: 209
+    m_Y: 500
+    m_Width: 8
+    m_Height: 18
+  - m_X: 217
+    m_Y: 567
+    m_Width: 5
+    m_Height: 24
+  - m_X: 222
+    m_Y: 634
+    m_Width: 14
+    m_Height: 29
+  - m_X: 236
+    m_Y: 728
+    m_Width: 30
+    m_Height: 7
+  - m_X: 266
+    m_Y: 797
+    m_Width: 16
+    m_Height: 8
+  - m_X: 686
+    m_Y: 343
+    m_Width: 61
+    m_Height: 1
+  - m_X: 795
+    m_Y: 344
+    m_Width: 11
+    m_Height: 1
+  - m_X: 793
+    m_Y: 395
+    m_Width: 2
+    m_Height: 1
+  - m_X: 792
+    m_Y: 447
+    m_Width: 1
+    m_Height: 1
+  - m_X: 282
+    m_Y: 864
+    m_Width: 22
+    m_Height: 10
+  - m_X: 304
+    m_Y: 927
+    m_Width: 2
+    m_Height: 3
+  - m_X: 516
+    m_Y: 478
+    m_Width: 165
+    m_Height: 545
+  - m_X: 733
+    m_Y: 463
+    m_Width: 5
+    m_Height: 35
+  - m_X: 785
+    m_Y: 498
+    m_Width: 7
+    m_Height: 1
+  - m_X: 250
+    m_Y: 1000
+    m_Width: 773
+    m_Height: 23
+  - m_X: 250
+    m_Y: 997
+    m_Width: 56
+    m_Height: 26
+  - m_X: 854
+    m_Y: 335
+    m_Width: 169
+    m_Height: 10
+  - m_X: 892
+    m_Y: 396
+    m_Width: 131
+    m_Height: 52
+  - m_X: 902
+    m_Y: 329
+    m_Width: 121
+    m_Height: 170
+  - m_X: 926
+    m_Y: 329
+    m_Width: 97
+    m_Height: 694
+  - m_X: 894
+    m_Y: 396
+    m_Width: 129
+    m_Height: 103
+  - m_X: 898
+    m_Y: 335
+    m_Width: 125
+    m_Height: 164
+  - m_X: 256
+    m_Y: 494
+    m_Width: 15
+    m_Height: 6
+  - m_X: 292
+    m_Y: 460
+    m_Width: 5
+    m_Height: 34
+  - m_X: 285
+    m_Y: 465
+    m_Width: 12
+    m_Height: 29
+  - m_X: 342
+    m_Y: 454
+    m_Width: 5
+    m_Height: 6
+  - m_X: 398
+    m_Y: 454
+    m_Width: 13
+    m_Height: 9
+  - m_X: 397
+    m_Y: 507
+    m_Width: 1
+    m_Height: 9
+  - m_X: 271
+    m_Y: 548
+    m_Width: 26
+    m_Height: 18
+  - m_X: 271
+    m_Y: 548
+    m_Width: 5
+    m_Height: 19
+  - m_X: 276
+    m_Y: 619
+    m_Width: 13
+    m_Height: 15
+  - m_X: 284
+    m_Y: 701
+    m_Width: 5
+    m_Height: 27
+  - m_X: 284
+    m_Y: 725
+    m_Width: 19
+    m_Height: 3
+  - m_X: 303
+    m_Y: 776
+    m_Width: 720
+    m_Height: 21
+  - m_X: 319
+    m_Y: 776
+    m_Width: 704
+    m_Height: 88
+  - m_X: 344
+    m_Y: 776
+    m_Width: 679
+    m_Height: 151
+  - m_X: 353
+    m_Y: 765
+    m_Width: 670
+    m_Height: 215
+  - m_X: 354
+    m_Y: 765
+    m_Width: 669
+    m_Height: 258
+  - m_X: 347
+    m_Y: 765
+    m_Width: 676
+    m_Height: 162
+  - m_X: 336
+    m_Y: 723
+    m_Width: 11
+    m_Height: 2
+  - m_X: 347
+    m_Y: 560
+    m_Width: 19
+    m_Height: 6
+  - m_X: 366
+    m_Y: 607
+    m_Width: 657
+    m_Height: 12
+  - m_X: 366
+    m_Y: 601
+    m_Width: 30
+    m_Height: 18
+  - m_X: 381
+    m_Y: 607
+    m_Width: 642
+    m_Height: 65
+  - m_X: 381
+    m_Y: 601
+    m_Width: 15
+    m_Height: 71
+  - m_X: 382
+    m_Y: 607
+    m_Width: 641
+    m_Height: 116
+  - m_X: 382
+    m_Y: 601
+    m_Width: 14
+    m_Height: 122
+  - m_X: 386
+    m_Y: 607
+    m_Width: 637
+    m_Height: 416
+  - m_X: 386
+    m_Y: 601
+    m_Width: 10
+    m_Height: 422
+  - m_X: 438
+    m_Y: 569
+    m_Width: 585
+    m_Height: 454
+  - m_X: 396
+    m_Y: 560
+    m_Width: 1
+    m_Height: 9
+  - m_X: 448
+    m_Y: 463
+    m_Width: 21
+    m_Height: 16
+  - m_X: 489
+    m_Y: 515
+    m_Width: 244
+    m_Height: 508
+  - m_X: 444
+    m_Y: 556
+    m_Width: 579
+    m_Height: 467
+  - m_X: 479
+    m_Y: 552
+    m_Width: 544
+    m_Height: 471
+  - m_X: 479
+    m_Y: 549
+    m_Width: 306
+    m_Height: 474
+  - m_X: 479
+    m_Y: 517
+    m_Width: 254
+    m_Height: 506
+  - m_X: 444
+    m_Y: 516
+    m_Width: 4
+    m_Height: 1
+  - m_X: 175
+    m_Y: 369
+    m_Width: 37
+    m_Height: 3
+  - m_X: 205
+    m_Y: 369
+    m_Width: 7
+    m_Height: 27
+  - m_X: 208
+    m_Y: 349
+    m_Width: 4
+    m_Height: 47
+  - m_X: 489
+    m_Y: 504
+    m_Width: 192
+    m_Height: 519
+  - m_X: 515
+    m_Y: 479
+    m_Width: 166
+    m_Height: 544
+  m_fontInfo:
+    Name:
+    PointSize: 0
+    Scale: 0
+    CharacterCount: 0
+    LineHeight: 0
+    Baseline: 0
+    Ascender: 0
+    CapHeight: 0
+    Descender: 0
+    CenterLine: 0
+    SuperscriptOffset: 0
+    SubscriptOffset: 0
+    SubSize: 0
+    Underline: 0
+    UnderlineThickness: 0
+    strikethrough: 0
+    strikethroughThickness: 0
+    TabWidth: 0
+    Padding: 0
+    AtlasWidth: 0
+    AtlasHeight: 0
+  atlas: {fileID: 0}
+  m_AtlasWidth: 1024
+  m_AtlasHeight: 1024
+  m_AtlasPadding: 7
+  m_AtlasRenderMode: 4165
+  m_glyphInfoList: []
+  m_KerningTable:
+    kerningPairs: []
+  m_FontFeatureTable:
+    m_GlyphPairAdjustmentRecords: []
+  fallbackFontAssets: []
+  m_FallbackFontAssetTable: []
+  m_CreationSettings:
+    sourceFontFileName:
+    sourceFontFileGUID: c0189643a4eb64f9fbc14c998fe3b062
+    pointSizeSamplingMode: 1
+    pointSize: 70
+    padding: 7
+    packingMode: 4
+    atlasWidth: 1024
+    atlasHeight: 1024
+    characterSetSelectionMode: 7
+    characterSequence: "thタイ 1234567890\nไม่​สามารถ​ดื่ม​ได้​ขณะ​ปัสสาวะ\nไม่​สามารถ​ใช้​ที่นี่​ได้\nตอนนี้​ยัง​ไม่​กล้า​ใช้​เลย...\nไม่​สามารถ​วาง​บน​บันไดเลื่อน​ได้\nได้รับ​น้ำ 1 ขวด\nงอก​ขึ้นมา​แล้ว\nหาย​ไป​แล้ว\nล่องหน​อยู่​แล้ว\nสถานะ​ล่องหน​หมด​ไป​แล้ว\nตัวจับเวลา​ยัง​ทำงาน​อยู่ (เหลือ​อีก {0} นาที)\nตัวจับเวลา​ของ​กุญแจมือ​สิ้นสุด​แล้ว\nแคชชวล\nง่าย\nออริจินัล\nไวเบรเตอร์: ปิด\nไวเบรเตอร์: เบา\nไวเบรเตอร์: แรง\nไวเบรเตอร์: สุ่ม\nต้อง​ถอด​เสื้อผ้า​ก่อน​จึง​จะ​ลอง​สวม​ได้\nเสื้อ​โค้ท\nเสื้อ​ฮู้ด\nใส่​กางเกงใน\nใส่​เสื้อชั้นใน\nเก็บ​ลูกกุญแจ​กุญแจมือ\nเก็บ​รีโมต​ไวเบรเตอร์\nสกิล :\nกึ่ง​เปลือย\nมี​คน​อยู่​ใกล้ๆ\nโดน​แสง\nอยู่​ห่าง​จาก​เสื้อผ้า\nกลางวัน\nกำลัง​ปัสสาวะ\nสภาพ : ยอดเยี่ยม\nสภาพ : ดี\nสภาพ : ปกติ\nเครื่องซักผ้า {0} นาที\nล่องหน\nกุญแจมือ​ตั้งเวลา {0} นาที\nภารกิจ​สุ่ม\nความ​เสี่ยง​ถูก​จับได้\nจำกัด​การ​มองเห็น\nใส่​กุญแจมือ (ไพล่​หลัง)\nใส่​กุญแจมือ (ติด​กับ​สิ่งของ​ตรงหน้า)\nบอดี้​เพนต์\nถูก​มอง​อยู่\nโบนัส​ทำ​สำเร็จ​ต่อเนื่อง : {0}\nระดับ​ความ​ยาก : {0}\nกำลัง​ถึง​จุด​สุดยอด\nเสื้อ​โค้ท\nพลังใจ​ใกล้​หมด​แล้ว\nไม่ได้​ใส่​กุญแจมือ​แบบ​ใช้​ลูกกุญแจ\nไม่มี​ลูกกุญแจ​กุญแจมือ\nไม่มี​รีโมต​ไวเบรเตอร์\nยัง​ไม่​กล้า​ถอด​ชุดชั้นใน...\nใส่​เสื้อผ้า​อยู่​แล้ว\nปรับ​ขนาด​หน้าอก​ให้​เข้า​กับ​คอสตูม​แล้ว\nไม่​กล้า​เปิดเผย​ร่างกาย​ตอน​กลางวัน\nพลังใจ​ไม่​พอ\nไม่​สามารถ​ถอด​เสื้อผ้า​ขณะ​ย่อตัว​ได้\nแขน​ถูก​พันธนาการ​อยู่ ทำ​ไม่ได้\nทำ​ไม่ได้​ขณะ​ย่อตัว\nตอนนี้​ทำ​ไม่ได้\nปลดล็อก​สำเร็จ\nปลดล็อก​ไม่​สำเร็จ\nไม่​สามารถ​เดินทาง​ได้​ขณะ​มี​เสื้อผ้า​อยู่​ใน​เครื่องซักผ้า\nยัง​ไม่​กล้า​ไป​ที่ {0}\nถ้า​ไม่​ใส่​เสื้อโค้ท​ก็​กลับ​บ้าน​ไม่ได้\nถ้า​ไม่​ใส่​เสื้อโค้ท​ก็​ออก​ไป​ไม่ได้\nไม่​สามารถ​เดินทาง​ได้​ระหว่าง​ภารกิจ​โดรน\nไม่​สามารถ​เดินทาง​ได้​ระหว่าง​หยุด​เวลา\nไม่​สามารถ​เดินทาง​ได้​ระหว่าง​ภารกิจ​สุ่ม\nมี​คน​ใช้​อยู่\nเปิด\nล็อก​ประตู\nล็อก​แล้ว\nปลดล็อก​แล้ว\nล็อก​อยู่\nไม่มี​สินค้า\nไม่​กล้า​ถอด​เสื้อผ้า\nต้อง​ใส่​เสื้อผ้า​จึง​จะ​ใช้​ได้\nเครื่องซักผ้า​กำลัง​ทำงาน (เหลือ​อีก {0} นาที)\nต้อง​เปิดเผย​ร่างกาย​ด้าน​หน้า​ก่อน​จึง​จะ​ทำ​ได้\nทำ​ไม่ได้​เพราะ​ไม่ใช่​ฟุตะนาริ\nบอดี้เพนต์​เริ่ม​หลุด​ลอก​แล้ว\nบอดี้เพนต์​หลุด​ไป​พอสมควร​แล้ว\nบอดี้เพนต์​หลุด​หมด​แล้ว\nสกิล​หยุด​เวลา​ถูก​ปิด​อยู่\nสวมใส่​ไม่ได้​เพราะ​ไม่ใช่​ฟุตะนาริ\nผล​ล่องหน​หมด​แล้ว\nไม่มี​เครื่อง​พิสตัน\nเครื่อง​พิสตัน: ปิด\nเครื่อง​พิสตัน: ช้า\nเครื่อง​พิสตัน: กลาง\nเครื่อง​พิสตัน: เร็ว\nเครื่อง​พิสตัน: สุ่ม\nไม่มี​ดิลโด้\nเปลี่ยน\nว่าง\nยกเลิก\nใช่\nไม่\n{0} ครั้ง\nยืนยัน\nตกลง\nเลือก\nปลดล็อก​การ​ขาย​คอสตูม\nปลดล็อก​การ​ขาย​ไอเทม\nคะแนน​สูงสุด\nอัตรา​ความ​สำเร็จ\nรับ​แล้ว\nรับ\nวาง​ขาย​ใน​ร้านค้า​แล้ว\nได้รับ {0} RP\nตัวคูณ RP\nตัวคูณ RP (คูณ​ทบ)\n(ตัวคูณ RP จาก​การ​อัปเกรด​อุปกรณ์)\nความ​เสี่ยง​ถูก​จับได้\nอัตรา​การ​เต้น​ของ​หัวใจ\nสตามินา​สูงสุด\nปริมาณ​เพิ่ม​ของ​เกจ​เอ็กซ์ตาซี\nปริมาณ​เพิ่ม​ของ​เกจ​ภารกิจ\nปริมาณ​ใช้​เกจ​สโลว์\nการ​ลด​คูลดาวน์​สกิล\nRP ที่​เสีย​เมื่อ​เปิดเผย​ร่างกาย​ล้มเหลว\nEXP แรงก์​ที่​เสีย​เมื่อ​เปิดเผย​ร่างกาย​ล้มเหลว\nการ​ใช้​พลังใจ\nความเร็ว​ปลดล็อก​กุญแจมือ\nบันทึก​แล้ว\nตัวคูณ RP +{0}%\nปรับแต่ง : {0}\nปลดล็อก​เมื่อ​ถึง​แรงก์ {0}\nสุ่ม\nภารกิจ​สุ่ม\nความเร็ว​ขณะ​วิ่ง\nRP ที่​ได้รับ\nRP ที่​มี\nไม่​สามารถ​เปลี่ยน​อุปกรณ์​ได้​ระหว่าง​สโลว์\nความเร็ว​ฟื้นฟู​สตามินา\nตัวคูณ RP\nเปิด​เสื้อโค้ท : {0}\nใส่​เสื้อโค้ท : {0}\nเปิด​ก้น : {0}\nวิ่ง : {0}\nย่อตัว : {0}\n\nเมนู : {0}\nเมนู​ระบบ : {0}\nไม่​สามารถ​วาง​เพิ่ม​ได้​อีก\nไม่มี​ที่​ให้​วาง\nการ​ปรับแต่ง​ปัจจุบัน​จะ​หาย​ไป<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nบันทึก​ทับ​การ​ปรับแต่ง​ปัจจุบัน​ลง​เซ็ต​ของ​ฉัน {0}<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nทรง​ผม\nรีเซ็ต​การ​ตั้งค่า​ร่างกาย<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nรีเซ็ต​การ​ตั้งค่า​ใบหน้า<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nไม่​สามารถ​เริ่ม​ได้​ขณะ​สวม​ชุดลำลอง\nมี​ภารกิจ​โดรน​อื่น​กำลัง​ดำเนิน​อยู่\nทำ​ไม่ได้​ระหว่าง​ภารกิจ​สุ่ม\nยัง​ไม่​ตรง​ตาม​เงื่อนไข​เริ่มต้น\nยกเลิก​ภารกิจ​โดรน<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nแรงก์​เปิดเผย​ร่างกาย​ไม่​พอ\nทำ​ไม่ได้​เพราะ​มี​คน​สงสัย​อยู่\nไม่​สามารถ​เดินทาง​ด่วน​ได้​ขณะ​กึ่ง​เปลือย\nม่าน\nประตู\nเสื้อ​โค้ท\nเครื่องซักผ้า\nตู้​กด​น้ำ\nตู้​เสื้อผ้า\nPC\nนั่ง\nดัน\nดิลโด้\nชักโครก\nกด​อินเตอร์คอม\nหยิบ​สินค้า\nวาง​สินค้า\nRP/วินาที\nผ่าน\nเสร็จสิ้น\nวิ่ง​อัตโนมัติ\nไล่​ตาม\nดิลโด้\nรีโมต​ไวเบรเตอร์\nกุญแจมือ\nรีโมต​เครื่อง​พิสตัน\nหยุด​เวลา\nเมนู​วงแหวน 1 เปลี่ยน​แล้ว\nช่วย​ตัวเอง​ด้วย​ดิลโด้\nวาง​ดิลโด้\nหยิบ​ดิลโด้\nเลื่อน​ดิลโด้​ไป​ทาง​ช่องคลอด\nเลื่อน​ดิลโด้​ไป​ทาง​ทวาร\nไม่มี​ดิลโด้\nยัง​ไม่ได้​วาง​ดิลโด้\nวาง​ดิลโด้​ไว้​แล้ว\nเลื่อน​ไป​แล้ว\nทำ​ไม่ได้​ขณะ​ช่วย​ตัวเอง\nไม่​กล้า​เปิดเผย​ร่างกาย​ตอน​กลางวัน\nไม่​สามารถ​รอ​ใน​พื้นที่​นี้​ได้\nไม่​สามารถ​รอ​ใน​ลิฟต์​ได้\nไม่​สามารถ​รอ​บน​บันไดเลื่อน​ได้\nทำ​ไม่ได้​ระหว่าง​หยุด​เวลา\nทำ​ไม่ได้​ระหว่าง​ภารกิจ​สุ่ม\nฆ่า​เวลา​จน​ถึง​กลางคืน​ไหม?\nฆ่า​เวลา​จน​ถึง​กลางวัน​ไหม?\n<n>เพราะ​กึ่ง​เปลือย​อยู่ จึง​ต้อง​รอ 10 วินาที<n>โดย​ไม่​ให้​ใคร​เห็น\n<n>ดิลโด้​ทั้งหมด​ที่​อยู่​นอก​บ้าน​จะ​ถูก​ทิ้ง\nเดินทาง​ด่วน​ได้​เฉพาะ​ใกล้​พอร์ทัล​เท่านั้น\nทำ​ไม่ได้​ระหว่าง​ภารกิจ​โดรน\nเดินทาง​ด่วน​ถูก​ปิด​โดย​สกิล\nนั่ง\nฝา​ชักโครก\nกด​ชักโครก\nขึ้น​ไป​ยืน​บน\nใส่​เข้า​ช่องคลอด\nใส่​เข้า​ทวาร\nใส่​เข้า​ปาก\nเก็บ​คืน\nปิด\nเปิด\n1 นาที\n3 นาที\n5 นาที\nผล​ของ​อุปกรณ์\nความ​ผิด​สังเกต\nผล​การ​อัปเกรด\nเซ็ต​ของ​ฉัน\nไม่​สามารถ​สวม​ชุดลำลอง​ได้​ระหว่าง​ภารกิจ​โดรน\nสวม​ชุดลำลอง​ได้​เฉพาะ​ตอน​อยู่​ใกล้​เสื้อโค้ท\nเครื่อง​ประดับ\nคอสตูม\nบันทึก​ทับ​คอสตูม​ที่​สวม​อยู่​ลง​เซ็ต​ของ​ฉัน {0}<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nจำนวน​ที่​สวม:\nถึง​จำนวน​สวม​ใส่​สูงสุด​แล้ว\nการ​รอ​ถูก​ยกเลิก​เพราะ​มี​คน​เห็น\nบันทึก​ทับ​ไหม?\nแรงก์​ลด​ลง​เป็น {0}\nเสีย {0} EXP\nเสีย RP ที่​ได้รับ {0}\nเก็บ​ของ​ที่​อยู่​ข้าง​นอก​คืน​แล้ว\nอัตรา​ความ​สำเร็จ​ภารกิจ: {0}%\nรีเซ็ต​มุม​มอง<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nรีเซ็ต​ทุก​อย่าง<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nรีเซ็ต​ปุ่ม​ทั้งหมด<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nบันทึก​การ​เปลี่ยนแปลง​ไหม?\nตัวคูณ​จำนวน NPC ใน​ห้าง​ตอน​กลางวัน\nตัวคูณ​จำนวน NPC ใน ??? ตอน​กลางวัน\nรีเซ็ต​อัตรา​การ​ปรากฏ<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nรีเซ็ต​เป็น​ค่า​เริ่มต้น<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nRP ไม่​พอ\nถึง​จำนวน​ที่​ถือ​ได้​สูงสุด​แล้ว\nซื้อ {0} แล้ว\nไม่มี​ผล\nอัปเกรด​ได้​ที่​แรงก์ {0}\nผล​การ​อัปเกรด :\nตัวคูณ RP +{0}%\nตัวคูณ RP {0}%\nยัง​ไม่ได้​เรียนรู้​สกิล​ติดตัว​ใดๆ\nเก็บ​ของ​ที่​วาง​ไว้​ทั้งหมด<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nEXP ที่​ต้องการ : {0}\nภารกิจ​โดรน\nแรงก์​เปิดเผย​ร่างกาย : {0}\nช่อง​ว่าง\nข้อมูล​เสียหาย\nข้อมูล​เวอร์ชัน​เต็ม\nเวลา​เล่น : {0}\nสำหรับ​ผู้​ที่​อยาก​เล่น​แบบ​สบายๆ<n>ถูก​จับได้​ช้า​ลง<n>ไม่​เสีย​อะไร​เลย​แม้​จะ GAME OVER\nสำหรับ​ผู้​ที่​ไม่​ถนัด​เล่น​เกม<n>ถูก​จับได้​ช้า​ลง<n>สตามินา​เพิ่ม​ขึ้น​และ​ฟื้นฟู​เร็ว​ขึ้น\nสำหรับ​ผู้​ที่​อยาก​สัมผัส​ความ​ตื่นเต้น​สมจริง<n>ระดับ​ความ​ยาก​ที่​ให้​ประสบการณ์​แบบ​ต้นฉบับ\nปลดล็อก​เมื่อ​เรียนรู้ {0}\nเรียนรู้\nอัปเกรด\n<n><n>สกิล​ติดตัว: เปิด/ปิด​ได้​ที่ PC ใน​บ้าน\nกำลัง​นอน...\nกำลัง​รอ...\nกลับ​ไป​หน้า​ไตเติ้ล​โดย​ไม่​บันทึก<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nวิธี​เล่น\nบ้าน\nวิธี​ควบคุม\nวิธี​ควบคุม (เกมแพด)\nวิธี​ควบคุม (มือ​เดียว)\nกติกา\nความ​ผิด​สังเกต\nอัปเกรด​อุปกรณ์\nปัสสาวะ\nเดินทาง​ด่วน\nไอเทม​ประเภท​ไวเบรเตอร์\nไอเทม​ประเภท​กุญแจมือ\nบอดี้​เพนต์\nเครื่อง​พิสตัน\nชุดลำลอง\nล่องหน\nทาง​ม้าลาย\nทาง​เข้า\nเคาน์เตอร์​คิด​เงิน\nลาน​น้ำพุ\nเขาวงกต\nสะพาน​ลอย\nภารกิจ​โดรน​สำเร็จ\nภารกิจ​สุ่ม​สำเร็จ\nเพิ่ม​จุด​เดินทาง​ด่วน​ใหม่​แล้ว\nผ่าน​ภารกิจ​และ​ภารกิจ​โดรน​ทั้งหมด\nทำ​คะแนน​สูงสุด {0} RP ขึ้น​ไป\nผ่าน​ภารกิจ​ทั้งหมด​ใน {0}\nผ่าน​ภารกิจ​ใน {0} แล้ว {1}%\nผ้า​ปิด​ตา\nกุญแจมือ​ตั้งเวลา\nกุญแจมือ​แบบ​ใช้​ลูกกุญแจ\nเครื่อง​พิสตัน​ทวาร\nเครื่อง​พิสตัน​จู๋\nเครื่อง​พิสตัน​ช่องคลอด\nไวเบรเตอร์\nไข่​สั่น​หัวนม\nไข่​สั่น​คลิตอริส\nเมื่อ​สวม​จะ​มองเห็น​ได้​แคบ​ลง\nเมื่อ​ใส่​แล้ว​จะ​ทำ​แอคชัน​ส่วนใหญ่​ไม่ได้ การ​ปลดล็อก​ต้อง​ใช้​เวลา​ระยะ​หนึ่ง\nกุญแจมือ​ที่​ปลดล็อก​ไม่ได้​จนกว่า​จะ​ครบ​เวลา​ที่​ตั้ง​ไว้ แต่​ถ้า​กลับ​ถึง​บ้าน​ตัวจับเวลา​จะ​สิ้นสุด​ลง จะ​ผ่าน​เงื่อนไข​ภารกิจ​ได้​เฉพาะ​ตอน​ที่​ยัง​มี​เวลา​เหลือ\nกุญแจมือ​ที่​ปลดล็อก​ได้​เมื่อ​มี​ลูกกุญแจ ไม่​นับ​เป็น​เงื่อนไข​ภารกิจ\nควบคุม​ได้​ด้วย​รีโมต​เครื่อง​พิสตัน\nควบคุม​ได้​ด้วย​รีโมต​ไวเบรเตอร์\nบอดี้​ออยล์\nตรา​ราคะ\nภาพ​ขีดเขียน\nแทททู (ความ​มืด)\nแทททู (ดอกไม้ 1)\nแทททู (ดอกไม้ 2)\nแทททู (ดอกบัว)\nแทททู (ปีศาจ)\nแทททู (ทาส)\nบันนี่\nแม่ชี\nสาว​วัว\nทั่วไป (อวัยวะ​เพศ)\nทั่วไป (ศีรษะ)\nทั่วไป (ขา)\nทั่วไป (ร่างกาย​ท่อน​บน)\nชุด​แจ็กเก็ต​ขนเป็ด\nจั๊มสูท\nโพนี่​ลาเท็กซ์\nผู้​คุม​เรือนจำ\nคอสเพลย์​สัตว์\nนินจา\nชุด​นักเรียน\nชุด​นักเรียน A\nคอสเพลย์​ซัคคิวบัส\nสูท A\nสูท B\nสเวตเตอร์​ผู้ใหญ่\nเมด​แท็กติคอล\nไวลด์บีสต์\nหู​กระต่าย\nฮาร์เนส​ท่อน​บน\nฮาร์เนส​ท่อน​ล่าง\nแจ็กเก็ต\nที่​ปิด​จุก\nรองเท้า\nถุงเท้า\nเสื้อ\nระบาย​แขน\nม่าน​หน้าอก\nเสื้อ\nผ้า​คลุม​หน้า\nผ้า​คลุม​ผม\nลีโอทาร์ด\nกางเกงใน\nรองเท้า\nระบาย​ไหล่\nผ้า​พัน​คอ\nถุงเท้า\nบูท​ลาย​วัว\nบรา​ลาย​วัว\nปลอก​คอ​กระดิ่ง\nถุงมือ​ลาย​วัว\nที่​คาด​ผม​วัว\nกางเกงใน​ลาย​วัว\nปลั๊ก​หาง​วัว\nพลาสเตอร์​ปิด​แผล (อวัยวะ​เพศ)\nมือ​สุภาพบุรุษ (อวัยวะ​เพศ)\nแครอท\nยันต์ (อวัยวะ​เพศ)\nลูกปัด​ทวาร\nปลั๊ก​ทวาร\nปลั๊ก​ทวาร​เรือง​แสง\nแผ่น​แปะ​ปิด​จุด​ซ่อนเร้น\nปลั๊ก​หาง\nปลั๊ก​หาง​กระต่าย\nแถบ​ดำ​ปิด​ตา\nผ้า​ปิด​ตา (ผ้า​พันแผล)\nแว่นตา\nแว่น​กันแดด\nที่​อุด​ปาก\nหน้ากาก​อนามัย\nผ้า​ปิด​ตา\nจุก​นม​หลอก\nหมวก​ตำรวจ\nบูท​ส้น​สูง\nบูท​ยาว\nบูท\nสาย​รัด​ถุงน่อง\nรองเท้า​ส้น​สูง\nถุงน่อง\nถุงน่อง​ตาข่าย\nถุงน่อง​ตาข่าย (สี​เข้ม)\nถุงน่อง​ตาข่าย​ละเอียด\nถุงน่อง​ตาข่าย​ละเอียด (สี​เข้ม)\nถุงเท้า​ยาว​เหนือ​เข่า\nถุงน่อง​ลูกไม้\nถุงน่อง​ลูกไม้ (สี​เข้ม)\nถุงน่อง​ลาย​ทาง\nรองเท้า​ส้น​เข็ม\nรองเท้า​บูท​กัน​ฝน\nรองเท้า​ผ้าใบ\nปลอก​คอ (สำหรับ​บำเรอ​กาม)\nพลาสเตอร์​ปิด​แผล (หัวนม)\nเสื้อ​ตาข่าย\nเสื้อชั้นใน\nบิกินี่​ท่อน​บน​แบบ​เปิด\nบิกินี่​ท่อน​ล่าง​แบบ​เปิด​เป้า\nถุงยาง​อนามัย\nจิว​หัวนม​รูป​ไม้กางเขน\nถุงมือ​ยาว\nมือ​สุภาพบุรุษ (หน้าอก)\nถุงมือ\nฮาร์เนส\nป้าย​โรคจิต\nมัด​เชือก​ลาย​กระดอง​เต่า\nปลอก​คอ\nกางเกงใน\nผ้า​พัน​คอ\nเนคไท\nถุงมือ​ตาข่าย\nจิว​หัวนม\nที่​ปิด​จุก\nยันต์ (หัวนม)\nเฟอร์\nถุงมือ​หนัง​ยาว\nกางเกงใน​ลูกไม้\nเสื้อ​กันฝน\nกระเป๋า​นักเรียน\nชุด​ว่าย​น้ำ​นักเรียน\nชุด​ว่าย​น้ำ​แข่งขัน\nไมโคร​บิกินี่​ท่อน​บน\nไมโคร​บิกินี่​ท่อน​ล่าง\nชุด​ยาง\nชุด​สลิงช็อต\nบูท​ยาว\nแจ็กเก็ต​ขนเป็ด\nเสื้อ​ไหมพรม\nบูท\nจั๊มสูท\nเข็มขัด​สะโพก\nบูท\nปลอก​คอ\nหู\nหน้ากาก​เต็ม​หน้า\nถุงมือ\nที่​สวม​ศีรษะ\nที่​ปิด​จุก\nหาง\nเสื้อ\nบูท\nหมวก​แก๊ป\nลีโอทาร์ด\nกางเกง​ขา​สั้น\nแจ็กเก็ต\nกระเป๋า​รัด​ขา\nหู​แมว\nหู​จิ้งจอก\nรองเท้า\nถุงมือ\nหาง\nบูท\nผ้า​ปิด​หน้า\nหน้ากาก\nกางเกงใน\nแขน​เสื้อ\nเสื้อ\nกระเป๋า\nสร้อย​ข้อมือ\nต่างหู\nสร้อย​คอ\nโบว์\nรองเท้า\nกระโปรง\nถุงเท้า\nคาร์ดิแกน (ฤดู​ร้อน)\nเบลเซอร์\nคาร์ดิแกน (ฤดู​หนาว)\nเสื้อ​เชิ้ต (ฤดู​หนาว)\nเนคไท\nเสื้อ​เชิ้ต (ฤดู​ร้อน)\nเป้\nเสื้อ​ฮู้ด\nโบว์\nเสื้อ​เชิ้ต\nรองเท้า\nกระโปรง\nถุงเท้า\nเนคไท\nเขา\nกางเกงใน\nกระโปรง\nหาง\nเสื้อ\nปีก\nบัตร\nแจ็กเก็ต\nกางเกง​สูท\nกางเกงใน\nเสื้อ​เชิ้ต\nรองเท้า\nกระโปรง\nถุงน่อง\nโช้กเกอร์\nแจ็กเก็ต\nกางเกง​สูท\nรองเท้า\nเสื้อ\nปลอก​แขน\nปลอก​ขา\nกางเกงใน\nเสื้อ\nสาย​รัด​ข้อเท้า\nผ้า​กัน​เปื้อน\nเข็มขัด​ฮาร์เนส\nโช้กเกอร์\nกระเป๋า​รัด​ขา\nรองเท้า​โลฟเฟอร์\nชุด​เดรส\nโบว์\nแขน​เสื้อ\nถุงน่อง\nเข็มขัด\nขน​ฟู​ข้อเท้า\nขน​ฟู​ข้อมือ\nขน​ฟู​รอบ​คอ\nที่​ปิด​จุก​ขน​ฟู\nฮอต​แพนท์\nขน​ฟู​ต้นขา\nเก็บ​ลูกกุญแจ​กุญแจมือ​ทั้ง​ที่​ปิด​ตา​และ​กึ่ง​เปลือย​อยู่!\nลูกกุญแจ​กุญแจมือ​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ให้​ไป​เก็บ​ทั้ง​ที่​ปิด​ตา​อยู่ ทิศทาง​จะ​แสดง​บน​เข็มทิศ\nมี​กุญแจมือ​แบบ​ใช้​ลูกกุญแจ​และ​ลูกกุญแจ​กุญแจมือ และ​ยัง​ไม่ได้​ใส่​กุญแจมือ\nมี​ผ้า​ปิด​ตา และ​สกิล​มอง​ทะลุ​ปิด​อยู่\nกึ่ง​เปลือย\nเก็บ​ลูกกุญแจ​กุญแจมือ\nเก็บ​เสื้อโค้ท​ให้​ได้!\nเสื้อโค้ท​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ให้​ไป​เอา​มา​ทั้ง​ที่​เปลือย​อยู่ ทิศทาง​จะ​แสดง​บน​เข็มทิศ\nสวม​เสื้อโค้ท​อยู่\nสวม​เสื้อโค้ท\nเก็บ​เสื้อโค้ท​โดย​เริ่ม​จาก​จุด​สุ่ม!\nเสื้อโค้ท​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ตอน​เริ่ม​ตัวเอง​จะ​ถูก​ย้าย​ไป​ยัง​จุด​สุ่ม ทิศทาง​จะ​แสดง​บน​เข็มทิศ\nหา​เสื้อโค้ท​ให้​เจอ!\nเสื้อโค้ท​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ให้​ไป​หา​ทั้ง​ที่​เปลือย​อยู่ จะ​ไม่​แสดง​ทิศทาง\nหา​เสื้อโค้ท​โดย​เริ่ม​จาก​จุด​สุ่ม!\nเสื้อโค้ท​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ตอน​เริ่ม​ตัวเอง​จะ​ถูก​ย้าย​ไป​ยัง​จุด​สุ่ม จะ​ไม่​แสดง​ทิศทาง\nเก็บ​เสื้อโค้ท​ทั้ง​ที่​ใส่​ไวเบรเตอร์​อยู่!\nเสื้อโค้ท​และ​รีโมต​ไวเบรเตอร์​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ให้​ไป​หา​เสื้อโค้ท จะ​เก็บ​รีโมต​แล้ว​ปิด​ไวเบรเตอร์​ก่อน​ก็ได้ ทิศทาง​จะ​แสดง​บน​เข็มทิศ\nมี​ไวเบรเตอร์​และ​รีโมต​ไวเบรเตอร์\nหา​เสื้อโค้ท​ทั้ง​ที่​ใส่​ไวเบรเตอร์​อยู่!\nเสื้อโค้ท​และ​รีโมต​ไวเบรเตอร์​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ให้​ไป​หา​เสื้อโค้ท จะ​เก็บ​รีโมต​แล้ว​ปิด​ไวเบรเตอร์​ก่อน​ก็ได้ จะ​ไม่​แสดง​ทิศทาง\nเก็บ​ลูกกุญแจ​กุญแจมือ​ขณะ​กึ่ง​เปลือย​อยู่!\nลูกกุญแจ​กุญแจมือ​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ให้​ไป​เก็บ​ทั้ง​ที่​ใส่​กุญแจมือ​อยู่ ทิศทาง​จะ​แสดง​บน​เข็มทิศ\nหา​ลูกกุญแจ​กุญแจมือ​ขณะ​กึ่ง​เปลือย​อยู่!\nลูกกุญแจ​กุญแจมือ​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ให้​ไป​เก็บ​ทั้ง​ที่​ใส่​กุญแจมือ​อยู่ เข็มทิศ​จะ​ไม่​แสดง​ทิศทาง\nความ​ท้าทาย​สุดท้าย\nเก็บ​ลูกกุญแจ​กุญแจมือ​และ​เสื้อโค้ท​โดย​เริ่ม​จาก​จุด​สุ่ม!\nลูกกุญแจ​กุญแจมือ​และ​เสื้อโค้ท​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ตอน​เริ่ม​ตัวเอง​จะ​ถูก​ย้าย​ไป​ยัง​จุด​สุ่ม ทิศทาง​จะ​แสดง​บน​เข็มทิศ\nหา​ลูกกุญแจ​กุญแจมือ​และ​เสื้อโค้ท​โดย​เริ่ม​จาก​จุด​สุ่ม!\nลูกกุญแจ​กุญแจมือ​และ​เสื้อโค้ท​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ตอน​เริ่ม​ตัวเอง​จะ​ถูก​ย้าย​ไป​ยัง​จุด​สุ่ม จะ​ไม่​แสดง​ทิศทาง\nเสื้อโค้ท ลูกกุญแจ​กุญแจมือ และ​รีโมต​ไวเบรเตอร์​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ตอน​เริ่ม​ตัวเอง​จะ​ถูก​ย้าย​ไป​ยัง​จุด​สุ่ม ให้​ปลด​กุญแจมือ​ก่อน​แล้ว​จึง​ไป​เอา​เสื้อโค้ท จะ​ไม่​แสดง​ทิศทาง\nเก็บ​ลูกกุญแจ​กุญแจมือ​ขณะ​ใส่​ไวเบรเตอร์​และ​กึ่ง​เปลือย​อยู่!\nลูกกุญแจ​กุญแจมือ​ถูก​วาง​ไว้​ใน​แผนที่​เดียวกัน ให้​ไป​เก็บ​ทั้ง​ที่​ใส่​ไวเบรเตอร์​และ​กุญแจมือ​อยู่ ทิศทาง​จะ​แสดง​บน​เข็มทิศ\nร้าน​เสื้อผ้า\nร้าน​สะดวกซื้อ\nหน้า​คอนโด\nสวน​สาธารณะ\nย่าน​ที่​อยู่​อาศัย\nห้าง​สรรพสินค้า\nย่าน​ใจกลาง​เมือง\nผม​บ็อบ\nทรง​ผม​สาว​ทำงาน\nผม​ยาว​สง่า\nผม​แกละ​นางฟ้า\nบ็อบ​ฟู\nมัด​ครึ่ง​แกละ\nผม​ยาว\nผม​ประบ่า\nผม​ยาว​ปลาย​งอน\nทรง​ผม​ผ้า​พัน​คอ\nบ็อบ​ยาว​ปาน​กลาง\nหาง​ม้า\nลอน​เจ้าหญิง\nผม​กึ่ง​ยาว\nผม​สั้น\nแกละ​สั้น\nบ็อบ​ข้าง\nบ็อบ​ตรง\nทรง​เทคโน\nหาง​ม้า​ลอน\nทรง​วูล์ฟ\nผม​ยาว​ตรง\nผม​ยาว​ลอน\nชุด​บอดี้​เพนต์\nชุด​บอดี้​เพนต์ (ไม่​จำกัด)\nโดรน\nยา​ยกเลิก​ฟุตะนาริ\nยา​ฟุตะนาริ\nลูกกุญแจ​กุญแจมือ\nยา​ยกเลิก​ล่องหน\nยา​ล่องหน\nยา​ล่องหน (ไม่​จำกัด)\nน้ำ\nความ​สงสัย​จะ​เพิ่ม​ขึ้น​ช้า​ลง​ชั่ว​ระยะ​หนึ่ง ผล​จะ​ค่อยๆ​ลด​ลง​ตาม​เวลา​และ​หมด​ไป​หลัง​ผ่าน​ไป​ระยะ​หนึ่ง\nใช้​งาน​ได้​เหมือน “ชุด​บอดี้​เพนต์” แต่​ใช้​ซ้ำ​ได้ โดย​ตัวคูณ RP จะ​ถูก​ล็อก​ไว้​ที่ 0\nใช้​ซ้ำ​ได้ ถ้า​ใช้​นอก​บ้าน​แม้​แต่​ครั้ง​เดียว ภารกิจ​จะ​ไม่​นับ​ว่า​สำเร็จ​และ​จะ​ไม่​ได้​รับ RP จนกว่า​จะ​กลับ​บ้าน\nจะ​สามารถ​ใช้​ภารกิจ​โดรน​ได้\nคน​อื่น​จะ​มอง​ไม่​เห็น แต่​ตัวคูณ RP จะ​ลด​ลง 100% ผล​จะ​หมด​เมื่อ​สัมผัส​กับ​คน​อื่น\nใช้​งาน​ได้​เหมือน “ยา​ล่องหน” แต่​ใช้​ซ้ำ​ได้ โดย​ตัวคูณ RP จะ​ถูก​ล็อก​ไว้​ที่ 0\nอยู่​ที่ {0} ขณะ​กึ่ง​เปลือย\nอยู่​ที่ {0} ขณะ​เปลือย\nเดิน {0} ม. ขณะ​กึ่ง​เปลือย​และ​ปิด​ตา\nเดิน {0} ม. ขณะ​เปลือย​และ​ปิด​ตา\nพ่น​น้ำอสุจิ​ใส่​คนอื่น\nใช้​ตู้​กด​น้ำ​ขณะ​กึ่ง​เปลือย\nใช้​ตู้​กด​น้ำ​ขณะ​เปลือย\nเปิดเผย​ร่างกาย​ขณะ​ชำระเงิน​ที่​แคชเชียร์\nเดิน {0} ม. ขณะ​เปลือย​และ​ย่อตัว\nถึง​จุด​สุดยอด​ใกล้​คน​อื่น​ขณะ​กึ่ง​เปลือย\nวาง​เสื้อโค้ท​ไว้​นอก​ลิฟต์ แล้ว​ใช้​ลิฟต์​เดินทาง\nขึ้น​บันไดเลื่อน​ขณะ​กึ่ง​เปลือย\nขึ้น​บันไดเลื่อน​ขณะ​เปลือย\nเปิดเผย​ร่างกาย​ขณะ​ถูก​มอง\nกด​กริ่ง​แล้ว​รอ​หน้า​ประตู​ใน​สภาพ​กึ่ง​เปลือย\nกด​กริ่ง​แล้ว​รอ​หน้า​ประตู​ใน​สภาพ​เปลือย\nอวด​ส่วน​ของ​ร่างกาย​ที่​เปิดเผย\nอวด​ร่างกาย​เปลือย\nใน​ที่​ที่​มี​คน​เดิน​ผ่าน ใส่​กุญแจมือ​ติด​กับ​สิ่งของ​ขณะ​กึ่ง​เปลือย​หรือ​เปลือย\nเดิน {0} ม. ขณะ​ใส่​กุญแจมือ​และ​กึ่ง​เปลือย​หรือ​เปลือย\nอยู่​ใกล้​คน​อื่น​ขณะ​ใส่​กุญแจมือ​และ​กึ่ง​เปลือย​หรือ​เปลือย\nขึ้น​ลิฟต์​กับ​คนอื่น​ใน​สภาพ​กึ่ง​เปลือย\nขึ้น​ลิฟต์​กับ​คนอื่น​ใน​สภาพ​เปลือย\nเข้า​ไป​ใน​แสง​ขณะ​กึ่ง​เปลือย\nเข้า​ไป​ใน​แสง​ขณะ​เปลือย\nอยู่​ห่าง​จาก​เสื้อโค้ท {0} ชั้น\nอยู่​ห่าง​จาก​เสื้อโค้ท {0} ม.\nวาง​เสื้อโค้ท​ไว้​ใน​ห้อง​ลอง​เสื้อ แล้ว​ไป​ให้​ห่าง {0} ม.\nอยู่​ห่าง​จาก​เสื้อโค้ท {0} ชั้น\nเปลือย​กาย​ใน​ที่​ที่​มี​คน​เดิน​ผ่าน\nเปิดเผย​ร่างกาย​ใกล้​คน​อื่น\nเปลือย​กาย​ใกล้​คน​อื่น\nเปิดเผย​ร่างกาย​ด้าน​หน้า​ใน​ที่​ที่​มี​คน​เดิน​ผ่าน\nเปิด​ก้น​ใน​ที่​ที่​มี​คน​เดิน​ผ่าน\nเปิดเผย​ร่างกาย​ท่อน​บน​ใน​ที่​ที่​มี​คน​เดิน​ผ่าน\nปัสสาวะ​ใน​ที่​ที่​มี​คน​เดิน​ผ่าน\nทำ​ท่าโพส​ใน​ที่​ที่​มี​คน​เดิน​ผ่าน​ขณะ​กึ่ง​เปลือย​หรือ​เปลือย\nวาง​เสื้อผ้า​ไว้​นอก​คอนโด แล้ว​ขึ้น​ไป​ชั้น​บน​สุด\nวาง​เสื้อผ้า​ไว้​นอก​สะพาน​ลอย แล้ว​เดิน​ข้าม​สะพาน​ลอย\nนั่ง​บน​เก้าอี้​ขณะ​กึ่ง​เปลือย\nนั่ง​บน​เก้าอี้​ขณะ​เปลือย\nวาง​เสื้อผ้า​ไว้​นอก​ลิฟต์ แล้ว​เปลือย​กาย​จอด​ทุก​ชั้น\nวาง​เสื้อโค้ท​ไว้​นอก​ห้องน้ำ แล้ว​อยู่​ใน​ห้อง​ส้วม​โดย​เปิด​ประตู​ไว้\nใช้​ดิลโด้​ขณะ​กึ่ง​เปลือย​ใน​ที่​ที่​มี​คน​เดิน​ผ่าน\nใช้​ดิลโด้​ขณะ​เปลือย​ใน​ที่​ที่​มี​คน​เดิน​ผ่าน\nซัก​เสื้อผ้า​ด้วย​เครื่องซักผ้า\nตั้ง​ไวเบรเตอร์​เป็น​แรง​หรือ​สุ่ม แล้ว​เดิน {0} ม. ขณะ​กึ่ง​เปลือย\nตั้ง​ไวเบรเตอร์​เป็น​แรง​หรือ​สุ่ม แล้ว​เดิน {0} ม. ขณะ​เปลือย\nมือ​สมัครเล่น\nสาว​ซุกซน\nสาว​ไร้​ยางอาย\nสาว​โรคจิต\nสาว​หื่น\nสาว​ชอบ​เปิดเผย​ร่างกาย\nสาว​คลั่ง​เปิดเผย​ร่างกาย\nสุดยอด​สาว​ชอบ​เปิดเผย​ร่างกาย\nปลดล็อก​ฟังก์ชัน\nพื้นที่\nแอคชัน​เครื่อง​แต่ง​กาย\nปลดล็อก​การ​ปรับแต่ง​ร่างกาย​ที่​ถูก​ล็อก\nเริ่ม​วาง​ขาย​บอดี้​เพนต์\nเปิด​ก้น\nเปิดเผย​ร่างกาย​ท่อน​บน\nเปลือย​กาย\nเริ่ม​วาง​ขาย​ดิลโด้\nซื้อ​และ​ใช้​โดรน​ได้\nเปิดเผย​ร่างกาย​ตอน​กลางวัน\nเริ่ม​วาง​ขาย​ผ้า​ปิด​ตา\nปลดล็อก​การ​ปรับแต่ง​สีหน้า\nเริ่ม​วาง​ขาย​ยา​ฟุตะนาริ\nเริ่ม​วาง​ขาย​ไอเทม​ประเภท​กุญแจมือ\nเริ่ม​วาง​ขาย​เครื่อง​พิสตัน\nอัปเกรด​อุปกรณ์​แรงก์ 1\nอัปเกรด​อุปกรณ์​แรงก์ 2\nอัปเกรด​อุปกรณ์​แรงก์ 3\nเรียนรู้​สกิล​หยุด​เวลา​ได้\nเริ่ม​วาง​ขาย​ไอเทม​ประเภท​ไวเบรเตอร์\nความเร็ว​ขณะ​วิ่ง\nอัตรา​การ​เต้น​ของ​หัวใจ\nปริมาณ​เพิ่ม​ของ​เกจ​เอ็กซ์ตาซี\nปริมาณ​เพิ่ม​ของ​เกจ​ภารกิจ\nความ​เสี่ยง​ถูก​จับได้\nตัวคูณ RP\nปริมาณ​ใช้​เกจ​สโลว์\nสตามินา​สูงสุด\nความเร็ว​ฟื้นฟู​สตามินา\nอ๊ะ ฉัน​จบ​เห่​แล้ว\nเมื่อ​ถูก​จับได้ จะ​เข้า​สู่​สโลว์​อัตโนมัติ ตราบ​ใด​ที่​ยัง​มี​เวลา​สโลว์​เหลือ ก็​ดื่มด่ำ​กับ​ช่วง​เวลา​นั้น​ได้ ถ้า​เหลือ​ไม่​ถึง 1 วินาที จะ​ไม่​สโลว์\nสโลว์​อัตโนมัติ\nเมื่อ​เกือบ​จะ​ถูก​จับได้ จะ​เข้า​สู่​สโลว์​อัตโนมัติ ถ้า​เวลา​สโลว์​เหลือ​ไม่​ถึง 1 วินาที จะ​ไม่​สโลว์\nผู้​เดิน\nวิ่ง​ไม่ได้​ขณะ​กึ่ง​เปลือย แต่​ตัวคูณ RP จะ​เพิ่ม​ขึ้น\nห้าม​ขัดจังหวะ​ภารกิจ\nถ้า​ไม่​ตรง​เงื่อนไข​ภารกิจ​อีก​ต่อไป ความ​คืบหน้า​จะ​ถูก​รีเซ็ต แต่​ตัวคูณ RP จะ​เพิ่ม​ขึ้น\nยกเลิก​ข้อ​จำกัด​ชุดลำลอง\nยกเลิก​ข้อ​จำกัด​ของ​ชุดลำลอง แต่​ตัวคูณ RP จะ​ลด​ลง\nล็อก​มุมมอง​บุคคล​ที่​หนึ่ง\nล็อก​มุมมอง​บุคคล​ที่​สาม\nมุมมอง​จะ​ถูก​ล็อก​เป็น​บุคคล​ที่​หนึ่ง แต่​ตัวคูณ RP จะ​เพิ่ม​ขึ้น\nมุมมอง​จะ​ถูก​ล็อก​เป็น​บุคคล​ที่​สาม แต่​ตัวคูณ RP จะ​เพิ่ม​ขึ้น\nโหมด​ยาก\nเกจ​ความ​สงสัย​จะ​ถูก​ซ่อน จะ​ไม่​รู้​ว่า​ใกล้​ถูก​จับได้​แค่​ไหน แต่​ตัวคูณ RP จะ​เพิ่ม​ขึ้น\nเพิ่ม​จำนวน​คอสตูม​ที่​สวม​ได้\nจำนวน​คอสตูม​ที่​สวม​ได้​สูงสุด​เป็น {0}\nแสดง​ทิศทาง NPC\nแสดง​ทิศทาง​ของ NPC ที่​ความ​สงสัย​กำลัง​เพิ่ม แต่​ตัวคูณ RP จะ​ลด​ลง\nมอง​ทะลุ\nสวม​ผ้า​ปิด​ตา​แล้ว​ก็​ยัง​มองเห็น​ปกติ แต่​โบนัส​ตัวคูณ RP จาก​ผ้า​ปิด​ตา​จะ​หาย​ไป และ​จะ​ทำ​ภารกิจ​ที่​ใช้​ผ้า​ปิด​ตา​ไม่ได้\nสโลว์​โมชั่น\nกด​ปุ่ม​สกิล​เพื่อ​เข้า​สู่​สโลว์​โมชั่น เกจ​สโลว์​จะ​ลด​ลง​และ​หยุด​เมื่อ​เหลือ 0 สโลว์​ต่อเนื่อง​ได้​สูงสุด: {0} วินาที\nเพิ่ม​สตามินา\nเพิ่ม​สตามินา​สูงสุด +{0}%\nได้​รับ​ความ​สามารถ​หยุด​เวลา ขณะ​เปิด​ใช้ ภารกิจ​จะ​ไม่​นับ​ว่า​สำเร็จ​และ​จะ​ไม่​ได้​รับ RP จนกว่า​จะ​กลับ​บ้าน\nเปลี่ยน​ท่า​ได้​ด้วย​ปุ่ม “โต้ตอบ” เกจ​เอ็กซ์ตาซี​จะ​เพิ่ม​ขึ้น\nเปลี่ยน​ท่า​ได้​ด้วย​ปุ่ม “โต้ตอบ”\nเกจ​เอ็กซ์ตาซี​จะ​เพิ่ม​ขึ้น\nจะ​ปัสสาวะ​ถ้า​ปวด​ฉี่\nไม่​ปวด​ฉี่\nทำ​ได้​เฉพาะ​ตอน​เป็น​ฟุตะนาริ เกจ​เอ็กซ์ตาซี​จะ​เพิ่ม​ขึ้น\nช่วย​ตัวเอง\nอาเฮะกาโอะ​ชู​สอง​นิ้ว​สอง​มือ\nเล่น​หัวนม\nหมอบ​กราบ\nท่า​น้อง​หมา​ขอ​ขนม\nคลาน​สี่​ขา​แบบ​ถ่าง​ขา\nส่าย​เอว\nเดิน​ถ่าง​ขา\nท่า​ไฮเลก\nส่าย​ก้น\nยืน​ฉีก​ขา​ตัว I\nอม​แบบ​ถ่าง​ขา\nช่วย​ตัวเอง​ท่า​สาม​ขา\nช่วย​ตัวเอง​ท่า​นอน​หงาย\nนอน​หงาย​ยก​ขา​ข้าง​เดียว\nเล่น​คลิตอริส\nช่วย​ตัวเอง​ท่า​คลาน\nฉี่​แบบ​หมา\nปัสสาวะ​แบบ​ถ่าง​ขา\nยืน​ฉี่\nชัก​ว่าว\nใช้​มือ​ปิด​หน้าอก\nนั่งยองๆ​โชว์​รักแร้\nเริ่ม​เกม​ใหม่\nเล่น​ต่อ\nตั้งค่า​กราฟิก\nภาษา / Language\nออก​จาก​เกม\nเลือก​ภาษา\nตั้งค่า​กราฟิก\nอัตราส่วน​ภาพ\nความ​ละเอียด\nโหมด​หน้าจอ\nคุณภาพ​ภาพ\nเฟรมเรต​สูงสุด\nความ​สว่าง\nคอนทราสต์\nอุณหภูมิ​สี\nมุม​มอง (บุคคล​ที่​หนึ่ง)\nมุม​มอง (บุคคล​ที่​สาม)\nซิงค์​แนวตั้ง\nแอนตี้​เอเลียส\nSSAO\nSSR\nBloom\nความ​แรง​ของ Bloom\nค่า​เกณฑ์ Bloom (ด่าน​มืด)\nค่า​เกณฑ์ Bloom (ด่าน​สว่าง)\nโมชั่น​เบลอ\nรีเซ็ต​มุม​มอง\nเปิด​ซิงค์​แนวตั้ง​อยู่\nสูง\nกลาง\nต่ำ\nหน้าต่าง\nเต็ม​จอ\nเวลา​สโลว์​ที่​เหลือ\nRP ที่​มี\nปล่อย​ปุ่ม​ลัด​เมนู​วงแหวน : กำหนด​ให้​ปุ่ม​ลัด<n>คลิก : ใช้​โดย​ไม่​กำหนด\nกำลัง​ปลดล็อก...\nความเร็ว​ท่าทาง\nความเร็ว​เดิน\nความ​สำเร็จ\nความ​คืบหน้า\nรางวัล\nใช้​การ​ตั้งค่า​นี้​ไหม?<n>ถ้า​ไม่​กด “ใช่” จะ​กลับ​ไป​ใช้​ค่า​เดิม​โดย​อัตโนมัติ\nมานากะ\nข้อมูล​พื้นฐาน\nสถิติ\nผล​รวม\nผล​แยก​รายการ\nความ​เสี่ยง​ถูก​จับได้​พื้นฐาน\nระดับ​ความ​ยาก\nเวลา​เล่น​ทั้งหมด\nเวลา​เปิดเผย​ร่างกาย​ทั้งหมด\nอัตรา​การ​สะสม​คอสตูม\nอัตรา​ความ​สำเร็จ​ภารกิจ\nจำนวน​ครั้ง​ที่​ภารกิจ​สำเร็จ\nRP ที่​ได้รับ​ทั้งหมด\nRP ที่​ใช้​ทั้งหมด\nRP ที่​เสีย​ทั้งหมด\nตัวคูณ RP สูงสุด\nตัวคูณ RP สูงสุด​เฉลี่ย (ทุก​ภารกิจ)\nคะแนน​สูงสุด\nจำนวน​ครั้ง GameOver\nจำนวน​ครั้ง​ที่​ถึง​จุด​สุดยอด\nจะ​วาง​ดิลโด้​ที่​ไหน?\nพื้น\nสิ่งของ​ตรงหน้า\nจะ​ใส่​กุญแจมือ​ที่​ไหน?\nไพล่​หลัง\nจะ​ตั้ง​เวลา​กี่​นาที?\nตั้ง\nกำหนด​ด้วย HSV\nตู้​เสื้อผ้า\nร่างกาย\nใบหน้า\nผม\nเพนต์\nเซ็ต​ของ​ฉัน\nสีหน้า\nรีเซ็ต: ร่างกาย\nยิ่ง​ตั้ง​ค่า​สุดโต่ง ท่าทาง​และ​ชุด​ยิ่ง​มี​โอกาส​เหลื่อม​กัน\nบาง​รายการ​ทำ​ให้​มุมมอง​บุคคล​ที่​หนึ่ง​เหลื่อม\nส่วน​สูง\nศีรษะ\nความ​ยาว​คอ\nความ​หนา​คอ\nหน้าอก\nนม​ใหญ่​มาก\nนม​ใหญ่​พิเศษ\nหัวนม\nก้น\nเอว\nระยะ​ห่าง​ระหว่าง​ขา\nต้นขา\nความ​ยาว​ต้นขา\nน่อง\nความ​ยาว​ขา​ช่วง​ล่าง\nร่างกาย​ท่อน​บน\nความ​ยาว​ร่างกาย​ท่อน​บน\nร่างกาย​ท่อน​บน 2\nความ​กว้าง​ไหล่\nแขน\nปริมาณ​ขน​หัวหน่าว\nความ​หนา​ของ​ขน​หัวหน่าว\nสี​ขน​หัวหน่าว\nสี​ผิว\nสี​ผิว​แบบ​ละเอียด\nสี​ผิว (ละเอียด)\nขนาด​องคชาต\nขนาด​อัณฑะ\nรูป​ทรง​ลำ\nขนาด​หัว​องคชาต\nความ​หนา​ของ​ลำ\nรีเซ็ต: ใบหน้า\nทดสอบ​สีหน้า\n\nขนาด​ตา\nมุม​ตา\nระยะ​ห่าง​ระหว่าง​ตา\nความ​สูง​ของ​ตา\nขอบ​ตา​ดำ\nขนาด​รูม่านตา\nสี​ตา\nตา​สอง​สี\nสี​ตา​ซ้าย\nความ​หนา​ขนตา\nความ​ยาว​ขนตา\nสี​ขนตา\nความ​หนา​คิ้ว\nสี​คิ้ว\nคิ้ว​หมา\nความ​อูม​ของ​แก้ม\nความ​ยาว​คาง\nหู​เอลฟ์\nเขี้ยว\nทรง​ผม\nรูป​แบบ​สี\nสี​ผม\nโทน​สี​เงา\nอัตรา​การ​เต้น​ของ​หัวใจ : ต่ำ​สุด\nอัตรา​การ​เต้น​ของ​หัวใจ : ต่ำ\nอัตรา​การ​เต้น​ของ​หัวใจ : ปาน​กลาง\nอัตรา​การ​เต้น​ของ​หัวใจ : สูง\nขณะ​ถึง​จุด​สุดยอด\nหลัง​ถึง​จุด​สุดยอด\nประหม่า 1\nประหม่า 2\nตื่นเต้น 1\nตื่นเต้น 2\nถึง​จุด​สุดยอด 1\nหลัง​ถึง​จุด​สุดยอด 1\nยิ้ม\nตื่นเต้น 3\nตื่นเต้น 4\nตื่นเต้น 5\nตื่นเต้น 6\nถึง​จุด​สุดยอด 2\nบันทึก\nสวมใส่\nโดรน\nภารกิจ​โดรน\nภารกิจ​สุ่ม\nเริ่ม\nยกเลิก\nโบนัส​ด่าน\nครั้งที่ผ่าน\nภารกิจ​โดรน\nภาพ​รวม​ภารกิจ\nเงื่อนไข​เริ่มต้น\nเงื่อนไข​การ​ผ่าน\nจำนวน​ครั้ง​ที่​สำเร็จ\nใช้​ไม่ได้​ใน​พื้นที่​นี้\nใช้​ที่​บ้าน​ไม่ได้\nใช้​ได้​เฉพาะ​ที่​บ้าน\nตั้งค่า​ภารกิจ​สุ่ม\nแผนที่\nจำนวน​ภารกิจ\nเงื่อนไข​เริ่มต้น\nสกิล​มอง​ทะลุ OFF\nกติกา\nภารกิจ​จะ​ถูก​สุ่ม​เลือก ทำ​สำเร็จ​ทั้งหมด​เพื่อ​ผ่าน<n>ต้อง​ทำ​ภารกิจ​ทีละ​อัน​ตาม​ลำดับ<n>ภารกิจ​ที่​ยาก​กว่า​จะ​อยู่​ช่วง​ท้าย<n><n>จนกว่า​จะ​ผ่าน จะ​ถูก​จำกัด​ดังนี้:<n>- ปิด​เดินทาง​ด่วน<n>- ปิด​การ​รอ​เวลา<n>- ปิด​การ​ย้าย​พื้นที่\nเดินทาง​ด่วน\nเดินทาง\nกระเป๋า​ของ\nภารกิจ\nสกิล / ท่าโพส\nแรงก์\nฆ่า​เวลา\nตัวเลือก\nไอเทม\nของเล่น​ผู้ใหญ่\nคอสตูม\nเซ็ต​ของ​ฉัน\nทิ้ง\nใช้\nกำลัง​รอ\nเลือก​ช่อง​บันทึก\nเปิดเผย​ร่างกาย​ล้มเหลว\nกลับ​บ้าน\nตัวคูณ RP สูงสุด\nตัวเลือก\nเสียง\nUI\nระบบ​เกม\nการ​ควบคุม\nตั้งค่า​ปุ่ม\nรีเซ็ต​อัตรา​การ​ปรากฏ\nปิด​ฟุตะนาริ\nปิด​การ​ปัสสาวะ\nปิด​เซ็กส์\nซ่อน​เอฟเฟกต์​พื้นที่​โต้ตอบ\nซ่อน​เอฟเฟกต์​พื้นที่​ที่​ไป​ต่อ​ไม่ได้\nอัตรา​การ​ปรากฏ​ของ​ผู้ชาย\nอัตรา​การ​ปรากฏ​ของ​ผู้สูงอายุ\nเซ็นเซอร์​สี​ดำ​ที่​อวัยวะ​เพศ\nขนาด​เซ็นเซอร์​สี​ดำ\nแสดง​สถานะ​ไวเบรเตอร์\nตัวคูณ​จำนวน NPC ใน​ห้าง​ตอน​กลางวัน\nรีเซ็ต​ทั้งหมด\nกลับ​แกน X เมาส์\nกลับ​แกน Y เมาส์\nกลับ​แกน X เกมแพด\nกลับ​แกน Y เกมแพด\nกลับ​ทิศ​ลูกกลิ้ง\nความ​ไว​เมาส์\nความ​ไว​ลูกกลิ้ง\nความ​ไว​กล้อง (เกมแพด)\nระดับ​เสียง​รวม\nเสียง​เอฟเฟกต์\nUI\nเพลง​ประกอบ\nตัวคูณ​เสียง​ไวเบรเตอร์\nตัวคูณ​เสียง​หัวใจ​เต้น\nแสดง​กล้อง​ใบหน้า\nแสดง​กล้อง​ร่างกาย\nแสดง​บันทึก​ข้อความ\nแสดง​ข้อความ​เมื่อ​เปลี่ยน​เมนู​วงแหวน\nแสดง​ข้อมูล​ผู้​เล่น\nแสดง​เกจ​เอ็กซ์ตาซี\nแสดง​แผง​ภารกิจ\nแสดง​ข้อมูล​มุม​ขวา​ล่าง\nแสดง​แผง​โต้ตอบ\nแสดง​เอฟเฟกต์​หัวใจ​เต้น​เต็ม​จอ\nความ​เข้ม​ของ​เอฟเฟกต์​หัวใจ​เต้น​เต็ม​จอ\nวิธี​ควบคุม\nแสดง​เข็มทิศ\nบันทึก\nรีเซ็ต\nเคลื่อนที่ : หน้า\nเคลื่อนที่ : หลัง\nเคลื่อนที่ : ซ้าย\nเคลื่อนที่ : ขวา\nเคลื่อนที่\nเปิด​เสื้อโค้ท\nใส่​เสื้อโค้ท\nเปิด​ก้น\nวิ่ง\nย่อตัว\nโต้ตอบ\nสลับ​มุมมอง\nหมุน​กล้อง\nสกิล : สโลว์\nปุ่ม Shift\nเมนู​ระบบ\nเมนู\nเมนู​วงแหวน​ท่าโพส (กด​ค้าง) : {0}, {1}, {2}\nเมนู​วงแหวน (กด​ค้าง) : {0}, {1}, {2}, {3}\nเมนู​วงแหวน​ทั่วไป (กด​ค้าง) : {0}\nเมนู​วงแหวน​ทั่วไป (กด​ค้าง)\nเมนู​วงแหวน​ท่าโพส (กด​ค้าง)\nเมนู​วงแหวน​ท่าโพส 1 (กด​ค้าง)\nเมนู​วงแหวน​ท่าโพส 2 (กด​ค้าง)\nเมนู​วงแหวน​ท่าโพส 3 (กด​ค้าง)\nเมนู​วงแหวน\nเมนู​วงแหวน 1\nเมนู​วงแหวน 2\nเมนู​วงแหวน 3\nเมนู​วงแหวน 4\nเมนู​วงแหวน 5\nเมนู​วงแหวน 6\nเมนู​วงแหวน 7\nเมนู​วงแหวน 8\nความเร็ว​ท่าทาง : เร่ง\nความเร็ว​ท่าทาง : ลด\nความเร็ว​เดิน : เร่ง\nความเร็ว​เดิน : ลด\nเดิน​หน้า (ควบคุม​มือ​เดียว)\nเมนู PC\nเก็บ​ของ​ที่​วาง​ไว้​ทั้งหมด\nร้านค้า​ออนไลน์\nอัปเกรด​อุปกรณ์\nสลับ​สกิล\nเปลี่ยน​ระดับ​ความ​ยาก\nซื้อ\nปลดล็อก​ด้วย​ความ​สำเร็จ\nซื้อ​แล้ว\nแรงก์​อัปเกรด\nแรงก์ 1\nแรงก์ 2\nแรงก์ 3\nค่า​อัปเกรด\nรายละเอียด​การ​อัปเกรด\nอัปเกรด\nจะ​ได้​รับ​ผล 1 อย่าง<n>เป็น​ผล​ระดับ​แรงก์ 1<n>อาจ​ได้​ผล​เชิง​ลบ​ด้วย\nจะ​ได้​รับ​ผล 2 อย่าง<n>เป็น​ผล​ระดับ​แรงก์ 1~2<n>อาจ​ได้​ผล​เชิง​ลบ​ด้วย\nจะ​ได้​รับ​ผล 3 อย่าง<n>เป็น​ผล​ระดับ​แรงก์ 1~3<n>อาจ​ได้​ผล​เชิง​ลบ​ด้วย\nแรงก์​เปิดเผย​ร่างกาย​ปัจจุบัน\nรายการ​แรงก์​เปิดเผย​ร่างกาย\nสิ่ง​ที่​จะ​ปลดล็อก\nผล​การ​เปิดเผย​ร่างกาย\nภารกิจ​ที่​สำเร็จ\nRP ที่​ได้รับ :\nคะแนน​สูงสุด :\nRP ที่​มี :\nEXP เปิดเผย​ร่างกาย :\nสถิติ​ใหม่!\nโหลด​เกม\nเลือก​ระดับ​ความ​ยาก\nเลือก​รสนิยม​ทาง​เพศ\nเปิด​ฟุตะนาริ\nเปิด​การ​ปัสสาวะ\nเปิด​เซ็กส์\nเปลี่ยน​ได้​ทุก​เมื่อ​ใน​ตัวเลือก\nเรียนรู้​แล้ว\nสกิล\nท่าโพส\nหยุด​ชั่วคราว\nกลับ​สู่​เกม\nกลับ​หน้า​ไตเติ้ล\nบทช่วยสอน\nความ​เสี่ยง​ถูก​จับได้​มี​ผล​ต่อ​ปริมาณ​ความ​สงสัย​ที่​เพิ่ม​ขึ้น โดย​คำนวณ​ดังนี้<n>ความ​เสี่ยง​ถูก​จับได้ = ความ​เสี่ยง​ถูก​จับได้​พื้นฐาน × ระดับ​แสง<n><n>ความ​เสี่ยง​ถูก​จับได้​พื้นฐาน​จะ​เปลี่ยน​ไป​ตาม​สิ่ง​ที่​สวม​ใส่​อยู่<n>ระดับ​แสง​สูงสุด​คือ 100%<n><n>ช่วง​ค่า​ความ​เสี่ยง​ถูก​จับได้​พื้นฐาน : 10%~300%<n>ยิ่ง​ความ​เสี่ยง​ถูก​จับได้​พื้นฐาน​สูง ตัวคูณ RP ก็​ยิ่ง​เพิ่ม​ขึ้น\nเมื่อ​ใช้​ชุด​บอดี้​เพนต์ จะ​ทา​ลาย​เสื้อผ้า​ลง​บน​ร่างกาย<n>ระหว่าง​ที่​มี​บอดี้​เพนต์ การ​เปิดเผย​ร่างกาย​จะ​ถูก​จับได้​ยาก​มาก<n>แต่​บอดี้​เพนต์​จะ​ค่อยๆ​หลุด​ไป​ตาม​เวลา​และ​ผล​ก็​จะ​หมด​ไป\nดู​วิธี​ควบคุม​พื้นฐาน​ได้​ที่​การ​ตั้งค่า​ปุ่ม<n>เปิด​ได้​จาก เมนู​ระบบ (ปุ่ม Esc) -> ตัวเลือก -> ตั้งค่า​ปุ่ม\nการ​ควบคุม​ที่​ตั้ง​ปุ่ม​เอง​ไม่ได้<n>ปุ่ม Esc<n>  เปิด​เมนู​ระบบ<n>  UI ทุก​หน้า<n>    ย้อน​กลับ ปิด ยกเลิก<n><n>ลูกกลิ้ง​เมาส์<n>  ปรับ​ระยะ​กล้อง<n><n>กด​ลูกกลิ้ง​ค้าง​แล้ว​ลาก<n>  ปรับ​ความ​สูง​กล้อง<n><n>คลิก​ขวา​ค้าง​แล้ว​ลาก<n>  กระเป๋า​ของ ร้านค้า​ออนไลน์<n>    หมุน​กล้อง<n>  ตู้​เสื้อผ้า<n>    หมุน​ตัวละคร<n>  ระหว่าง​วิ่ง​อัตโนมัติ<n>    เปลี่ยน​ทิศทาง\nกด​ปุ่ม​เมนู​วงแหวน​ค้าง​ไว้​เพื่อ​เปิด​เมนู​วงแหวน<n>เลือก​แอคชัน​ด้วย​เมาส์ แล้ว​ปล่อย​ปุ่ม​เพื่อ​กำหนด​แอคชัน​นั้น<n>กด​ปุ่ม​เมนู​วงแหวน​สั้นๆ​เพื่อ​ใช้​แอคชัน​ที่​กำหนด​ไว้<n>ใน​ทาง​กลับ​กัน ถ้า​คลิก​แอคชัน​ขณะ​เมนู​เปิด​อยู่ จะ​ใช้​แอคชัน​ทันที​โดย​ไม่​กำหนด\nแม้​ไม่ได้​เปิดเผย​ร่างกาย แต่​ถ้า​ทำ​ตัว​น่า​สงสัย​หรือ​ใส่​คอสตูม​แปลกๆ คน​จะ​รู้สึก​ผิด​สังเกต​และ​ความ​สงสัย​จะ​เพิ่ม​ขึ้น<n>ความ​ผิด​สังเกต​จะ​ไม่​ทำ​ให้​ความ​สงสัย​ถึง​ขีด​สุด และ​จะ​แสดง​เป็น​เกจ​สี​เทา\nเดินทาง​ไป​แผนที่​อื่น​ได้​ทันที<n>ใช้​ได้​เฉพาะ​ใกล้​พอร์ทัล\nไอเทม​ประเภท​กุญแจมือ​มี 3 แบบ​ดังนี้<n>กุญแจมือ กุญแจมือ​แบบ​ใช้​ลูกกุญแจ กุญแจมือ​ตั้งเวลา<n>ขณะ​ใส่​กุญแจมือ กด​ปุ่ม​โต้ตอบ​ค้าง​ไว้​เพื่อ​พยายาม​ปลดล็อก​ได้<n><n>กุญแจมือ​และ​กุญแจมือ​ตั้งเวลา​ยัง​ล็อก​ติด​กับ​สิ่งของ​ตรงหน้า​ได้ หาก​มี​สิ่ง​กีดขวาง​อยู่​ใกล้​และ​สูง​พอ​เหมาะ​ก็​ติด​ได้​ทุก​ที่<n>ขณะ​ใส่​กุญแจมือ​แบบ​ใช้​ลูกกุญแจ ทิ้ง​ลูกกุญแจ​จาก​กระเป๋า​ของ​ได้<n><n>ตัวจับเวลา​ของ​กุญแจมือ​ตั้งเวลา​จะ​เป็น 0 เมื่อ​กลับ​บ้าน<n><n>เมื่อ​ทำ​ภารกิจ​เกี่ยว​กับ​กุญแจมือ​โดย​ใส่​กุญแจมือ ถ้า​กำลัง​ปลดล็อก​หรือ​ปลดล็อก​ไป​มาก​แล้ว เกจ​ภารกิจ​จะ​เพิ่ม​ช้า​ลง\nคอสตูม​บาง​ชุด​ช่วย​ปิด​ส่วน​ที่​เปิดเผย​อยู่ เรียก​คอสตูม​แบบ​นี้​ว่า​ชุดลำลอง<n>ส่วน​ที่​ถูก​ปิด​จะ​เป็น​ไป​ตาม​รูป​ลักษณ์​ของ​ชุดลำลอง​แต่ละ​ชุด<n><n><n>ชุดลำลอง​มี​ข้อ​จำกัด​บาง​อย่าง<n>สวม​ชุดลำลอง​ได้​เฉพาะ​ตอน​อยู่​ใกล้​เสื้อโค้ท แต่​ถอด​ได้​ทุก​ที่<n>เมื่อ​สวม​ชุดลำลอง ภารกิจ​บาง​อย่าง​จะ​ถูก​จำกัด​และ​ความ​คืบหน้า​จะ​เป็น 0 ใส่​เสื้อโค้ท​เพื่อ​ลอง​ใหม่​ได้<n>ขณะ​สวม​ชุดลำลอง​จะ​ทำ​ภารกิจ​โดรน​ไม่ได้\n<n><n><n>มี​สกิล​ที่​ยกเลิก​ข้อ​จำกัด​ข้าง​ต้น​ของ​ชุดลำลอง​ได้​ด้วย\nที่​บ้าน​มี​ทาง​เข้า PC และ​ตู้​เสื้อผ้า\nไป​ที่​ทาง​เข้า​เพื่อ​ออก​ไป​ข้าง​นอก​และ​ทำ​ภารกิจ\nที่ PC สามารถ​บันทึก ซื้อ​ของ ตั้งค่า​สกิล​และ​อื่นๆ​ได้\nที่​ตู้​เสื้อผ้า​สามารถ​ปรับแต่ง​รูป​ลักษณ์​ตัวละคร​ได้\nเปิดเผย​ร่างกาย ทำ​ภารกิจ​ให้​สำเร็จ แล้ว​สะสม​แต้ม​เปิดเผย (RP) กัน​เถอะ!<n>ใช้ RP แลก​คอสตูม​และ​ท่าโพส​สุด​เซ็กซี่​ได้\nสะสม RP แล้ว​กลับ​บ้าน​อย่าง​ปลอดภัย​จะ​ได้​รับ EXP เปิดเผย​ร่างกาย​และ​แรงก์​จะ​เพิ่ม​ขึ้น<n>เมื่อ​แรงก์​สูง​ขึ้น จะ​ปลดล็อก​ด่าน ภารกิจ​และ​อื่นๆ​อีก​มากมาย<n>คอสตูม​หรือ​ท่าโพส​ที่​ยิ่ง​วิตถาร ยิ่ง​ต้อง​ใช้​แรงก์​สูง​ใน​การ​ปลดล็อก\nเมื่อ​ดื่ม​ยา​ล่องหน จะ​ล่องหน​และ​ไม่​มี​ใคร​จับได้​เลย<n>แต่​ถ้า​เผลอ​ไป​สัมผัส​คน​อื่น ล่องหน​จะ​หาย​ไป ระวัง​ด้วย​นะ\nดื่ม​น้ำ​ได้​ที่​กระเป๋า​ของ และ​ความ​ปวด​ฉี่​จะ​เพิ่ม​ขึ้น<n>เมื่อ​ปวด​ฉี่​ถึง​ขีด​สุด​จะ​ปัสสาวะ​ออก​มา​เอง<n>ทำ​แอคชัน​ปัสสาวะ​ก่อน​ถึง​ขีด​สุด​ก็​ปัสสาวะ​ได้<n>เมื่อ​ปัสสาวะ​แล้ว​ความ​ปวด​ฉี่​จะ​หาย​ไป<n>ถ้า​มี​คน​เห็น​ตอน​ปัสสาวะ เกจ​ความ​สงสัย​จะ​เพิ่ม​ขึ้น<n>หา​น้ำ​ได้​จาก​ตู้​กด​น้ำ\nเครื่อง​พิสตัน​มี 3 แบบ​ดังนี้<n>  เครื่อง​พิสตัน​จู๋ เครื่อง​พิสตัน​ทวาร เครื่อง​พิสตัน​ช่องคลอด<n><n>ควบคุม​ได้​ด้วย​รีโมต​เครื่อง​พิสตัน<n>ใช้​รีโมต​ได้​จาก​เมนู​วงแหวน<n>ตัวคูณ RP จะ​เปลี่ยน​ไป​ตาม​ความ​แรง​ของ​เครื่อง​พิสตัน\nจ่าย RP เพื่อ​เพิ่ม​ผล​พิเศษ​ให้​อุปกรณ์​ได้<n>ผล​พิเศษ​จะ​ถูก​สุ่ม​เลือก และ​เกม​จะ​ถูก​บันทึก​ตอน​อัปเกรด<n>ผล​ที่​ได้​แบ่ง​เป็น 3 กลุ่ม​ใหญ่<n>- ผล​เชิง​บวก<n>- ผล​เชิง​ลบ<n>- ผล​กลางๆ<n><n>ผล​บาง​อย่าง​มี​ขีด​จำกัด​ล่าง​และ​บน<n>  ความ​เสี่ยง​ถูก​จับได้​พื้นฐาน: 10% ~ 300%<n>  ความเร็ว​ปลดล็อก​กุญแจมือ: ต่ำ​สุด -80%<n><n>ผล​ต่อ​ไป​นี้​ไม่มี​แบบ​เชิง​บวก<n>  ตัวคูณ RP<n>  ปริมาณ​เพิ่ม​ของ​เกจ​ภารกิจ\nเปิดเผย​ร่างกาย​โดย​ไม่​ให้​ถูก​จับได้!<n>ถ้า​มี​คน​เห็น​ขณะ​กึ่ง​เปลือย ความ​สงสัย​จะ​เพิ่ม​ขึ้น<n>เมื่อ​ถึง MAX จะ​ถูก​จับได้​และ GAME OVER\nการ​เปิดเผย​ร่างกาย​จะ​จบ​เมื่อ​กลับ​ถึง​บ้าน<n>ถ้า GAME OVER RP ที่​สะสม​และ​ภารกิจ​ที่​ผ่าน​จะ​ถือ​ว่า​เป็น​โมฆะ<n>ถ้า​กลับ​บ้าน​อย่าง​ปลอดภัย RP และ​ภารกิจ​จะ​ถูก​ยืนยัน และ EXP เปิดเผย​ร่างกาย​จะ​เพิ่ม​ขึ้น\nใช้​หยุด​เวลา​ได้​จาก​เมนู​วงแหวน<n>ระหว่าง​หยุด​เวลา ทุก​อย่าง​จะ​หยุด​นิ่ง เกจ​ภารกิจ​ก็​ไม่​เพิ่ม จึง​ทำ​ภารกิจ​ไม่ได้<n>นอกจาก​นี้ ตัวคูณ RP จะ​เป็น 0 และ​จะ​ไม่​ได้​รับ RP<n>ถ้า​ความ​สงสัย​ของ​ใคร​ถึง​ขีด​สุด​อยู่ สกิล​จะ​ทำงาน​ไม่​สำเร็จ\nไอเทม​ประเภท​ไวเบรเตอร์​มี 3 แบบ<n>  ไวเบรเตอร์ ไข่​สั่น​หัวนม ไข่​สั่น​คลิตอริส<n><n>ควบคุม​ได้​ด้วย​รีโมต​ไวเบรเตอร์<n>ใช้​รีโมต​ไวเบรเตอร์​ได้​จาก​เมนู​วงแหวน<n>ทิ้ง​รีโมต​จาก​กระเป๋า​ของ​ก็​ได้<n>ตัวคูณ RP จะ​เปลี่ยน​ไป​ตาม​ความ​แรง​ของ​การ​สั่น\nเมื่อ​วาง​ดิลโด้​แล้ว​จะ​ช่วย​ตัวเอง​ด้วย​ดิลโด้​ตรง​นั้น​ได้<n>ใช้​ได้​จาก​กระเป๋า​ของ​หรือ​เมนู​วงแหวน<n>วาง​บน​สิ่งของ​ตรงหน้า​ก็​ได้ หาก​มี​สิ่ง​กีดขวาง​อยู่​ใกล้​และ​สูง​พอ​เหมาะ​ก็​วาง​ได้​ทุก​ที่<n>ถ้า​ย้าย​แผนที่​หรือ​รอ​เวลา​ขณะ​ที่​ยัง​วาง​ดิลโด้​ไว้ ดิลโด้​จะ​ถูก​ทิ้ง อย่า​ลืม​เก็บ​คืน​นะ\nสิ่ง​ที่​ปลดล็อก​แล้ว\nยัง​ไม่ได้​ใส่​ไอเทม​ประเภท​ไวเบรเตอร์\nขณะ​กด Shift ค้าง\nกล้อง​ขึ้น\nกล้อง​ลง\nระยะ​กล้อง\nสี\nสถิติ\nความ​สงสัย​ที่​เพิ่ม​จาก​เสียง​ฝีเท้า\nSecret Flasher Manaka\nการ​ตั้งค่า​แนะนำ​สำหรับ​เล่น​มือ​เดียว<n>ถ้า​กำหนด “เดิน​หน้า (ควบคุม​มือ​เดียว)” ให้​คลิก​ซ้าย​ใน​ตั้งค่า​ปุ่ม จะ​คลิก​ซ้าย​เพื่อ​เดิน​หน้า​และ​คลิก​ขวา​เพื่อ​เปลี่ยน​ทิศทาง​ได้<n><n>คลิก​ขวา​ค้าง​แล้ว​ลาก<n>  ระหว่าง “เดิน​หน้า (ควบคุม​มือ​เดียว)”<n>    เปลี่ยน​ทิศทาง<n><n>ลูกกลิ้ง​เมาส์<n>  ระหว่าง “เดิน​หน้า (ควบคุม​มือ​เดียว)”<n>    ปรับ​ความเร็ว​เดิน\nกำลัง​ทำ​สำเร็จ\nทั้งหมด\nปลดล็อก​หลัง​ผ่าน​ด่าน​ก่อน​หน้า\nปลดล็อก​หลัง​ผ่าน​ทุก​ด่าน\nเวอร์ชัน​ทดลอง​จบ​เพียง​เท่า​นี้!\nติดตาม​ต่อ​ได้​ใน​เวอร์ชัน​เต็ม!<n><n>เล่น​ต่อ​ได้ แต่ RP และ EXP มี​ขีด​จำกัด<n>ข้อมูล​เซฟ​ใช้​ต่อ​ใน​เวอร์ชัน​เต็ม​ได้\nซ่อน​ฟังก์ชัน​ฟุตะนาริ จะ​ผ่าน​ภารกิจ​ครบ​ได้​โดย​ไม่​ต้อง​ทำ​ภารกิจ​ที่​เกี่ยว​กับ​ฟุตะนาริ\nซ่อน​ฟังก์ชัน​ปัสสาวะ จะ​ผ่าน​ภารกิจ​ครบ​ได้​โดย​ไม่​ต้อง​ทำ​ภารกิจ​ที่​เกี่ยว​กับ​การ​ปัสสาวะ\nเมื่อ​เปิด​เซ็กส์ จะ​เรียนรู้​สกิล​พิเศษ​ได้​ใน​ช่วง​ท้าย​เกม\nปิด​แล้ว​จะ​ลด​ภาระ​การ​ประมวลผล\nนอกจาก​ปรับ​เสียง​เอฟเฟกต์​แล้ว ยัง​ตั้ง​ตัวคูณ​แยก​แต่ละ​อย่าง​ได้\nระบาย​สี​ดำ​ทับ​อวัยวะ​เพศ โปรด​ทราบ​ว่า​อาจ​มี​บั๊ก​ที่​ไม่​คาด​คิด​ทำ​ให้​เซ็นเซอร์​สี​ดำ​หลุด​ได้\nแสดง​ความ​แรง​ของ​ไวเบรเตอร์​และ​เครื่อง​พิสตัน​ที่​มุม​ซ้าย​ล่าง​ของ​จอ​ขนาด 5x5px สำหรับ​ผู้​ที่​อยาก​เชื่อม​สถานะ​นี้​กับ​สิ่ง​อื่น​นอก​เกม<n>OFF ต่ำ กลาง สูง จะ​แสดง​เป็น​สี​ดำ ฟ้า เขียว แดง​ตาม​ลำดับ ไวเบรเตอร์​อยู่​ซ้าย เครื่อง​พิสตัน​อยู่​ขวา\nลวดลาย\nวัสดุ\nกะพริบ\nซิป\nลบ​ส่วน​กลาง\nรูป​ทรง\nตา\nแสดง​ผม\nตำแหน่ง\nเปิด/ปิด​กระดุม\nเหน็บ​ชาย​เสื้อ\nสตามินา\nวิ่ง​ขณะ​กึ่ง​เปลือย​จะ​ใช้​สตามินา<n>ถ้า​ไม่ได้​กึ่ง​เปลือย​จะ​ไม่​ใช้\nอยาก​ถูก​มอง\nถูก​เห็น​ก็​ไม่ GAMEOVER ขณะ​เปิด​ใช้ ภารกิจ​จะ​ไม่​นับ​ว่า​สำเร็จ​และ​จะ​ไม่​ได้​รับ RP จนกว่า​จะ​กลับ​บ้าน\n{0}RP<n>/วินาที\nตั้งค่า​ได้​เฉพาะ​ตอน​เป็น​ฟุตะนาริ\nกลับ​ทิศ​กล้อง​ขึ้น/ลง (เกมแพด)\nขนาด​แผง​ภารกิจ\nสกิล​อยาก​ถูก​มอง OFF\nเลื่อน​เมนู​วงแหวน​ไป​ซ้าย\nเลื่อน​เมนู​วงแหวน​ไป​ขวา\nออก​ไป​ข้าง​นอก​ไม่ได้​ถ้า​เสื้อโค้ท​อยู่​ข้าง​นอก (เก็บ​คืน​ได้​ที่ PC)\nดื่ม​น้ำ\nไม่มี​น้ำ\nเข็มทิศ​แสดง​ทิศทาง​ไป​บ้าน​และ​ด่าน​อื่นๆ ถ้า​หลง​ทาง​ให้​ดู​เข็มทิศ\nชุด​ล้าง​บอดี้​เพนต์\nล้าง​บอดี้​เพนต์​ออก\nภารกิจ​จะ​ไม่​นับ​ว่า​สำเร็จ​จนกว่า​จะ​กลับ​บ้าน\nภาษา​ไทย\nต่อรอง\nมี​เซ็กส์\nให้​เขา​กลับ​ไป\nหลั่ง : {0}\nหลั่ง\nท่า​เซ็กส์\nปรับ​ตำแหน่ง\nแสดง​ฝ่าย​ชาย\nจบ\nเลื่อน​ซ้าย​ขวา\nเลื่อน​หน้า​หลัง\nเลื่อน​ขึ้น​ลง\nหมุน\nกึ่ง​โปร่งใส\nเฉพาะ​องคชาต\nยั่วยวน\nสกิล​ยั่วยวน OFF\nท่า​ยืน​เข้า​ข้าง​หลัง\nท่า​ผู้หญิง​อยู่​บน\nปิด​การ​ถึง​จุด​สุดยอด​ของ​อวัยวะ​เพศ​หญิง​ขณะ​เป็น​ฟุตะนาริ\nระยะ​เวลา​กด​ค้าง\nชุดลำลอง​ได้​ทุก​ที่\nสวม​และ​ถอด​ชุดลำลอง​ได้​อิสระ​แม้​ไม่​อยู่​ใกล้​เสื้อโค้ท แต่​ตัวคูณ RP จะ​ลด​ลง\nถอด​ไม่ได้​ระหว่าง​ภารกิจ​โดรน​ที่​เกี่ยว​กับ​ไวเบรเตอร์\nหนี​ฉุกเฉิน\nฟังก์ชัน​หนี​ฉุกเฉิน​สำหรับ​กรณี​กลับ​บ้าน​ไม่ได้​เพราะ​บั๊ก<n>ภารกิจ​จะ​ไม่​นับ​ว่า​สำเร็จ​และ​จะ​ไม่​ได้​รับ RP<n>ดำเนินการ​ไหม?\nUI : ย้อน​กลับ\nรอ​กด​ปุ่ม<n>กด Esc เพื่อ​ยกเลิก\nรอ​กด​ปุ่ม<n>คลิก​ซ้าย​เพื่อ​ยกเลิก\nกระเป๋า​ของ: ไอเทม\nกระเป๋า​ของ: ของเล่น​ผู้ใหญ่\nกระเป๋า​ของ: คอสตูม\nกระเป๋า​ของ: เซ็ต​ของ​ฉัน\nไม่มี​ผ้า​ปิด​ตา\nสลับ​มุมมอง : {0}\nถูก​เห็น​ก็​ไม่ GAMEOVER ขณะ​เปิด​ใช้ ภารกิจ​จะ​ไม่​นับ​ว่า​สำเร็จ​และ​จะ​ไม่​ได้​รับ RP จนกว่า​จะ​กลับ​บ้าน<n>สามารถ​มี​เซ็กส์​กับ NPC ชาย​บาง​คน​ที่​ความ​สงสัย​ถึง MAX ได้<n><n>ถ้า​เปลี่ยน​การ​ปรับแต่ง​ร่างกาย​บาง​อย่าง ท่าทาง​จะ​เหลื่อม<n>ส่วน​สูง ความ​ยาว​ต้นขา ความ​ยาว​ขา​ช่วง​ล่าง\nปิด​การ​แสดง​ของเหลว\nปิด​การ​แสดง​ภาพ​ปัสสาวะ การ​หลั่ง และ​สควิร์ต\nเปลี่ยน​ชื่อ\nตั้งค่า\nตั้งค่า​การ​อัปเกรด: {0}\nล็อก​ช่อง {0}\nผล​เชิง​ลบ​เท่านั้น\nตัวคูณ​ค่า​อัปเกรด : x{0}\nจะ​ได้​รับ​ผล 1 อย่าง<n>จะ​ได้​เฉพาะ<color=red>ผล​เชิง​ลบ</color>ของ​แรงก์ 1\nจะ​ได้​รับ​ผล 2 อย่าง<n>จะ​ได้​เฉพาะ<color=red>ผล​เชิง​ลบ</color>ของ​แรงก์ 1~2<n>\nจะ​ได้​รับ​ผล 3 อย่าง<n>จะ​ได้​เฉพาะ<color=red>ผล​เชิง​ลบ</color>ของ​แรงก์ 1~3\nปัสสาวะ​บ่อย\nความ​ปวด​ฉี่​เพิ่ม​ขึ้น​ตลอด​เวลา\nซ่อน\nเครื่อง​พิสตัน​มี 2 แบบ​ดังนี้<n>  เครื่อง​พิสตัน​ทวาร เครื่อง​พิสตัน​ช่องคลอด<n><n>ควบคุม​ได้​ด้วย​รีโมต​เครื่อง​พิสตัน<n>ใช้​รีโมต​ได้​จาก​เมนู​วงแหวน<n>ตัวคูณ RP จะ​เปลี่ยน​ไป​ตาม​ความ​แรง​ของ​เครื่อง​พิสตัน\nวาง​เสื้อโค้ท​ไว้​นอก​สะพาน​ลอย แล้ว​อยู่​บน​สะพาน​ลอย\nเอื้อม​ไม่​ถึง​ดิลโด้\nถ้า​ใช้ ภารกิจ​จะ​ไม่​นับ​ว่า​สำเร็จ​จนกว่า​จะ​กลับ​บ้าน<n>ต้องการ​ดำเนินการ​ต่อ​หรือไม่?\nสำหรับ​ผู้​ที่​ไม่​ถนัด​เล่น​เกม<n>ถูก​จับได้​ช้า​ลง<n>สตามินา​เพิ่ม​ขึ้น​และ​ฟื้นฟู​เร็ว​ขึ้น<n>NPC ลด​ลง​เล็ก​น้อย\nปิด​ผล​อุปกรณ์​และ​การ​อัปเกรด\nปิด​ผล​การ​สวม​ใส่​และ​ผล​การ​อัปเกรด​ของ​คอสตูม รวม​ถึง​ผล​การ​อัปเกรด​ของ​ของเล่น\nสวม​อยู่\nวาง​เสื้อโค้ท​ไว้​นอก​คอนโด แล้ว​ขึ้น​ไป​ชั้น​บน​สุด\nวาง​เสื้อโค้ท​ไว้​นอก​ลิฟต์ แล้ว​เปลือย​กาย​จอด​ทุก​ชั้น\nคน​อื่น​จะ​มอง​ไม่​เห็น แต่​ตัวคูณ RP จะ​ถูก​คูณ x0.2 ผล​จะ​หมด​เมื่อ​สัมผัส​กับ​คน​อื่น\nรูป​หน้า\nชุด​เสื้อ​ฮู้ด\nเครื่อง​ประดับ\nปลดล็อก​ระดับ​ความ​ยาก “ความ​เป็น​จริง”\nปลดล็อก ???\nความเป็นจริง\nนอกจาก​ระดับ​ความ​ยาก​ออริจินัล​แล้ว ถ้า GAME OVER แม้​แต่​ครั้ง​เดียว จะ​ไม่​สามารถ​เปิดเผย​ร่างกาย​ขณะ​ออก​นอก​บ้าน​ได้​อีก​เลย<n>ไม่​สามารถ​เปลี่ยน​ระดับ​ความ​ยาก​ระหว่าง​ทาง​ได้\nไม่​สามารถ​เปลี่ยน​ระดับ​ความ​ยาก​ได้\nไม่​กล้า​แล้ว…\nไม่​กล้า​ออก​ไป​ข้าง​นอก​ทั้ง​ที่​กึ่ง​เปลือย​อีก​แล้ว\nปลดล็อก​ระดับ​ความ​ยาก “ความ​เป็น​จริง” แล้ว<n>เลือก​ได้​ตอน​เริ่ม​เกม​ใหม่\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    referencedFontAssetGUID:
+    referencedTextAssetGUID:
+    fontStyle: 0
+    fontStyleModifier: 0
+    renderMode: 4165
+    includeFontFeatures: 0
+  m_FontWeightTable:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  fontWeights: []
+  normalStyle: 0
+  normalSpacingOffset: 0
+  boldStyle: 0.75
+  boldSpacing: 7
+  italicStyle: 35
+  tabSize: 10

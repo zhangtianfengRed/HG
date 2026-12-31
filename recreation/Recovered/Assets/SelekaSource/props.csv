@@ -1,0 +1,32 @@
+﻿component,owner,type,prompt,hierarchy
+level2#24217,level2#27,10003,坐,GameObject/park_bench (5)/GameObject
+level2#29152,level2#4935,10003,坐,Environment/Props/park_bench (2)/GameObject
+level2#29153,level2#4934,10003,坐,Environment/Props/park_bench/GameObject
+level2#29154,level2#4936,10003,坐,Environment/Props/park_bench (1)/GameObject
+level2#29155,level2#4928,10003,坐,GameObject/park_bench (5)/GameObject
+level2#29156,level2#4927,10003,坐,Environment/Props/park_bench/GameObject
+level2#29157,level2#4925,10003,坐,Environment/Props/park_bench (1)/GameObject
+level2#29158,level2#4926,10003,坐,Environment/Props/park_bench (2)/GameObject
+level2#29159,level2#4924,10003,坐,Environment/Props/park_bench/GameObject
+level2#29160,level2#4923,10003,坐,Environment/Props/park_bench (4)/GameObject
+level2#29161,level2#4933,10003,坐,Environment/Props/park_bench/GameObject
+level2#29162,level2#4932,10003,坐,Environment/Props/park_bench/GameObject
+level2#29163,level2#4931,10003,坐,Environment/Props/park_bench (1)/GameObject
+level2#29164,level2#4930,10003,坐,Environment/Props/park_bench (1)/GameObject
+level2#29165,level2#4929,10003,坐,Environment/Props/park_bench (3)/GameObject
+level3#5309,level3#1121,10003,坐,Scene/Chair_Simple/GameObject
+level3#5310,level3#1120,10003,坐,Scene/Chair_Simple/GameObject
+level3#5311,level3#1119,10003,坐,Scene/Chair_Simple/GameObject
+level3#5312,level3#1117,10003,坐,Scene/Chair_Simple/GameObject
+level3#5313,level3#1118,10003,坐,Scene/Chair_Simple (1)/GameObject
+level3#5314,level3#1124,10003,坐,Scene/Chair_Simple/GameObject
+level3#5315,level3#1123,10003,坐,Scene/Chair_Simple/GameObject
+level3#5316,level3#1122,10003,坐,Scene/Chair_Simple/GameObject
+level5#35566,level5#104,10005,按门铃,InteractObjects/Pinpon
+level5#35577,level5#121,10000,使用自动售货机,InteractObjects/BuyMachine
+level5#35614,level5#181,10000,使用自动售货机,InteractObjects/BuyMachine (4)
+level5#35656,level5#239,10000,使用自动售货机,InteractObjects/BuyMachine (2)
+level5#35724,level5#343,10000,使用自动售货机,InteractObjects/BuyMachine (3)
+level5#35745,level5#376,10005,按门铃,InteractObjects/Pinpon (1)
+level5#35756,level5#394,10005,按门铃,InteractObjects/Pinpon (2)
+level5#35762,level5#399,10000,使用自动售货机,InteractObjects/BuyMachine (1)

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1917b4b614546b91bbd85d495abd86, type: 3}
+  m_Name: RCosplayLatexPonyGirl
+  m_EditorClassIdentifier:
+  Type: 6
+  SeriesNameKey: m_cosplay_category_latex_pony
+  PartsRecords:
+  - {fileID: 11400000, guid: 7a7e457658a7376449f1c28f0abe73f7, type: 2}
+  - {fileID: 11400000, guid: b9ed8f9ec62647e49bbbfb587f5cffcc, type: 2}
+  - {fileID: 11400000, guid: 4b1e51882ae276b4d859d8c65801c51f, type: 2}
+  - {fileID: 11400000, guid: 491b5b036d16fd2448bfd8a8fe65eb59, type: 2}
+  - {fileID: 11400000, guid: 9f19499acee494e4fb65a89615323363, type: 2}
+  - {fileID: 11400000, guid: a05dbcd290b10ea488b5ea2b438a6eef, type: 2}
+  - {fileID: 11400000, guid: 32e181c876df4cc4caf6b0cb7827dbc3, type: 2}
+  - {fileID: 11400000, guid: 783d7e8abed09b44dbee227501b5f98f, type: 2}
+  - {fileID: 11400000, guid: 13a4e89ed833b274fbfc773dabc861c8, type: 2}
+  - {fileID: 11400000, guid: 7fe16623daaeb9849ba5b2117feffa45, type: 2}

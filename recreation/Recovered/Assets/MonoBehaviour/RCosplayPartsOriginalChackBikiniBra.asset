@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca75b1bd364656e88e442192fe80c558, type: 3}
+  m_Name: RCosplayPartsOriginalChackBikiniBra
+  m_EditorClassIdentifier:
+  <NameKey>k__BackingField: m_cosplay_general_upper_chack_bikini_bra
+  <Price>k__BackingField: 300
+  <DescriptionKey>k__BackingField:
+  <IsNotSell>k__BackingField: 0
+  <HeelSize>k__BackingField: 0
+  <IsStocking>k__BackingField: 0
+  <IsEyeMaskEffect>k__BackingField: 0
+  <IsCorset>k__BackingField: 0
+  <IsFlattenTit>k__BackingField: 0
+  <IsHideHair>k__BackingField: 0
+  <IsHideInmou>k__BackingField: 0
+  <IsHideFuta>k__BackingField: 0
+  <IsNotHeelToe>k__BackingField: 0
+  <HeelToeShapeScale>k__BackingField: 1
+  <EquipMotionType>k__BackingField: 0
+  <CostumeCategory>k__BackingField: -1
+  <EffectType>k__BackingField: 0
+  <HiddenPartsType>k__BackingField: 0
+  <LookHiddenPartMaxStrange>k__BackingField: 0
+  <MinBreastSize>k__BackingField: 0
+  <ShrinkTypes>k__BackingField:
+  SlideManko: 0
+  SlideAnal: 0
+  <DokidokiBonus>k__BackingField: 0
+  <StrangeBonus>k__BackingField: 0
+  <RpBonus>k__BackingField: 0
+  <ReleaseRank>k__BackingField: 3
+  <HideCensorPussy>k__BackingField: 0
+  <HideCensorAnal>k__BackingField: 0
+  <OffHipDynamicBone>k__BackingField: 0
+  <IsHat>k__BackingField: 0
+  Discomfort: 0
+  DiscomfortDirect: 0
+  <IsSteamHide>k__BackingField: 0
+  IsShowCustomizeButton: 1
+  CanChangeColor: 0
+  ChangeMaterialNumText:
+  ChangeMaterialNum: 0
+  ChangeBoolOption1Text: ui_cosplayOption_zipper
+  ChangeBoolOption2Text:
+  CanChangeInvisible: 1
+  DefaultColorR: 255
+  DefaultColorG: 255
+  DefaultColorB: 255
+  DefaultShadeColor: 0
+  DefaultMaterialIndex: 0
+  DefaultChangeBoolOption1: 0
+  DefaultChangeBoolOption2: 0

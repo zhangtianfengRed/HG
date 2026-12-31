@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1317867333, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: MBodyPaint
+  m_EditorClassIdentifier:
+  records:
+  - {fileID: 11400000, guid: 3faae8978de56e843a627a26e3ba3833, type: 2}
+  - {fileID: 11400000, guid: 0ca893bb6c02537478dd306ae567778f, type: 2}
+  - {fileID: 11400000, guid: 3e33a5df8928fba42aba879d7291c20d, type: 2}
+  - {fileID: 11400000, guid: ab6c045c31074b0419aac31ee4359981, type: 2}
+  - {fileID: 11400000, guid: ab285b03d9deeb740ba4cc6f35479917, type: 2}
+  - {fileID: 11400000, guid: f4ecb1f242500df408a12fc5d7463b9e, type: 2}
+  - {fileID: 11400000, guid: 542c69f3598264a47beff9b31206074a, type: 2}
+  - {fileID: 11400000, guid: 20a92068070438547b2d67fc8b5b3249, type: 2}
+  - {fileID: 11400000, guid: 257fff71297266e429abb1e5b8cc4f1c, type: 2}

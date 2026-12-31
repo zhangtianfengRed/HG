@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1917b4b614546b91bbd85d495abd86, type: 3}
+  m_Name: RCosplayBunny
+  m_EditorClassIdentifier:
+  Type: 7
+  SeriesNameKey: m_cosplay_category_bunny
+  PartsRecords:
+  - {fileID: 11400000, guid: 4c96081468d483f4d80afadf99793085, type: 2}
+  - {fileID: 11400000, guid: ed8593fec469071459b82446658f4d48, type: 2}
+  - {fileID: 11400000, guid: cb7807a5c0109b44b91e497efde06f1d, type: 2}
+  - {fileID: 11400000, guid: 07562647b77f43f489645bb99c0ee17d, type: 2}
+  - {fileID: 11400000, guid: 9021c30d09e10894ab8f84db1f7c3f64, type: 2}
+  - {fileID: 11400000, guid: a62afbaef94c1fa4ebcfcb640ce6e11c, type: 2}
+  - {fileID: 11400000, guid: 4ac2a5e729c73fc46b841b95da67b52f, type: 2}
+  - {fileID: 11400000, guid: 6a223be24f5e47c4ebf52f07eb59800c, type: 2}

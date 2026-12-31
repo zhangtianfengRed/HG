@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1604643182, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: MDroneMission
+  m_EditorClassIdentifier:
+  records:
+  - {fileID: 11400000, guid: be036031c08d9d44db3c6f7e822c2417, type: 2}
+  - {fileID: 11400000, guid: 698b3e0c3498c9e4abeea2b7af1794fa, type: 2}
+  - {fileID: 11400000, guid: 3f0b891ffb38fce4093eb0a891fc2a76, type: 2}
+  - {fileID: 11400000, guid: 9923eb6d8bf7aa44788115ac36d71ab7, type: 2}
+  - {fileID: 11400000, guid: e457b924336bb174087d2073f97181d3, type: 2}
+  - {fileID: 11400000, guid: 71b1c0727ec98dc4183ec07a62c7c40b, type: 2}
+  - {fileID: 11400000, guid: c4f43675dd1fa6141a3f58c01db746b8, type: 2}
+  - {fileID: 11400000, guid: 730ac07d01d019046b9b7e596c3a3a3e, type: 2}
+  - {fileID: 11400000, guid: 17591ea2ec8eb6042a5ecc80d370ffef, type: 2}
+  - {fileID: 11400000, guid: 83a9ea19d4c57304eb8193404d8e61f8, type: 2}
+  - {fileID: 11400000, guid: 0e371d8a881bb4d4db3a8ad0fd1b8575, type: 2}
+  - {fileID: 11400000, guid: 93b0069ccabe7ae45ba8c51c22430dbc, type: 2}

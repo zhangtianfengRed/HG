@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bafd8ebb1834b6d89c4e0bcdba55e54, type: 3}
+  m_Name: MStageModelSuburbs
+  m_EditorClassIdentifier:
+  StageType: 3
+  SceneName: DEMO Suburbs
+  StageNameKey: 住宅街
+  IsGoalTarget: 1
+  NpcNum: 0
+  NpcNumNight: 0
+  NpcNumRandom: 0
+  NpcNumRandomInitExist: 0
+  FearLevelPenalty: 0
+  StageRpBonus100: 0
+  DefaultLightBareyasusaScale100: 0
+  StartSightScaleReduceDist: 4
+  IsProhibitedWaitArea: 0
+  EnterRankLimit: 0
+  IsUseDrone: 0
+  DroneMissionRpBonus: 0
+  IsNoRandomStartDroneMission: 0
+  IsNightSpermDecal: 0
+  NpcTalkNumDaytime: 0
+  NpcTalkNumNight: 0
+  NpcFixSitNumDaytime: 0
+  NpcFixSitNumNight: 0

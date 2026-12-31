@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be8c0183d15f55a09847d05b7a6486f6, type: 3}
+  m_Name: MClothesRecordNone
+  m_EditorClassIdentifier:
+  <Price>k__BackingField: 0
+  <DescriptionKey>k__BackingField:
+  <NameKey>k__BackingField: 裸
+  ClothesType: -1
+  ClothesStateAAfterPick: 0
+  Actions:
+  - NameKey: 裸
+    Rp: 4
+    State: 5
+    FrontStrangeness: 0
+    SideStrangeness: 0
+    BackStrangeness: 0
+    IsArmActionFromPrev: 0
+    IsArmActionFromNext: 0
+  - NameKey: ダミーデータ
+    Rp: 0
+    State: 10
+    FrontStrangeness: 0
+    SideStrangeness: 0
+    BackStrangeness: 0
+    IsArmActionFromPrev: 0
+    IsArmActionFromNext: 0

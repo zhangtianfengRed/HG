@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1917b4b614546b91bbd85d495abd86, type: 3}
+  m_Name: RCosplayTacticalMaid
+  m_EditorClassIdentifier:
+  Type: 9
+  SeriesNameKey: m_cosplay_category_maid
+  PartsRecords:
+  - {fileID: 11400000, guid: 218f8353906165c4093ad0ed8f06e2ea, type: 2}
+  - {fileID: 11400000, guid: 850193e709148b94e9f22b9a907e1a5f, type: 2}
+  - {fileID: 11400000, guid: 9a23f5368c529dc4492a95962645a22d, type: 2}
+  - {fileID: 11400000, guid: e8cc62a8000f32245994a35cf93f885b, type: 2}
+  - {fileID: 11400000, guid: c92627e7cfa1c3840bac367091ab71e9, type: 2}
+  - {fileID: 11400000, guid: 0a1b7f6e41ad0d74982b273e4907c9a6, type: 2}
+  - {fileID: 11400000, guid: 64d2e9abb33aa7942a00b1e7db7769b8, type: 2}
+  - {fileID: 11400000, guid: 2c6b20796e3183947b27b7bd26369316, type: 2}
+  - {fileID: 11400000, guid: ce5387651f6954d4b94c7c220f0af9eb, type: 2}
+  - {fileID: 11400000, guid: c0b87d1d0fb06ae4182d3c6ce9043791, type: 2}

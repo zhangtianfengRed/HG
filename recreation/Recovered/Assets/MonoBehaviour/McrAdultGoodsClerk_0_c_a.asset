@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 619364878, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: McrAdultGoodsClerk_0_c_a
+  m_EditorClassIdentifier:
+  TalkerNameKey: 自分
+  MessageKey: 全部で{0}RPだ。本当に買う？（購入済みを除く）
+  ParamKeyTypes: 01000000
+  eventType: 0
+  Next: []
+  DialogItem:
+  - ButtonNameKey: 買わない
+    Next: {fileID: 11400000, guid: ab110dc830e32c94e8bf1e77cd7195fe, type: 2}
+  - ButtonNameKey: 買う
+    Next: {fileID: 11400000, guid: 5c96656533e3b0c4697ef12f8f6dd757, type: 2}
+  BranchType: 0

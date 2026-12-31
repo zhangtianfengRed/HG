@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1792058949, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: MFastTravel
+  m_EditorClassIdentifier:
+  records:
+  - {fileID: 11400000, guid: 2ffe4780aae5a5f49986d9ec231ce0ea, type: 2}
+  - {fileID: 11400000, guid: 7d7da0340a45eb74bacc2f8db5744599, type: 2}
+  - {fileID: 11400000, guid: 4063e087a338c5d479645768faf93f1b, type: 2}
+  - {fileID: 11400000, guid: e8e5faa22bca3a140bc98edfafcac3cf, type: 2}
+  - {fileID: 11400000, guid: b5527e169adf7154a916de6d3c70f653, type: 2}
+  - {fileID: 11400000, guid: 9a746e4b9db9fd645ade947a22585494, type: 2}
+  - {fileID: 11400000, guid: 54608f290f7c9f9449df52998eea194d, type: 2}
+  - {fileID: 11400000, guid: 9ea87a64d90b65b4f9418d11bf806d3b, type: 2}

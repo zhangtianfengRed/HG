@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bafd8ebb1834b6d89c4e0bcdba55e54, type: 3}
+  m_Name: MStageModelStationFront
+  m_EditorClassIdentifier:
+  StageType: 12
+  SceneName: StationFront
+  StageNameKey: m_stage_station_front
+  IsGoalTarget: 1
+  NpcNum: 30
+  NpcNumNight: 15
+  NpcNumRandom: 0
+  NpcNumRandomInitExist: 0
+  FearLevelPenalty: 3
+  StageRpBonus100: 20
+  DefaultLightBareyasusaScale100: 70
+  StartSightScaleReduceDist: 2
+  IsProhibitedWaitArea: 0
+  EnterRankLimit: 3
+  IsUseDrone: 1
+  DroneMissionRpBonus: 1.25
+  IsNoRandomStartDroneMission: 0
+  IsNightSpermDecal: 1
+  NpcTalkNumDaytime: 5
+  NpcTalkNumNight: 1
+  NpcFixSitNumDaytime: 0
+  NpcFixSitNumNight: 0

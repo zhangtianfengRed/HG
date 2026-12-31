@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1917b4b614546b91bbd85d495abd86, type: 3}
+  m_Name: RCosplayLzJailer
+  m_EditorClassIdentifier:
+  Type: 5
+  SeriesNameKey: m_cosplay_category_jailer
+  PartsRecords:
+  - {fileID: 11400000, guid: 693eaf79402b5e74692aa2f9b6126168, type: 2}
+  - {fileID: 11400000, guid: 833f5573c5efde542830648bea28af6a, type: 2}
+  - {fileID: 11400000, guid: 1b54b47d462883544bce3c0f19a9cff1, type: 2}
+  - {fileID: 11400000, guid: 77d06c7d428781c4e95f661fd955d701, type: 2}
+  - {fileID: 11400000, guid: dbbdf8c9b0f66af4aa3d0f319e2780f9, type: 2}
+  - {fileID: 11400000, guid: 02b421317a37e15419a04a4ff3f41c90, type: 2}

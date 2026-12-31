@@ -1,0 +1,1 @@
+{"source":"HypnoWorker","part":{"id":"r192313","offset":6569400,"length":228688,"mats":["resources.assets:3909"]},"local":true,"floor":false,"basis":{"id":"r192313","n":3778,"native":3333622,"player":3477186,"fit":3356290},"tracks":[],"files":["Assets/StreamingAssets/HypnoWorker/Appearance/surface.rxb","Assets/StreamingAssets/HypnoWorker/meshes.rxb"],"fabric":"Skirt"}

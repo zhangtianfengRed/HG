@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89b15b05cd5b5e8793d668248911e61d, type: 3}
+  m_Name: MCostume
+  m_EditorClassIdentifier:
+  records:
+  - {fileID: 11400000, guid: d3eb6b91eee591b4abcd388ada7ac74e, type: 2}
+  - {fileID: 11400000, guid: e3e0506da7542584fa04c1a95a2ab440, type: 2}
+  - {fileID: 11400000, guid: 631238db0083a534591cf416688cc93d, type: 2}
+  - {fileID: 11400000, guid: 5f7069fb80ec6be40b77bfdff9da16b8, type: 2}
+  - {fileID: 11400000, guid: dd32ad7403a4a4e4eb174bc1ba9dce05, type: 2}
+  - {fileID: 11400000, guid: c9323f03df89ed445aed72bdb31566ce, type: 2}
+  - {fileID: 11400000, guid: 864c3b23d4db16046a5ec9227eb1f6c3, type: 2}

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1917b4b614546b91bbd85d495abd86, type: 3}
+  m_Name: RCosplayNinja
+  m_EditorClassIdentifier:
+  Type: 12
+  SeriesNameKey: m_cosplay_category_ninja
+  PartsRecords:
+  - {fileID: 11400000, guid: d790cd80bde13604ca8236a2de95f665, type: 2}
+  - {fileID: 11400000, guid: 60b424ae7ae117f4994bc157e2da89d2, type: 2}
+  - {fileID: 11400000, guid: ed79794730bd52747ae983ae10b3ee85, type: 2}
+  - {fileID: 11400000, guid: ee44b0dcde2677041b39000fbb8b3b8c, type: 2}
+  - {fileID: 11400000, guid: bba0e6d4782ee8f4a8184ee2a20a94e1, type: 2}

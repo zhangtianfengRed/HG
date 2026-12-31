@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2027722241, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: MCommon
+  m_EditorClassIdentifier:
+  a: 0.3
+  b: 1.5
+  c: 0.0002
+  d: 0.76
+  baseCameraSensitive: 0.5
+  cameraScrollSensitive: 0.02
+  EyeMaskCameraFarClip: 50
+  NormalCameraFarClip: 1000
+  EyeMaskFogColor: {r: 0, g: 0, b: 0, a: 0}
+  EyeMaskFogNear: 3
+  EyeMaskFogFar: 6
+  EyeMaskFogDensity: 0.35
+  playerCrouchSpeed: 0.6
+  playerWalkSpeed: 1.1
+  PlayerGamanWalkSpeed: 0.63
+  playerJogSpeed: 2.4
+  playerMaxStamina: 1
+  playerStaminaRegeneration: 0.3
+  playerStaminaRegenerateSecond: 1
+  PlayerStaminaDashPerSecond: 0.2
+  pulseMentalReduce: 0.2
+  dotMentalExpose: 0.05
+  dotMentalWatched: 0.02
+  EquipLoadoutMotionTime: 1
+  SmallOppai:
+    Damping: 0.309
+    Elasticity: 0.125
+    Stiffness: 0.884
+    Inert: 0.937
+  FreeOppai:
+    Damping: 0.163
+    Elasticity: 0.09
+    Stiffness: 0.316
+    Inert: 0.5
+  BigOppai:
+    Damping: 0.058
+    Elasticity: 0.016
+    Stiffness: 0.496
+    Inert: 0.87
+  BraOppai:
+    Damping: 0.2
+    Elasticity: 0.1
+    Stiffness: 0.8
+    Inert: 0.5
+  ClothesOppai:
+    Damping: 0.18
+    Elasticity: 0.095
+    Stiffness: 0.7
+    Inert: 0.5
+  IsControlOppaiByInspector: 0
+  DampingBigBreastScale: 0.3006135
+  ElasBigBreastScale: 0.2
+  BraStiff: 0.932
+  ClothStiff: 0.897
+  ChangeHairPrice: 20
+  ChangeHairColorPrice: 30
+  WashingPrice: 5
+  WaterPrice: 10
+  VibeRemoconReinforcePrice: 100
+  DroneReinforcePrice: 0
+  AttachHandcuffsTime: 2
+  HandcuffsSpeed: 0.4
+  HandcuffsProbability: 0.1
+  HandcuffsAddProbabilityByFailure: 0.02
+  DokidokiOpenFront: 0.1
+  DokidokiOpenUpper: 0.2
+  DokidokiDropClothes: 0.4
+  DokidokiOpenHip: 0.1
+  DokidokiDropBra: 0
+  DokidokiDropPants: 0
+  DokidokiLight: 0
+  DokidokiAdultGoodsUpperLimit: 0.3
+  DokidokiPee: 0.1
+  StrangeExposeFront: 0.7
+  StrangeExposeUpperFromFront: 0.9
+  StrangeExposeUpperFromBack: 0.5
+  StrangeExposeHip: 0.4
+  StrangeExposeAll: 1
+  StrangeVibratorLow: 0.05
+  StrangeVibratorHigh: 0.08
+  ListenNoisyDist: 2
+  MaxFoundDist: 20
+  StrangeLookAt: 0.3
+  NoPantsRpBonus: 3
+  NoBraRpBonus: 2
+  ClothesDistanceRpBonus: 5
+  DaytimeRpBonus: 30
+  NearNpcPerOneRpBonus: 10
+  LightRpBonus: 10
+  ExposeFrontRpBonus: 5
+  ExposeUpperRpBonus: 10
+  ExposeAllRpBonus: 20
+  ExposeHipRpBonus: 5
+  RpBonusColor:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 0.495283, g: 1, b: 0.5213329, a: 1}
+  - {r: 0.4292453, g: 0.6443076, b: 1, a: 1}
+  - {r: 0.78844345, g: 0.4575472, b: 1, a: 1}
+  - {r: 1, g: 0.75135034, b: 0.3254717, a: 1}
+  - {r: 1, g: 0.30588233, b: 0.30588233, a: 1}
+  RpBonusColorSecondary:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 0.3584906, g: 0.3584906, b: 0.3584906, a: 1}
+  - {r: 0, g: 0.4339623, b: 0.024379898, a: 1}
+  - {r: 0, g: 0.37850475, b: 1, a: 1}
+  - {r: 0.607306, g: 0, b: 1, a: 1}
+  - {r: 0.6037736, g: 0.3779721, b: 0, a: 1}
+  - {r: 0.6509804, g: 0, b: 0, a: 1}
+  WashingSecond: 10
+  AddMoistureWater: 1.01
+  TransMoisturePerSecond: 0.01
+  PeeAbleMoistureThreshold: 0.75
+  PeeMotionSecond: 15.5
+  AddMissionSatisfyPerSecond: 0.04
+  ApartAutoDropPosition: {x: -0.665, y: 0.016, z: 2.436}

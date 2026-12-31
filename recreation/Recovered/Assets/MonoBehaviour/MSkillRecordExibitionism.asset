@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1379236958, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: MSkillRecordExibitionism
+  m_EditorClassIdentifier:
+  NameKey: m_skill_exibitionism
+  DescriptionKey: ui_skill_description_exibitionism
+  InitRp: 500
+  IncrementRp: 20
+  MaxLevel: 1
+  ReleaseRank: 7
+  IsPassiveToggle: 1
+  Type: 21
+  CategoryType: 0
+  ReleaseOrderTarget: -1
+  RpBonus: 0
