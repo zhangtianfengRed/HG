@@ -1,3 +1,5 @@
 "*.rxb" filter=lfs diff=lfs merge=lfs -text
 "recreation/Recovered/Assets/StreamingAssets/LoveRoom/loveroom_motion_0" filter=lfs diff=lfs merge=lfs -text
 "recreation/Recovered/Assets/TerrainData/Terrain.asset" filter=lfs diff=lfs merge=lfs -text
+recreation/Recovered/Assets/zzz-externalencryptasset/trial/selestia/Body.001.asset filter=lfs diff=lfs merge=lfs -text
+渲染/HypnoWorker/materials.json filter=lfs diff=lfs merge=lfs -text
