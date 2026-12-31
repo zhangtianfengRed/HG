@@ -1,0 +1,3403 @@
+{
+ "parts": [
+  {
+   "name": "PL16",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "Wool_Socks",
+   "label": "羊毛袜",
+   "source": "level2:16",
+   "mesh": "Socks_Mesh [sharedassets0.assets:503]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:48"
+   ],
+   "slots": [
+    6
+   ]
+  },
+  {
+   "name": "PL57",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "Combat_Boots",
+   "label": "作战靴",
+   "source": "level2:57",
+   "mesh": "Long Boots [sharedassets0.assets:608]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:71"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PL107",
+   "group": "泳装浴衣",
+   "kind": "wear",
+   "code": "Sling_Swimsuit",
+   "label": "吊带泳衣",
+   "source": "level2:107",
+   "mesh": "sling_mizugi [sharedassets0.assets:612]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:51",
+    "sharedassets0.assets:52"
+   ],
+   "slots": [
+    3,
+    4,
+    17
+   ]
+  },
+  {
+   "name": "PL144",
+   "group": "发型发饰",
+   "kind": "wear",
+   "code": "Apple Hair",
+   "label": "苹果发型 · 5 件",
+   "source": "level2:144",
+   "mesh": "circle [sharedassets1.assets:276]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets0.assets:36"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL313",
+   "group": "兔装",
+   "kind": "wear",
+   "code": "level2:313",
+   "label": "Tail_bunny",
+   "source": "level2:313",
+   "mesh": "Tail_bunny [sharedassets0.assets:416]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:40"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL364",
+   "group": "其他节点",
+   "kind": "wear",
+   "code": "level2:364",
+   "label": "Eyo_Underwear Bottom",
+   "source": "level2:364",
+   "mesh": "Eyo_Underwear Bottom [sharedassets0.assets:581]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:54"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL382",
+   "group": "泳装浴衣",
+   "kind": "wear",
+   "code": "One_Piece",
+   "label": "连体泳衣",
+   "source": "level2:382",
+   "mesh": "EYO_Swimsuit [sharedassets0.assets:600]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:44"
+   ],
+   "slots": [
+    3,
+    4,
+    17
+   ]
+  },
+  {
+   "name": "PL525",
+   "group": "泳装浴衣",
+   "kind": "wear",
+   "code": "Towel",
+   "label": "浴巾",
+   "source": "level2:525",
+   "mesh": "towel [sharedassets0.assets:461]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:53"
+   ],
+   "slots": [
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "PL527",
+   "group": "其他节点",
+   "kind": "wear",
+   "code": "level2:527",
+   "label": "Eyo_shirt1",
+   "source": "level2:527",
+   "mesh": "Eyo_shirt [sharedassets1.assets:309]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL550",
+   "group": "其他节点",
+   "kind": "wear",
+   "code": "level2:550",
+   "label": "hat fixed",
+   "source": "level2:550",
+   "mesh": "Piece [sharedassets1.assets:348]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:45"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL617",
+   "group": "发型发饰",
+   "kind": "wear",
+   "code": "Apple Hair",
+   "label": "苹果发型 · 5 件",
+   "source": "level2:617",
+   "mesh": "hair.001 [sharedassets1.assets:307]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:47"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL654",
+   "group": "上装",
+   "kind": "wear",
+   "code": "School_Blazer",
+   "label": "校服西装",
+   "source": "level2:654",
+   "mesh": "Blazer_Mesh [sharedassets0.assets:482]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:47"
+   ],
+   "slots": [
+    18,
+    19
+   ]
+  },
+  {
+   "name": "PL690",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Aviators",
+   "label": "飞行员墨镜",
+   "source": "level2:690",
+   "mesh": "Aviators.001 [sharedassets1.assets:318]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:44"
+   ],
+   "slots": [
+    8
+   ]
+  },
+  {
+   "name": "PL770",
+   "group": "下装",
+   "kind": "wear",
+   "code": "Dolphin_Pants",
+   "label": "海豚短裤",
+   "source": "level2:770",
+   "mesh": "dolphin_pants02 [sharedassets0.assets:565]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:58"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PL780",
+   "group": "下装",
+   "kind": "wear",
+   "code": "High_Shorts",
+   "label": "高腰短裤",
+   "source": "level2:780",
+   "mesh": "Shorts [sharedassets0.assets:495]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:50"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PL808",
+   "group": "发型发饰",
+   "kind": "wear",
+   "code": "level2:808",
+   "label": "默认发型",
+   "source": "level2:808",
+   "mesh": "Eyo_hair [sharedassets0.assets:622]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets0.assets:64",
+    "sharedassets0.assets:60"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL839",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Eye_Glasses",
+   "label": "眼镜",
+   "source": "level2:839",
+   "mesh": "Glass Lens [sharedassets0.assets:444]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets0.assets:70",
+    "sharedassets0.assets:72"
+   ],
+   "slots": [
+    8
+   ]
+  },
+  {
+   "name": "PL903",
+   "group": "兔装",
+   "kind": "wear",
+   "code": "level2:903",
+   "label": "Choke_bunny",
+   "source": "level2:903",
+   "mesh": "Choke_bunny [sharedassets0.assets:601]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:142",
+    "sharedassets0.assets:40"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL922",
+   "group": "道具",
+   "kind": "wear",
+   "code": "level2:922",
+   "label": "手持手机",
+   "source": "level2:922",
+   "mesh": "Cube.005 [sharedassets2.assets:331]",
+   "joint": "Hand_R",
+   "mats": [
+    "sharedassets2.assets:9"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL936",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "School_Backpack",
+   "label": "双肩包",
+   "source": "level2:936",
+   "mesh": "Bag_Mash [sharedassets0.assets:452]",
+   "joint": "Chest",
+   "mats": [
+    "sharedassets0.assets:48"
+   ],
+   "slots": [
+    21
+   ]
+  },
+  {
+   "name": "PL956",
+   "group": "上装",
+   "kind": "wear",
+   "code": "Halterneck Top",
+   "label": "挂脖上衣",
+   "source": "level2:956",
+   "mesh": "[SS]Eyo_Halterneck_Tops [sharedassets0.assets:436]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:41"
+   ],
+   "slots": [
+    1
+   ]
+  },
+  {
+   "name": "PL1024",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Mask",
+   "label": "口罩",
+   "source": "level2:1024",
+   "mesh": "Body.001 [sharedassets1.assets:281]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:26"
+   ],
+   "slots": [
+    9
+   ]
+  },
+  {
+   "name": "PL1174",
+   "group": "下装",
+   "kind": "wear",
+   "code": "School_Skirt",
+   "label": "校服裙",
+   "source": "level2:1174",
+   "mesh": "MainSkirt_Mesh [sharedassets0.assets:494]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:48"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PL1206",
+   "group": "发型发饰",
+   "kind": "wear",
+   "code": "Bob Hair",
+   "label": "短发 · 2 件",
+   "source": "level2:1206",
+   "mesh": "hair [sharedassets1.assets:269]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:48"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL1319",
+   "group": "上装",
+   "kind": "wear",
+   "code": "Winter_Jacket",
+   "label": "白色冬衣",
+   "source": "level2:1319",
+   "mesh": "W_coat [sharedassets0.assets:592]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    7,
+    19
+   ]
+  },
+  {
+   "name": "PL1321",
+   "group": "发型发饰",
+   "kind": "wear",
+   "code": "Bob Hair",
+   "label": "短发 · 2 件",
+   "source": "level2:1321",
+   "mesh": "hair_f [sharedassets1.assets:275]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:48"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL1327",
+   "group": "上装",
+   "kind": "wear",
+   "code": "Tank_top",
+   "label": "背心",
+   "source": "level2:1327",
+   "mesh": "shirt_tanktop2 [sharedassets0.assets:615]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:73"
+   ],
+   "slots": [
+    1
+   ]
+  },
+  {
+   "name": "PL1330",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Hat",
+   "label": "贝雷帽",
+   "source": "level2:1330",
+   "mesh": "W_beret [sharedassets0.assets:621]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    10
+   ]
+  },
+  {
+   "name": "PL1405",
+   "group": "内衣",
+   "kind": "wear",
+   "code": "Thong",
+   "label": "丁字裤",
+   "source": "level2:1405",
+   "mesh": "M_garter.001 [sharedassets0.assets:509]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:69"
+   ],
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "PL1422",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Thick_Glasses",
+   "label": "厚框眼镜",
+   "source": "level2:1422",
+   "mesh": "ThickGlass [sharedassets1.assets:331]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets0.assets:96"
+   ],
+   "slots": [
+    8
+   ]
+  },
+  {
+   "name": "PL1459",
+   "group": "其他节点",
+   "kind": "wear",
+   "code": "level2:1459",
+   "label": "EYO_Swimsuit_H",
+   "source": "level2:1459",
+   "mesh": "EYO_Swimsuit_H [sharedassets0.assets:514]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:44"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL1476",
+   "group": "兔装",
+   "kind": "wear",
+   "code": "level2:1476",
+   "label": "Headband_bunny",
+   "source": "level2:1476",
+   "mesh": "Headband_bunny [sharedassets0.assets:418]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets0.assets:40",
+    "sharedassets0.assets:135"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL1575",
+   "group": "兔装",
+   "kind": "wear",
+   "code": "level2:1575",
+   "label": "wristband_bunny",
+   "source": "level2:1575",
+   "mesh": "wristband_bunny [sharedassets0.assets:561]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:138",
+    "sharedassets0.assets:40"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL1613",
+   "group": "下装",
+   "kind": "wear",
+   "code": "Denim_Shorts",
+   "label": "牛仔短裤",
+   "source": "level2:1613",
+   "mesh": "[SS]Eyo_Halterneck_Bottoms [sharedassets0.assets:510]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:41"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PL1617",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Bracelet",
+   "label": "手环",
+   "source": "level2:1617",
+   "mesh": "[SS]Eyo_Halterneck_Bracelet [sharedassets0.assets:498]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:41"
+   ],
+   "slots": [
+    11
+   ]
+  },
+  {
+   "name": "PL1638",
+   "group": "泳装浴衣",
+   "kind": "wear",
+   "code": "Bathrobe",
+   "label": "浴袍",
+   "source": "level2:1638",
+   "mesh": "[SS]Bathrobe [sharedassets0.assets:423]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:74"
+   ],
+   "slots": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "PL1728",
+   "group": "兔装",
+   "kind": "wear",
+   "code": "level2:1728",
+   "label": "Stockings_bunny",
+   "source": "level2:1728",
+   "mesh": "Stockings_bunny [sharedassets0.assets:435]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:144"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL1759",
+   "group": "发型发饰",
+   "kind": "wear",
+   "code": "Apple Hair",
+   "label": "苹果发型 · 5 件",
+   "source": "level2:1759",
+   "mesh": "side_L2 [sharedassets1.assets:265]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:47"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL1837",
+   "group": "发型发饰",
+   "kind": "wear",
+   "code": "Apple Hair",
+   "label": "苹果发型 · 5 件",
+   "source": "level2:1837",
+   "mesh": "side_L [sharedassets1.assets:259]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:47"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL1905",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Necklace",
+   "label": "项链",
+   "source": "level2:1905",
+   "mesh": "[SS]Eyo_Winterset_necklace [sharedassets0.assets:480]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:75"
+   ],
+   "slots": [
+    24
+   ]
+  },
+  {
+   "name": "PL1911",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "Sandals",
+   "label": "凉鞋",
+   "source": "level2:1911",
+   "mesh": "Eyo_shoes [sharedassets1.assets:304]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PL1946",
+   "group": "发型发饰",
+   "kind": "wear",
+   "code": "Apple Hair",
+   "label": "苹果发型 · 5 件",
+   "source": "level2:1946",
+   "mesh": "hair2 [sharedassets1.assets:272]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:47"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL1953",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Tie",
+   "label": "领带",
+   "source": "level2:1953",
+   "mesh": "Tie_Mash [sharedassets0.assets:425]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:47"
+   ],
+   "slots": [
+    13
+   ]
+  },
+  {
+   "name": "PL2064",
+   "group": "上装",
+   "kind": "wear",
+   "code": "School_Top",
+   "label": "校服衬衫",
+   "source": "level2:2064",
+   "mesh": "MainShirt_Mesh [sharedassets0.assets:500]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:47"
+   ],
+   "slots": [
+    1
+   ]
+  },
+  {
+   "name": "PL2123",
+   "group": "兔装",
+   "kind": "wear",
+   "code": "level2:2123",
+   "label": "Bunny Girl",
+   "source": "level2:2123",
+   "mesh": "Bunny Girl [sharedassets0.assets:411]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:40"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL2157",
+   "group": "内衣",
+   "kind": "wear",
+   "code": "Bikini_Panty",
+   "label": "比基尼泳裤",
+   "source": "level2:2157",
+   "mesh": "Eyo_bikini_panty [sharedassets0.assets:599]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    4,
+    16
+   ]
+  },
+  {
+   "name": "PL2201",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "School_Shoes",
+   "label": "乐福鞋",
+   "source": "level2:2201",
+   "mesh": "Shoes_Mash [sharedassets0.assets:620]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:48"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PL2211",
+   "group": "下装",
+   "kind": "wear",
+   "code": "Denim_Jeans",
+   "label": "牛仔长裤",
+   "source": "level2:2211",
+   "mesh": "[SS]Eyo_Winterset_bottoms [sharedassets0.assets:463]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:75"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PL2336",
+   "group": "上装",
+   "kind": "wear",
+   "code": "School_Cardigan",
+   "label": "针织开衫",
+   "source": "level2:2336",
+   "mesh": "Cardigan_Mesh [sharedassets0.assets:448]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:49"
+   ],
+   "slots": [
+    7
+   ]
+  },
+  {
+   "name": "PL2416",
+   "group": "内衣",
+   "kind": "wear",
+   "code": "Bikini_Bra",
+   "label": "比基尼上衣",
+   "source": "level2:2416",
+   "mesh": "Eyo_bikini_bra [sharedassets0.assets:618]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "PL2474",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Thick_Glasses",
+   "label": "厚框眼镜",
+   "source": "level2:2474",
+   "mesh": "ThickGlassFrame [sharedassets1.assets:303]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets1.assets:43"
+   ],
+   "slots": [
+    8
+   ]
+  },
+  {
+   "name": "PL2475",
+   "group": "泳装浴衣",
+   "kind": "wear",
+   "code": "Bathrobe",
+   "label": "浴袍",
+   "source": "level2:2475",
+   "mesh": "[SS]Bathrobe_Cloth [sharedassets0.assets:574]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:74"
+   ],
+   "slots": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "PL2518",
+   "group": "上装",
+   "kind": "wear",
+   "code": "Crop Top",
+   "label": "短款上衣",
+   "source": "level2:2518",
+   "mesh": "W_inner [sharedassets0.assets:566]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    14,
+    1
+   ]
+  },
+  {
+   "name": "PL2531",
+   "group": "其他节点",
+   "kind": "wear",
+   "code": "level2:2531",
+   "label": "Eyo_hood",
+   "source": "level2:2531",
+   "mesh": "Eyo_hood [sharedassets0.assets:493]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:8"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL2555",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "Hiking_Boots",
+   "label": "登山靴",
+   "source": "level2:2555",
+   "mesh": "Boots.001 [sharedassets0.assets:465]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:57"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PL2567",
+   "group": "其他节点",
+   "kind": "wear",
+   "code": "level2:2567",
+   "label": "Eyo_Underwear Top",
+   "source": "level2:2567",
+   "mesh": "Eyo_Underwear Top [sharedassets0.assets:472]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:54"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL2617",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "Boots",
+   "label": "休闲靴",
+   "source": "level2:2617",
+   "mesh": "W_shoes [sharedassets0.assets:471]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PL2881",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "scarf",
+   "label": "围巾",
+   "source": "level2:2881",
+   "mesh": "Scarf [sharedassets1.assets:286]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:60"
+   ],
+   "slots": [
+    23
+   ]
+  },
+  {
+   "name": "PL2976",
+   "group": "上装",
+   "kind": "wear",
+   "code": "W_Shirt",
+   "label": "浅棕衬衫",
+   "source": "level2:2976",
+   "mesh": "W_shirt [sharedassets0.assets:548]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    1
+   ]
+  },
+  {
+   "name": "PL2996",
+   "group": "上装",
+   "kind": "wear",
+   "code": "Turtleneck",
+   "label": "高领衫",
+   "source": "level2:2996",
+   "mesh": "[SS]Eyo_Winterset_tops [sharedassets0.assets:474]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:75"
+   ],
+   "slots": [
+    1
+   ]
+  },
+  {
+   "name": "PL3061",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "Garter",
+   "label": "吊袜带",
+   "source": "level2:3061",
+   "mesh": "M_garter [sharedassets0.assets:520]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:69"
+   ],
+   "slots": [
+    22
+   ]
+  },
+  {
+   "name": "PL3099",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "Socks",
+   "label": "中筒袜",
+   "source": "level2:3099",
+   "mesh": "Eyo_stocking [sharedassets0.assets:443]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:67"
+   ],
+   "slots": [
+    6
+   ]
+  },
+  {
+   "name": "PL3175",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Ribbons",
+   "label": "发带",
+   "source": "level2:3175",
+   "mesh": "Eyo_hair_ribbon [sharedassets0.assets:570]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    12
+   ]
+  },
+  {
+   "name": "PL3196",
+   "group": "道具",
+   "kind": "wear",
+   "code": "level2:3196",
+   "label": "手持道具",
+   "source": "level2:3196",
+   "mesh": "Cube.001 [sharedassets1.assets:329]",
+   "joint": "Hand_R",
+   "mats": [
+    "sharedassets1.assets:24"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL3294",
+   "group": "上装",
+   "kind": "wear",
+   "code": "Hoodie",
+   "label": "连帽衫",
+   "source": "level2:3294",
+   "mesh": "hoodie.001 [sharedassets1.assets:334]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:55"
+   ],
+   "slots": [
+    7,
+    19
+   ]
+  },
+  {
+   "name": "PL3296",
+   "group": "泳装浴衣",
+   "kind": "wear",
+   "code": "One_Piece_Sexy",
+   "label": "圆环连体泳衣",
+   "source": "level2:3296",
+   "mesh": "Ring_Swimsuit_Default [sharedassets0.assets:523]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:45",
+    "sharedassets0.assets:46"
+   ],
+   "slots": [
+    3,
+    4,
+    17
+   ]
+  },
+  {
+   "name": "PL3310",
+   "group": "下装",
+   "kind": "wear",
+   "code": "Winter_Skirt",
+   "label": "酒红冬裙",
+   "source": "level2:3310",
+   "mesh": "W_skirt [sharedassets0.assets:544]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PL3326",
+   "group": "上装",
+   "kind": "wear",
+   "code": "Puffy_jacket",
+   "label": "羽绒夹克",
+   "source": "level2:3326",
+   "mesh": "[SS]Eyo_Winterset_outer [sharedassets0.assets:410]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:75"
+   ],
+   "slots": [
+    7,
+    18
+   ]
+  },
+  {
+   "name": "PL3357",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Gloves",
+   "label": "手套",
+   "source": "level2:3357",
+   "mesh": "Eyo_gloves [sharedassets1.assets:342]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    25
+   ]
+  },
+  {
+   "name": "PL3371",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "Rain Boots",
+   "label": "雨靴",
+   "source": "level2:3371",
+   "mesh": "[SS]Raincoat_Boots [sharedassets2.assets:337]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:11"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PL3373",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Santa Scarf",
+   "label": "圣诞围巾",
+   "source": "level2:3373",
+   "mesh": "[SS]WinterScarf [sharedassets2.assets:363]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:14"
+   ],
+   "slots": [
+    23
+   ]
+  },
+  {
+   "name": "PL3376",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Santa Hat",
+   "label": "圣诞帽",
+   "source": "level2:3376",
+   "mesh": "[SS]Santa_Hat [sharedassets2.assets:359]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    10
+   ]
+  },
+  {
+   "name": "PL3386",
+   "group": "泳装附加",
+   "kind": "wear",
+   "code": "level2:3386",
+   "label": "SukeTBikini_Pants",
+   "source": "level2:3386",
+   "mesh": "SukeTBikini_Pants [sharedassets1.assets:291]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:67"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL3388",
+   "group": "道具",
+   "kind": "wear",
+   "code": "level2:3388",
+   "label": "振动道具",
+   "source": "level2:3388",
+   "mesh": "Vibrator [sharedassets1.assets:312]",
+   "joint": "Hips",
+   "mats": [
+    "sharedassets1.assets:54"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL3404",
+   "group": "内衣",
+   "kind": "wear",
+   "code": "Santa Panty",
+   "label": "圣诞内裤",
+   "source": "level2:3404",
+   "mesh": "[SS]WBS_Bikini_Bottoms [sharedassets2.assets:367]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "PL3410",
+   "group": "上装",
+   "kind": "wear",
+   "code": "Raincoat",
+   "label": "雨衣",
+   "source": "level2:3410",
+   "mesh": "[SS]Raincoat [sharedassets2.assets:290]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:12"
+   ],
+   "slots": [
+    7,
+    19,
+    20
+   ]
+  },
+  {
+   "name": "PL3414",
+   "group": "发型发饰",
+   "kind": "wear",
+   "code": "level2:3414",
+   "label": "发底",
+   "source": "level2:3414",
+   "mesh": "Eyo_hair.001 [sharedassets2.assets:323]",
+   "joint": "Head",
+   "mats": [
+    "sharedassets0.assets:64"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL3474",
+   "group": "道具",
+   "kind": "prop",
+   "code": "level2:3474",
+   "label": "手机模型",
+   "source": "level2:3474",
+   "mesh": "Cube.005 [sharedassets2.assets:331]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:9"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL3475",
+   "group": "泳装附加",
+   "kind": "wear",
+   "code": "level2:3475",
+   "label": "SukeTBikini_Zubon",
+   "source": "level2:3475",
+   "mesh": "SukeTBikini_Zubon [sharedassets1.assets:338]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:69"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL3479",
+   "group": "鞋袜",
+   "kind": "wear",
+   "code": "Santa Boots",
+   "label": "圣诞靴",
+   "source": "level2:3479",
+   "mesh": "[SS]WBS_Boots [sharedassets2.assets:299]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PL3481",
+   "group": "内衣",
+   "kind": "wear",
+   "code": "Cloth Panty",
+   "label": "布质内裤",
+   "source": "level2:3481",
+   "mesh": "[SS]Raincoat_Inner.001 [sharedassets2.assets:304]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:11"
+   ],
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "PL3485",
+   "group": "泳装附加",
+   "kind": "wear",
+   "code": "level2:3485",
+   "label": "SukeTBikini_Sandal",
+   "source": "level2:3485",
+   "mesh": "SukeTBikini_Sandal [sharedassets1.assets:333]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:68"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL3486",
+   "group": "泳装附加",
+   "kind": "wear",
+   "code": "level2:3486",
+   "label": "SukeTBikini_Bura",
+   "source": "level2:3486",
+   "mesh": "SukeTBikini_Bura [sharedassets1.assets:344]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:67"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PL3487",
+   "group": "配饰",
+   "kind": "wear",
+   "code": "Santa Sleeves",
+   "label": "圣诞袖套",
+   "source": "level2:3487",
+   "mesh": "[SS]WBS_Arm [sharedassets2.assets:347]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    25
+   ]
+  },
+  {
+   "name": "PL3499",
+   "group": "内衣",
+   "kind": "wear",
+   "code": "Santa Bra",
+   "label": "圣诞胸衣",
+   "source": "level2:3499",
+   "mesh": "[SS]WBS_Bikini_Tops [sharedassets2.assets:316]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    3
+   ]
+  },
+  {
+   "name": "PL3515",
+   "group": "内衣",
+   "kind": "wear",
+   "code": "Cloth Bra",
+   "label": "布质胸衣",
+   "source": "level2:3515",
+   "mesh": "[SS]Raincoat_Inner [sharedassets2.assets:346]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:11"
+   ],
+   "slots": [
+    3
+   ]
+  },
+  {
+   "name": "PL3547",
+   "group": "泳装附加",
+   "kind": "wear",
+   "code": "level2:3547",
+   "label": "SukeTBikini_Shirt",
+   "source": "level2:3547",
+   "mesh": "SukeTBikini_Shirt [sharedassets1.assets:264]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:67"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PS689",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Eyo_Bra",
+   "label": "胸衣",
+   "source": "sharedassets2.assets:689",
+   "mesh": "Eyo_underwear_bra [sharedassets2.assets:308]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    3
+   ]
+  },
+  {
+   "name": "PS690",
+   "group": "手持",
+   "kind": "hold",
+   "code": "Eyo_Shirt",
+   "label": "白衬衫",
+   "source": "sharedassets2.assets:690",
+   "mesh": "Eyo_shirt [sharedassets1.assets:308]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    1,
+    14
+   ]
+  },
+  {
+   "name": "PS691",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Eyo_Shoes",
+   "label": "运动鞋",
+   "source": "sharedassets2.assets:691",
+   "mesh": "Eyo_shoes [sharedassets2.assets:324]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PS692",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Denim_Jeans",
+   "label": "牛仔长裤",
+   "source": "sharedassets2.assets:692",
+   "mesh": "[SS]Eyo_Winterset_bottoms [sharedassets2.assets:294]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:75"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PS695",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Socks",
+   "label": "中筒袜",
+   "source": "sharedassets2.assets:695",
+   "mesh": "Eyo_stocking.001 [sharedassets2.assets:312]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    6
+   ]
+  },
+  {
+   "name": "PS699",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Santa Boots",
+   "label": "圣诞靴",
+   "source": "sharedassets2.assets:699",
+   "mesh": "[SS]WBS_Boots [sharedassets2.assets:300]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PS700",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Rain Boots",
+   "label": "雨靴",
+   "source": "sharedassets2.assets:700",
+   "mesh": "[SS]Raincoat_Boots [sharedassets2.assets:336]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:12"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PS705",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Ribbons",
+   "label": "发带",
+   "source": "sharedassets2.assets:705",
+   "mesh": "Eyo_hair_ribbon [sharedassets2.assets:338]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    12
+   ]
+  },
+  {
+   "name": "PS706",
+   "group": "手持",
+   "kind": "hold",
+   "code": "Eyo_Skirt",
+   "label": "百褶裙",
+   "source": "sharedassets2.assets:706",
+   "mesh": "Eyo_skirt [sharedassets1.assets:357]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PS707",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Thong",
+   "label": "丁字裤",
+   "source": "sharedassets2.assets:707",
+   "mesh": "Thong [sharedassets2.assets:286]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:69"
+   ],
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "PS711",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Garter",
+   "label": "吊袜带",
+   "source": "sharedassets2.assets:711",
+   "mesh": "M_garter [sharedassets2.assets:320]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:69"
+   ],
+   "slots": [
+    22
+   ]
+  },
+  {
+   "name": "PS712",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "School_Skirt",
+   "label": "校服裙",
+   "source": "sharedassets2.assets:712",
+   "mesh": "MainSkirt_Mesh [sharedassets2.assets:305]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:48"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PS714",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Bathrobe",
+   "label": "浴袍",
+   "source": "sharedassets2.assets:714",
+   "mesh": "[SS]Bathrobe_Cloth [sharedassets2.assets:340]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:74"
+   ],
+   "slots": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "PS715",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "School_Shoes",
+   "label": "乐福鞋",
+   "source": "sharedassets2.assets:715",
+   "mesh": "Shoes_Mash [sharedassets2.assets:365]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:48"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PS721",
+   "group": "手持",
+   "kind": "hold",
+   "code": "Eyo_Stocking",
+   "label": "长筒袜",
+   "source": "sharedassets2.assets:721",
+   "mesh": "Eyo_stocking [sharedassets1.assets:255]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    6
+   ]
+  },
+  {
+   "name": "PS722",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Bathrobe",
+   "label": "浴袍",
+   "source": "sharedassets2.assets:722",
+   "mesh": "[SS]Bathrobe [sharedassets2.assets:278]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:74"
+   ],
+   "slots": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "PS724",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Denim_Shorts",
+   "label": "牛仔短裤",
+   "source": "sharedassets2.assets:724",
+   "mesh": "[SS]Eyo_Halterneck_Bottoms [sharedassets2.assets:315]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:41"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PS728",
+   "group": "手持",
+   "kind": "hold",
+   "code": "Eyo_Shoes",
+   "label": "运动鞋",
+   "source": "sharedassets2.assets:728",
+   "mesh": "Eyo_shoes [sharedassets1.assets:305]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PS729",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Santa Hat",
+   "label": "圣诞帽",
+   "source": "sharedassets2.assets:729",
+   "mesh": "[SS]Santa_Hat [sharedassets2.assets:358]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    10
+   ]
+  },
+  {
+   "name": "PS731",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "One_Piece_Sexy",
+   "label": "圆环连体泳衣",
+   "source": "sharedassets2.assets:731",
+   "mesh": "Ring_Swimsuit_Default [sharedassets2.assets:322]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:45",
+    "sharedassets0.assets:46"
+   ],
+   "slots": [
+    3,
+    4,
+    17
+   ]
+  },
+  {
+   "name": "PS736",
+   "group": "手持",
+   "kind": "hold",
+   "code": "Eyo_Bra",
+   "label": "胸衣",
+   "source": "sharedassets2.assets:736",
+   "mesh": "Eyo_underwear_bra [sharedassets1.assets:287]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    3
+   ]
+  },
+  {
+   "name": "PS745",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "School_Backpack",
+   "label": "双肩包",
+   "source": "sharedassets2.assets:745",
+   "mesh": "Bag_Mash [sharedassets1.assets:261]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:48"
+   ],
+   "slots": [
+    21
+   ]
+  },
+  {
+   "name": "PS752",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Tie",
+   "label": "领带",
+   "source": "sharedassets2.assets:752",
+   "mesh": "Tie_Mash [sharedassets2.assets:280]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:7"
+   ],
+   "slots": [
+    13
+   ]
+  },
+  {
+   "name": "PS759",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Santa Scarf",
+   "label": "圣诞围巾",
+   "source": "sharedassets2.assets:759",
+   "mesh": "[SS]WinterScarf [sharedassets2.assets:362]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:14"
+   ],
+   "slots": [
+    23
+   ]
+  },
+  {
+   "name": "PS760",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Gloves",
+   "label": "手套",
+   "source": "sharedassets2.assets:760",
+   "mesh": "Eyo_gloves [sharedassets2.assets:352]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    25
+   ]
+  },
+  {
+   "name": "PS762",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Cloth Bra",
+   "label": "布质胸衣",
+   "source": "sharedassets2.assets:762",
+   "mesh": "[SS]Raincoat_Inner.001 [sharedassets2.assets:303]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:12"
+   ],
+   "slots": [
+    3
+   ]
+  },
+  {
+   "name": "PS764",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Crop Top",
+   "label": "短款上衣",
+   "source": "sharedassets2.assets:764",
+   "mesh": "W_inner [sharedassets2.assets:335]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    14,
+    1
+   ]
+  },
+  {
+   "name": "PS767",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Eye_Glasses",
+   "label": "眼镜",
+   "source": "sharedassets2.assets:767",
+   "mesh": "Glass Lens [sharedassets1.assets:257]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:70",
+    "sharedassets0.assets:72"
+   ],
+   "slots": [
+    8
+   ]
+  },
+  {
+   "name": "PS769",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Combat_Boots",
+   "label": "作战靴",
+   "source": "sharedassets2.assets:769",
+   "mesh": "Long Boots [sharedassets2.assets:357]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:71"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PS770",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Halterneck Top",
+   "label": "挂脖上衣",
+   "source": "sharedassets2.assets:770",
+   "mesh": "[SS]Eyo_Halterneck_Tops [sharedassets2.assets:283]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:41"
+   ],
+   "slots": [
+    1
+   ]
+  },
+  {
+   "name": "PS773",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Raincoat",
+   "label": "雨衣",
+   "source": "sharedassets2.assets:773",
+   "mesh": "[SS]Raincoat [sharedassets2.assets:289]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:12"
+   ],
+   "slots": [
+    7,
+    19,
+    20
+   ]
+  },
+  {
+   "name": "PS774",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Hat",
+   "label": "贝雷帽",
+   "source": "sharedassets2.assets:774",
+   "mesh": "W_beret [sharedassets1.assets:354]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    10
+   ]
+  },
+  {
+   "name": "PS776",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Necklace",
+   "label": "项链",
+   "source": "sharedassets2.assets:776",
+   "mesh": "[SS]Eyo_Winterset_necklace [sharedassets2.assets:301]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:3"
+   ],
+   "slots": [
+    24
+   ]
+  },
+  {
+   "name": "PS777",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "One_Piece",
+   "label": "连体泳衣",
+   "source": "sharedassets2.assets:777",
+   "mesh": "EYO_Swimsuit [sharedassets2.assets:355]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:44"
+   ],
+   "slots": [
+    3,
+    4,
+    17
+   ]
+  },
+  {
+   "name": "PS779",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Eyo_Skirt",
+   "label": "百褶裙",
+   "source": "sharedassets2.assets:779",
+   "mesh": "Eyo_skirt [sharedassets2.assets:369]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PS782",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "School_Cardigan",
+   "label": "针织开衫",
+   "source": "sharedassets2.assets:782",
+   "mesh": "Cardigan_Mesh [sharedassets2.assets:287]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:49"
+   ],
+   "slots": [
+    7
+   ]
+  },
+  {
+   "name": "PS789",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Towel",
+   "label": "浴巾",
+   "source": "sharedassets2.assets:789",
+   "mesh": "To_towel_table_B [sharedassets2.assets:333]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:91"
+   ],
+   "slots": [
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "PS790",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Santa Bra",
+   "label": "圣诞胸衣",
+   "source": "sharedassets2.assets:790",
+   "mesh": "[SS]WBS_Bikini_Tops [sharedassets2.assets:317]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    3
+   ]
+  },
+  {
+   "name": "PS792",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Santa Sleeves",
+   "label": "圣诞袖套",
+   "source": "sharedassets2.assets:792",
+   "mesh": "[SS]WBS_Arm [sharedassets2.assets:348]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    25
+   ]
+  },
+  {
+   "name": "PS802",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Thick_Glasses",
+   "label": "厚框眼镜",
+   "source": "sharedassets2.assets:802",
+   "mesh": "ThickGlass [sharedassets2.assets:339]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:96"
+   ],
+   "slots": [
+    8
+   ]
+  },
+  {
+   "name": "PS805",
+   "group": "道具",
+   "kind": "prop",
+   "code": "sharedassets2.assets:805",
+   "label": "放置道具",
+   "source": "sharedassets2.assets:805",
+   "mesh": "Cube.001 [sharedassets1.assets:329]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:24"
+   ],
+   "slots": []
+  },
+  {
+   "name": "PS809",
+   "group": "手持",
+   "kind": "hold",
+   "code": "Eyo_Panty",
+   "label": "内裤",
+   "source": "sharedassets2.assets:809",
+   "mesh": "Eyo_underwear_panty [sharedassets1.assets:247]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "PS813",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Sandals",
+   "label": "凉鞋",
+   "source": "sharedassets2.assets:813",
+   "mesh": "Eyo_shoes [sharedassets2.assets:325]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PS815",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "W_Shirt",
+   "label": "浅棕衬衫",
+   "source": "sharedassets2.assets:815",
+   "mesh": "W_shirt [sharedassets2.assets:330]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    1
+   ]
+  },
+  {
+   "name": "PS819",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Puffy_jacket",
+   "label": "羽绒夹克",
+   "source": "sharedassets2.assets:819",
+   "mesh": "[SS]Eyo_Winterset_outer [sharedassets2.assets:275]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:75"
+   ],
+   "slots": [
+    7,
+    18
+   ]
+  },
+  {
+   "name": "PS826",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Winter_Jacket",
+   "label": "白色冬衣",
+   "source": "sharedassets2.assets:826",
+   "mesh": "W_coat [sharedassets2.assets:349]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    7,
+    19
+   ]
+  },
+  {
+   "name": "PS828",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Eyo_Panty",
+   "label": "内裤",
+   "source": "sharedassets2.assets:828",
+   "mesh": "Eyo_underwear_panty [sharedassets2.assets:277]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "PS832",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Eyo_Shirt",
+   "label": "白衬衫",
+   "source": "sharedassets2.assets:832",
+   "mesh": "Eyo_shirt [sharedassets2.assets:327]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    1,
+    14
+   ]
+  },
+  {
+   "name": "PS839",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Santa Panty",
+   "label": "圣诞内裤",
+   "source": "sharedassets2.assets:839",
+   "mesh": "[SS]WBS_Bikini_Bottoms [sharedassets2.assets:366]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:13"
+   ],
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "PS845",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "scarf",
+   "label": "围巾",
+   "source": "sharedassets2.assets:845",
+   "mesh": "Scarf [sharedassets2.assets:307]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:60"
+   ],
+   "slots": [
+    23
+   ]
+  },
+  {
+   "name": "PS846",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Aviators",
+   "label": "飞行员墨镜",
+   "source": "sharedassets2.assets:846",
+   "mesh": "Aviators.001 [sharedassets1.assets:318]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:44"
+   ],
+   "slots": [
+    8
+   ]
+  },
+  {
+   "name": "PS848",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Boots",
+   "label": "休闲靴",
+   "source": "sharedassets2.assets:848",
+   "mesh": "W_shoes [sharedassets2.assets:298]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PS857",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "School_Blazer",
+   "label": "校服西装",
+   "source": "sharedassets2.assets:857",
+   "mesh": "Blazer_Mesh [sharedassets2.assets:302]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:7"
+   ],
+   "slots": [
+    18,
+    19
+   ]
+  },
+  {
+   "name": "PS861",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Wool_Socks",
+   "label": "羊毛袜",
+   "source": "sharedassets2.assets:861",
+   "mesh": "Socks_Mesh [sharedassets2.assets:313]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:48"
+   ],
+   "slots": [
+    6
+   ]
+  },
+  {
+   "name": "PS866",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Mask",
+   "label": "口罩",
+   "source": "sharedassets2.assets:866",
+   "mesh": "Body.001 [sharedassets1.assets:281]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:26"
+   ],
+   "slots": [
+    9
+   ]
+  },
+  {
+   "name": "PS872",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Hoodie",
+   "label": "连帽衫",
+   "source": "sharedassets2.assets:872",
+   "mesh": "hoodie.003 [sharedassets2.assets:329]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:5"
+   ],
+   "slots": [
+    7,
+    19
+   ]
+  },
+  {
+   "name": "PS873",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Bikini_Panty",
+   "label": "比基尼泳裤",
+   "source": "sharedassets2.assets:873",
+   "mesh": "Eyo_bikini_panty [sharedassets2.assets:354]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    4,
+    16
+   ]
+  },
+  {
+   "name": "PS874",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "black_panty",
+   "label": "黑色内裤",
+   "source": "sharedassets2.assets:874",
+   "mesh": "Eyo_bikini_panty [sharedassets2.assets:354]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:56"
+   ],
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "PS876",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Black_bra",
+   "label": "黑色胸衣",
+   "source": "sharedassets2.assets:876",
+   "mesh": "Eyo_bikini_bra [sharedassets2.assets:364]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:56"
+   ],
+   "slots": [
+    3
+   ]
+  },
+  {
+   "name": "PS877",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Tank_top",
+   "label": "背心",
+   "source": "sharedassets2.assets:877",
+   "mesh": "shirt_tanktop2 [sharedassets2.assets:361]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:73"
+   ],
+   "slots": [
+    1
+   ]
+  },
+  {
+   "name": "PS879",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Bracelet",
+   "label": "手环",
+   "source": "sharedassets2.assets:879",
+   "mesh": "[SS]Eyo_Halterneck_Bracelet [sharedassets2.assets:309]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:41"
+   ],
+   "slots": [
+    11
+   ]
+  },
+  {
+   "name": "PS895",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Eyo_Stocking",
+   "label": "长筒袜",
+   "source": "sharedassets2.assets:895",
+   "mesh": "Eyo_stocking [sharedassets2.assets:285]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:68"
+   ],
+   "slots": [
+    6
+   ]
+  },
+  {
+   "name": "PS896",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Black_Stocking",
+   "label": "黑色长筒袜",
+   "source": "sharedassets2.assets:896",
+   "mesh": "Eyo_stocking [sharedassets2.assets:285]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:56"
+   ],
+   "slots": [
+    6
+   ]
+  },
+  {
+   "name": "PS897",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Thick_Glasses",
+   "label": "厚框眼镜",
+   "source": "sharedassets2.assets:897",
+   "mesh": "ThickGlassFrame [sharedassets2.assets:321]",
+   "joint": "",
+   "mats": [
+    "sharedassets1.assets:43"
+   ],
+   "slots": [
+    8
+   ]
+  },
+  {
+   "name": "PS901",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Hiking_Boots",
+   "label": "登山靴",
+   "source": "sharedassets2.assets:901",
+   "mesh": "Boots.001 [sharedassets2.assets:296]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:57"
+   ],
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "PS909",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Eyo_Jacket",
+   "label": "复古夹克",
+   "source": "sharedassets2.assets:909",
+   "mesh": "Eyo_jacket [sharedassets2.assets:292]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    7,
+    19,
+    20
+   ]
+  },
+  {
+   "name": "PS912",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Sling_Swimsuit",
+   "label": "吊带泳衣",
+   "source": "sharedassets2.assets:912",
+   "mesh": "sling_mizugi [sharedassets2.assets:360]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:51",
+    "sharedassets0.assets:52"
+   ],
+   "slots": [
+    3,
+    4,
+    17
+   ]
+  },
+  {
+   "name": "PS916",
+   "group": "手持",
+   "kind": "hold",
+   "code": "Eyo_Jacket",
+   "label": "复古夹克",
+   "source": "sharedassets2.assets:916",
+   "mesh": "Eyo_jacket [sharedassets1.assets:266]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:60"
+   ],
+   "slots": [
+    7,
+    19,
+    20
+   ]
+  },
+  {
+   "name": "PS917",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "School_Top",
+   "label": "校服衬衫",
+   "source": "sharedassets2.assets:917",
+   "mesh": "MainShirt_Mesh [sharedassets2.assets:310]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:7"
+   ],
+   "slots": [
+    1
+   ]
+  },
+  {
+   "name": "PS919",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Dolphin_Pants",
+   "label": "海豚短裤",
+   "source": "sharedassets2.assets:919",
+   "mesh": "dolphin_pants02 [sharedassets2.assets:334]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:58"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PS921",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "High_Shorts",
+   "label": "高腰短裤",
+   "source": "sharedassets2.assets:921",
+   "mesh": "Shorts [sharedassets2.assets:306]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:50"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PS924",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Winter_Skirt",
+   "label": "酒红冬裙",
+   "source": "sharedassets2.assets:924",
+   "mesh": "W_skirt [sharedassets2.assets:328]",
+   "joint": "",
+   "mats": [
+    "sharedassets0.assets:55"
+   ],
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "PS925",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Bikini_Bra",
+   "label": "比基尼上衣",
+   "source": "sharedassets2.assets:925",
+   "mesh": "Eyo_bikini_bra [sharedassets2.assets:364]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:2"
+   ],
+   "slots": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "PS927",
+   "group": "掉落",
+   "kind": "drop",
+   "code": "Cloth Panty",
+   "label": "布质内裤",
+   "source": "sharedassets2.assets:927",
+   "mesh": "[SS]Raincoat_Inner [sharedassets2.assets:345]",
+   "joint": "",
+   "mats": [
+    "sharedassets2.assets:12"
+   ],
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "Shirt",
+   "group": "上装",
+   "kind": "base",
+   "code": "Eyo_Shirt",
+   "label": "白衬衫",
+   "slots": [
+    1,
+    14
+   ]
+  },
+  {
+   "name": "Skirt",
+   "group": "下装",
+   "kind": "base",
+   "code": "Eyo_Skirt",
+   "label": "百褶裙",
+   "slots": [
+    2
+   ]
+  },
+  {
+   "name": "Bra",
+   "group": "内衣",
+   "kind": "base",
+   "code": "Eyo_Bra",
+   "label": "胸衣",
+   "slots": [
+    3
+   ]
+  },
+  {
+   "name": "Panty",
+   "group": "内衣",
+   "kind": "base",
+   "code": "Eyo_Panty",
+   "label": "内裤",
+   "slots": [
+    4
+   ]
+  },
+  {
+   "name": "Shoes",
+   "group": "鞋袜",
+   "kind": "base",
+   "code": "Eyo_Shoes",
+   "label": "运动鞋",
+   "slots": [
+    5
+   ]
+  },
+  {
+   "name": "Socks",
+   "group": "鞋袜",
+   "kind": "base",
+   "code": "Eyo_Stocking",
+   "label": "长筒袜",
+   "slots": [
+    6
+   ]
+  },
+  {
+   "name": "Jacket",
+   "group": "上装",
+   "kind": "base",
+   "code": "Eyo_Jacket",
+   "label": "复古夹克",
+   "slots": [
+    7,
+    19,
+    20
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "id": "sharedassets0.assets:48",
+   "label": "School 2",
+   "tex": "sharedassets0_333_Dress_Map02.png",
+   "path": "textures/sharedassets0_333_Dress_Map02.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:71",
+   "label": "Long Boots",
+   "tex": "sharedassets0_318_b_md1.png",
+   "path": "textures/sharedassets0_318_b_md1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:51",
+   "label": "Sling 2",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:52",
+   "label": "Sling",
+   "tex": "sharedassets0_214_sling_mizugi_seethrough.png",
+   "path": "textures/sharedassets0_214_sling_mizugi_seethrough.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:36",
+   "label": "In_Roof_Plaster_blue",
+   "tex": "sharedassets0_304_In_Roof_Plaster_White_BaseColor.png",
+   "path": "textures/sharedassets0_304_In_Roof_Plaster_White_BaseColor.png",
+   "color": [
+    0.7008721828460693,
+    0.7685613632202148,
+    0.849056601524353,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:40",
+   "label": "bunny",
+   "tex": "sharedassets0_240_Headband_Stockings_Tail_and_more.png",
+   "path": "textures/sharedassets0_240_Headband_Stockings_Tail_and_more.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:54",
+   "label": "Winter 1",
+   "tex": "sharedassets0_313_Eyo_winter_costume_master2.png",
+   "path": "textures/sharedassets0_313_Eyo_winter_costume_master2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:44",
+   "label": "Swimsuit_Light_arktoon",
+   "tex": "sharedassets0_206_swimsuit_light.png",
+   "path": "textures/sharedassets0_206_swimsuit_light.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:53",
+   "label": "towel",
+   "tex": "sharedassets0_189_towel.png",
+   "path": "textures/sharedassets0_189_towel.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:60",
+   "label": "Eyo_costume",
+   "tex": "sharedassets0_238_Eyo_costume_puch_white_Extended_1.png",
+   "path": "textures/sharedassets0_238_Eyo_costume_puch_white_Extended_1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:45",
+   "label": "Black Cap",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.15094339847564697,
+    0.15094339847564697,
+    0.15094339847564697,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:47",
+   "label": "Apple Hair",
+   "tex": "sharedassets1_126_white.png",
+   "path": "textures/sharedassets1_126_white.png",
+   "color": [
+    0.5283018946647644,
+    0.5283018946647644,
+    0.5283018946647644,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:47",
+   "label": "School 1",
+   "tex": "sharedassets0_339_Dress_Map01.png",
+   "path": "textures/sharedassets0_339_Dress_Map01.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:44",
+   "label": "Aviators",
+   "tex": "sharedassets1_167_aviators.png",
+   "path": "textures/sharedassets1_167_aviators.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:58",
+   "label": "Dolphin Shorts",
+   "tex": "sharedassets0_353_dolphin_pants_01_02.png",
+   "path": "textures/sharedassets0_353_dolphin_pants_01_02.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:50",
+   "label": "Shorts",
+   "tex": "sharedassets0_288_Shorts_Tex.png",
+   "path": "textures/sharedassets0_288_Shorts_Tex.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:64",
+   "label": "Eyo_hair",
+   "tex": "sharedassets0_259_Eyo_hair_texture.png",
+   "path": "textures/sharedassets0_259_Eyo_hair_texture.png",
+   "color": [
+    0.1725490242242813,
+    0.09019608050584793,
+    0.019607843831181526,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:70",
+   "label": "Glass",
+   "tex": "",
+   "path": "",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.01568627543747425
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:72",
+   "label": "Rim",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:142",
+   "label": "매테리얼.007",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.9063317179679871,
+    0.9063317179679871,
+    0.9063317179679871,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets2.assets:9",
+   "label": "Playerphone",
+   "tex": "sharedassets2_150_Phone_Bake.png",
+   "path": "textures/sharedassets2_150_Phone_Bake.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:41",
+   "label": "Halterneck",
+   "tex": "sharedassets0_244_Halterneck_Sample_tex.png",
+   "path": "textures/sharedassets0_244_Halterneck_Sample_tex.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:26",
+   "label": "Generic Grey Plastic",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.33018869161605835,
+    0.33018869161605835,
+    0.33018869161605835,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:48",
+   "label": "Bob Hair",
+   "tex": "sharedassets1_135_Bob_Hair_White.png",
+   "path": "textures/sharedassets1_135_Bob_Hair_White.png",
+   "color": [
+    0.1725490242242813,
+    0.09019608050584793,
+    0.019607843831181526,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:55",
+   "label": "Winter",
+   "tex": "sharedassets0_323_Eyo_winter_costume.png",
+   "path": "textures/sharedassets0_323_Eyo_winter_costume.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:73",
+   "label": "Tank Top",
+   "tex": "sharedassets0_190_shirt_tanktop.png",
+   "path": "textures/sharedassets0_190_shirt_tanktop.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:69",
+   "label": "Garter",
+   "tex": "sharedassets0_164_Eyo_maid.png",
+   "path": "textures/sharedassets0_164_Eyo_maid.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:96",
+   "label": "Glass",
+   "tex": "sharedassets0_209_Glass_BaseColor.png",
+   "path": "textures/sharedassets0_209_Glass_BaseColor.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:135",
+   "label": "매테리얼.009",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.9063317179679871,
+    0.9063317179679871,
+    0.9063317179679871,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:138",
+   "label": "매테리얼",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.9063317179679871,
+    0.9063317179679871,
+    0.9063317179679871,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:74",
+   "label": "[SS]Eyo_Bathrobe",
+   "tex": "sharedassets0_229_SS_Bathrobe_Albedo_Sample1.png",
+   "path": "textures/sharedassets0_229_SS_Bathrobe_Albedo_Sample1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:144",
+   "label": "매테리얼.015",
+   "tex": "sharedassets0_240_Headband_Stockings_Tail_and_more.png",
+   "path": "textures/sharedassets0_240_Headband_Stockings_Tail_and_more.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:75",
+   "label": "[SS]Eyo_Winterset",
+   "tex": "sharedassets0_393_WinterSet_Sample.png",
+   "path": "textures/sharedassets0_393_WinterSet_Sample.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:68",
+   "label": "Eyo_underwear",
+   "tex": "sharedassets0_341_Eyo_underwear.png",
+   "path": "textures/sharedassets0_341_Eyo_underwear.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:49",
+   "label": "School 3",
+   "tex": "sharedassets0_197_Dress_Map03.png",
+   "path": "textures/sharedassets0_197_Dress_Map03.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:43",
+   "label": "red",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.8867924213409424,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:8",
+   "label": "Eyo_costume",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.9063317179679871,
+    0.9063317179679871,
+    0.9063317179679871,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:57",
+   "label": "Boots",
+   "tex": "sharedassets0_158_Boot_Diffuse.png",
+   "path": "textures/sharedassets0_158_Boot_Diffuse.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:60",
+   "label": "Brown",
+   "tex": "sharedassets1_178_Muffler_pattern_3.png",
+   "path": "textures/sharedassets1_178_Muffler_pattern_3.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:67",
+   "label": "Eyo_underwear 2",
+   "tex": "sharedassets0_235_Eyo_socks.png",
+   "path": "textures/sharedassets0_235_Eyo_socks.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:24",
+   "label": "Dildo",
+   "tex": "",
+   "path": "",
+   "color": [
+    0.10849058628082275,
+    0.3680693507194519,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:55",
+   "label": "Hoodie",
+   "tex": "sharedassets1_175_hoodie_black_logo.png",
+   "path": "textures/sharedassets1_175_hoodie_black_logo.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:45",
+   "label": "Ark_Ring_Swimsuit_Body",
+   "tex": "sharedassets0_184_Ring_Swimsuit.png",
+   "path": "textures/sharedassets0_184_Ring_Swimsuit.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:46",
+   "label": "Ark_Ring_Swimsuit_Rings",
+   "tex": "",
+   "path": "",
+   "color": [
+    1.0,
+    0.6503883600234985,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets2.assets:11",
+   "label": "[SS]Eyo_Raincoat(Opaque)",
+   "tex": "sharedassets2_238_Raincoat_Albedo_3.png",
+   "path": "textures/sharedassets2_238_Raincoat_Albedo_3.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets2.assets:14",
+   "label": "[SS]Eyo_WinterScarf",
+   "tex": "sharedassets2_126_SS_WinterScarf_Albedo_1.png",
+   "path": "textures/sharedassets2_126_SS_WinterScarf_Albedo_1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets2.assets:13",
+   "label": "[SS]Eyo_WinterBikini",
+   "tex": "sharedassets2_74_SS_WinterBikini_Albedo_1.png",
+   "path": "textures/sharedassets2_74_SS_WinterBikini_Albedo_1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:67",
+   "label": "m_SukeTShirt_hole",
+   "tex": "sharedassets1_210_SukeTBikini_Base.png",
+   "path": "textures/sharedassets1_210_SukeTBikini_Base.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:54",
+   "label": "Vibrator",
+   "tex": "sharedassets1_215_Vibrator.png",
+   "path": "textures/sharedassets1_215_Vibrator.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets2.assets:12",
+   "label": "[SS]Eyo_Raincoat(Trans_RQ2452)",
+   "tex": "sharedassets2_238_Raincoat_Albedo_3.png",
+   "path": "textures/sharedassets2_238_Raincoat_Albedo_3.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:69",
+   "label": "m_SukeTBikini_Zubon",
+   "tex": "sharedassets1_183_SukeTBikini_Zubon_Base.png",
+   "path": "textures/sharedassets1_183_SukeTBikini_Zubon_Base.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:68",
+   "label": "m_SukeTBikini_Sandal",
+   "tex": "sharedassets1_200_SukeTBikini_Sandal_Base.png",
+   "path": "textures/sharedassets1_200_SukeTBikini_Sandal_Base.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets2.assets:7",
+   "label": "Dress_Map01",
+   "tex": "sharedassets0_339_Dress_Map01.png",
+   "path": "textures/sharedassets0_339_Dress_Map01.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets2.assets:3",
+   "label": "[SS]Eyo_Winterset.001",
+   "tex": "sharedassets0_393_WinterSet_Sample.png",
+   "path": "textures/sharedassets0_393_WinterSet_Sample.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets1.assets:91",
+   "label": "Toilet_ExtraProps",
+   "tex": "sharedassets1_172_Toilet_ExtraProps_BaseColor.png",
+   "path": "textures/sharedassets1_172_Toilet_ExtraProps_BaseColor.png",
+   "color": [
+    0.9338235259056091,
+    0.9338235259056091,
+    0.9338235259056091,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets2.assets:5",
+   "label": "hoodie.001",
+   "tex": "sharedassets1_175_hoodie_black_logo.png",
+   "path": "textures/sharedassets1_175_hoodie_black_logo.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets0.assets:56",
+   "label": "Black Underwear",
+   "tex": "sharedassets0_320_Eyo_maid_stocking.png",
+   "path": "textures/sharedassets0_320_Eyo_maid_stocking.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sharedassets2.assets:2",
+   "label": "Eyo_underwear.001",
+   "tex": "sharedassets0_341_Eyo_underwear.png",
+   "path": "textures/sharedassets0_341_Eyo_underwear.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "code": "Eyo_Stocking",
+   "name": "Stocking_White",
+   "tex": "sharedassets1_197.png",
+   "source": "level2:11223"
+  },
+  {
+   "code": "Eyo_Stocking",
+   "name": "Stocking_Stripe",
+   "tex": "sharedassets0_341_Eyo_underwear.png",
+   "source": "level2:11223"
+  },
+  {
+   "code": "Eyo_Stocking",
+   "name": "Stocking_Black",
+   "tex": "sharedassets0_320_Eyo_maid_stocking.png",
+   "source": "level2:11223"
+  },
+  {
+   "code": "Bikini_Panty",
+   "name": "White",
+   "tex": "sharedassets1_197.png",
+   "source": "level2:12413"
+  },
+  {
+   "code": "Bikini_Panty",
+   "name": "Black",
+   "tex": "sharedassets0_320_Eyo_maid_stocking.png",
+   "source": "level2:12413"
+  },
+  {
+   "code": "Bikini_Bra",
+   "name": "White",
+   "tex": "sharedassets1_197.png",
+   "source": "level2:12653"
+  },
+  {
+   "code": "Bikini_Bra",
+   "name": "Black",
+   "tex": "sharedassets0_320_Eyo_maid_stocking.png",
+   "source": "level2:12653"
+  },
+  {
+   "code": "Socks",
+   "name": "Socks_White",
+   "tex": "sharedassets0_235_Eyo_socks.png",
+   "source": "level2:13261"
+  },
+  {
+   "code": "Socks",
+   "name": "Socks_Black",
+   "tex": "sharedassets0_320_Eyo_maid_stocking.png",
+   "source": "level2:13261"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+fileFormatVersion: 2
+guid: 1b92271c7e75520c8f5b78fe61aa8bb0
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  script: {fileID: 11500000, guid: 04577096a8b351f1a7839c78b0d52002, type: 3}

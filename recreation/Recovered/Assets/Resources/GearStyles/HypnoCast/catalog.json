@@ -1,0 +1,301 @@
+{
+  "items": [
+    {
+      "key": "emma",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "まゆ · Milltina",
+      "parts": [
+        "189327",
+        "191882",
+        "191789"
+      ],
+      "shop": "HypnoCast · emma · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "ichigo",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "ここあ · Ichigo",
+      "parts": [
+        "189519",
+        "188231",
+        "190034",
+        "189821",
+        "190239",
+        "191686"
+      ],
+      "shop": "HypnoCast · ichigo · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "moe",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "千紘 · Moe",
+      "parts": [
+        "189459"
+      ],
+      "shop": "HypnoCast · moe · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "yumeka",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "ねむ · Yumeka",
+      "parts": [
+        "189570",
+        "192463",
+        "190446",
+        "190593",
+        "189709"
+      ],
+      "shop": "HypnoCast · yumeka · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "rindo",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "みこと · Rindo",
+      "parts": [
+        "190089",
+        "188791"
+      ],
+      "shop": "HypnoCast · rindo · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "manuka",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "みつ · Manuka",
+      "parts": [
+        "192311",
+        "191623",
+        "188637",
+        "188369",
+        "189284"
+      ],
+      "shop": "HypnoCast · manuka · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "kikyo",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "りお · Kikyo",
+      "parts": [
+        "191891",
+        "192087",
+        "189801",
+        "191849"
+      ],
+      "shop": "HypnoCast · kikyo · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "maya",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "しの · Maya",
+      "parts": [
+        "192621"
+      ],
+      "shop": "HypnoCast · maya · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "galge",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "ひなた · Milltina",
+      "parts": [
+        "192304",
+        "191783",
+        "188619",
+        "190934",
+        "190213"
+      ],
+      "shop": "HypnoCast · galge · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "berry",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "さき · Ichigo",
+      "parts": [
+        "192381",
+        "191383",
+        "190368",
+        "190797"
+      ],
+      "shop": "HypnoCast · berry · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "shinano",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "なぎさ · Shinano",
+      "parts": [
+        "192576",
+        "190815",
+        "189875"
+      ],
+      "shop": "HypnoCast · shinano · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "mero",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "めろ · Milltina",
+      "parts": [
+        "189442",
+        "192137",
+        "191987",
+        "192448",
+        "188675"
+      ],
+      "shop": "HypnoCast · mero · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "milfy",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "ゆあ · Milfy",
+      "parts": [
+        "189107",
+        "190372",
+        "190402",
+        "191380"
+      ],
+      "shop": "HypnoCast · milfy · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "mafuyu",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "いろは · Mafuyu",
+      "parts": [
+        "189524",
+        "189751"
+      ],
+      "shop": "HypnoCast · mafuyu · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "mayonaka",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "さよ · Manuka",
+      "parts": [
+        "189103",
+        "189108",
+        "189825",
+        "189099",
+        "189611"
+      ],
+      "shop": "HypnoCast · mayonaka · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "kogane",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "こがね · Milltina",
+      "parts": [
+        "190028",
+        "188897",
+        "191601",
+        "190778",
+        "189520"
+      ],
+      "shop": "HypnoCast · kogane · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "rui",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "るい · Kikyo",
+      "parts": [
+        "190728",
+        "190786",
+        "190004",
+        "188471"
+      ],
+      "shop": "HypnoCast · rui · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "mio",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "みお · Manuka",
+      "parts": [
+        "188761",
+        "191640",
+        "191671",
+        "191456",
+        "192254"
+      ],
+      "shop": "HypnoCast · mio · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "kumaly",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "すみれ · Kumaly",
+      "parts": [
+        "191290",
+        "190584",
+        "191644",
+        "188446",
+        "190342",
+        "188958"
+      ],
+      "shop": "HypnoCast · kumaly · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "noa",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "のあ · Kumaly",
+      "parts": [
+        "190175",
+        "190477",
+        "189733",
+        "188306",
+        "188178",
+        "192542"
+      ],
+      "shop": "HypnoCast · noa · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    },
+    {
+      "key": "rin",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "りん · Kumaly",
+      "parts": [
+        "189146",
+        "189679",
+        "189425",
+        "191796",
+        "189806",
+        "191155"
+      ],
+      "shop": "HypnoCast · rin · 角色原配发型",
+      "gate": "保留预制体配色。未确认独立商店或存档解锁条件。"
+    }
+  ]
+}

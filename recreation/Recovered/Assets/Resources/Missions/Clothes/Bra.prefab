@@ -1,0 +1,201 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5667577804882070133
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1092013536084574856}
+  - component: {fileID: 635414729119375577}
+  - component: {fileID: 7910084794165846535}
+  m_Layer: 0
+  m_Name: Bra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1092013536084574856
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5667577804882070133}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &635414729119375577
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5667577804882070133}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 99f5316dcb688224d9f922f60829ba60, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &7910084794165846535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5667577804882070133}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: Bra
+  packName: Secret Missions
+  setName: Eyo
+  partName: "\u80F8\u8863"
+  partType: 8
+  garmentMesh: {fileID: 4300000, guid: 5e75d04c580e4a74ea0243768bd18a4c, type: 2}
+  coverage: 340400003504000035ec0f0036ec0f00340410003504100034ec1f0035ec1f0036ec1f0037ec1f0038ec1f003404200035042000360820003708200038082000390820003a08200035e82f0036e82f0037e82f0034ec2f0035ec2f0036ec2f0037ec2f0038ec2f0038f02f003c0030003404300035043000360430003c043000360830003708300038083000390830003a0830003b08300035e83f0036e83f0037e83f0034ec3f0035ec3f0036ec3f0037ec3f0038ec3f0038f03f0039f03f0038f43f0039f43f003af43f003af83f003bf83f003bfc3f003cfc3f0034004000350040003504400034ec4f0035ec4f0036ec4f0037ec4f0038ec4f0034f04f0035f04f0036f04f0037f04f0038f04f0035f44f0037f44f0038f44f0034fc4f003500500036f05f0035f45f0036f45f0037f45f0034f85f0035f85f0036f85f0034fc5f0035fc5f0036fc5f003500b03f36f0bf3f35f4bf3f36f4bf3f37f4bf3f34f8bf3f35f8bf3f36f8bf3f34fcbf3f35fcbf3f36fcbf3f3400c03f3500c03f3504c03f34eccf3f35eccf3f36eccf3f37eccf3f38eccf3f34f0cf3f35f0cf3f36f0cf3f37f0cf3f38f0cf3f35f4cf3f37f4cf3f38f4cf3f34fccf3f3c00d03f3404d03f3504d03f3604d03f3c04d03f3608d03f3708d03f3808d03f3908d03f3a08d03f3b08d03f35e8df3f36e8df3f37e8df3f34ecdf3f35ecdf3f36ecdf3f37ecdf3f38ecdf3f38f0df3f39f0df3f38f4df3f39f4df3f3af4df3f3af8df3f3bf8df3f3bfcdf3f3cfcdf3f3404e03f3504e03f3608e03f3708e03f3808e03f3908e03f3a08e03f35e8ef3f36e8ef3f37e8ef3f34ecef3f35ecef3f36ecef3f37ecef3f38ecef3f38f0ef3f3404f03f3504f03f34ecff3f35ecff3f36ecff3f37ecff3f38ecff3f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs:
+  - Waist_corset
+  - Breast_big
+  - Basis.001
+  - Chikubi
+  - Chikubi_up
+  - Chikubi_big
+  - Chikubi_small
+  - Shrink_Chest 1
+  - Shrink_Chest 2
+  - ShrinkWaki
+  - ShinkWakiOnlyBack
+  - AddSenaniku

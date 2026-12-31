@@ -1,0 +1,189 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5562860619941185091
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5756696567612141217}
+  - component: {fileID: 9213532183448462226}
+  - component: {fileID: 5262498404423239564}
+  m_Layer: 0
+  m_Name: 69_Police_Hat1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5756696567612141217
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5562860619941185091}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &9213532183448462226
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5562860619941185091}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2b406df7b662a47469f8996f38ec3fd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &5262498404423239564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5562860619941185091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: Police1 / Police_Hat1 #69
+  packName: "Seleka-san \xB7 NPC"
+  setName: Police1
+  partName: Police_Hat1
+  partType: 7
+  garmentMesh: {fileID: 4300000, guid: 45a1c9e3c8f51874db8c35f44ffac84a, type: 2}
+  coverage: 4c0000004b0400004b0800004b0c00004a1000004914000042180000431800004818000049180000431c0000441c0000471c0000481c000044200000452000004620000045d80f0045dc0f0045e00f0046e00f0045e40f0046e40f0046e80f004ae80f004be80f004ce80f004de80f0046ec0f0047ec0f0048ec0f0049ec0f004aec0f004bec0f004cec0f004dec0f004df00f004df40f004cf80f004cfc0f004c0010004b0410004b0810004a0c10004b0c10004a101000491410004a1410004218100043181000441810004818100049181000441c1000461c1000471c1000481c100044201000452010004620100045d81f0045dc1f0045e01f0046e01f0046e41f0046e81f0046ec1f0047ec1f0048ec1f0049ec1f004aec1f004bec1f004cec1f004dec1f004df01f004df41f004cf81f004cfc1f004c0020004b0420004c0420004b0820004a0c20004b0c20004a102000491420004218200043182000441820004818200049182000441c2000451c2000461c2000471c2000481c2000452020004620200045dc2f0045e02f0045e42f0046e42f0046e82f0046ec2f0047ec2f0048ec2f0049ec2f004aec2f004bec2f004cec2f004dec2f0047f02f0048f02f004df02f004df42f004cf82f004cfc2f004b0030004c0030004b0430004b0830004a0c3000491030004a1030004214300043143000441430004914300043183000441830004818300049183000441c3000451c3000461c3000471c3000481c3000452030004620300045dc3f0045e03f0045e43f0045e83f0046e83f0045ec3f0046ec3f0047ec3f0048ec3f0049ec3f004aec3f004bec3f004cec3f0046f03f0047f03f0048f03f0049f03f004bf03f004cf03f004df03f004cf43f004df43f004cf83f004cfc3f004b0040004c0040004b0440004a0840004b0840004a0c400043104000491040004a104000431440004414400049144000441840004518400048184000451c4000461c4000471c4000481c400044e04f0045e04f0044e44f0045e44f0044e84f0045e84f0044ec4f0045ec4f0046ec4f0045f04f0046f04f0047f04f0048f04f0049f04f004af04f004bf04f004cf04f004df04f0046f44f0047f44f004cf44f004cf84f004cfc4f004b0050004b0450004308500044085000450850004a0850004b085000430c5000440c5000450c5000490c50004a0c5000431050004410500045105000491050004414500045145000481450004914500045185000461850004718500048185000451c5000461c5000471c500044e45f0044e85f0044ec5f0045ec5f0044f05f0045f05f0049f05f004af05f004bf05f004cf05f0044f45f0045f45f0046f45f0047f45f0048f45f0049f45f004cf45f0044f85f0045f85f0046f85f0047f85f0048f85f004cf85f0045fc5f0046fc5f004bfc5f004cfc5f0044006000450060004600600047006000480060004b006000440460004504600046046000470460004a0460004b046000440860004508600046086000470860004a086000450c6000460c6000470c6000490c60004a0c6000451060004610600047106000481060004910600045146000461460004714600048146000461860004718600048186000461c6000471c60004af06f004bf06f004cf06f0048f46f0049f46f004af46f004bf46f004cf46f0047f86f0048f86f0049f86f004af86f004bf86f004cf86f0044fc6f0045fc6f0046fc6f0047fc6f0048fc6f004bfc6f004cfc6f004700700048007000490070004a0070004b0070004704700048047000490470004a0470004708700048087000490870004a087000470c7000480c7000490c700047107000481070004af87f004bf87f0048fc7f0049fc7f004afc7f004bfc7f00490480004a048000490880004a0880004800803f4900803f4a00803f4904803f4700903f4800903f4900903f4a00903f4604903f4704903f4804903f4904903f4a04903f4608903f4708903f4808903f4908903f460c903f470c903f480c903f490c903f4610903f4710903f4810903f4614903f4714903f4814903f4618903f4718903f4af89f3f4bf89f3f47fc9f3f48fc9f3f49fc9f3f4afc9f3f4bfc9f3f4400a03f4500a03f4600a03f4a00a03f4b00a03f4304a03f4404a03f4504a03f4604a03f4a04a03f4308a03f4408a03f4508a03f4608a03f4908a03f4a08a03f430ca03f440ca03f450ca03f460ca03f490ca03f4510a03f4610a03f4810a03f4514a03f4614a03f4714a03f4814a03f4518a03f4618a03f4718a03f461ca03f4af0af3f4bf0af3f4cf0af3f48f4af3f49f4af3f4af4af3f4bf4af3f4cf4af3f47f8af3f48f8af3f49f8af3f4af8af3f4bf8af3f44fcaf3f45fcaf3f46fcaf3f47fcaf3f48fcaf3f4bfcaf3f4b00b03f4a04b03f4b04b03f4a08b03f430cb03f440cb03f490cb03f4a0cb03f4310b03f4410b03f4910b03f4414b03f4514b03f4814b03f4518b03f4618b03f4718b03f4818b03f451cb03f461cb03f4aecbf3f4becbf3f4cecbf3f44f0bf3f45f0bf3f47f0bf3f48f0bf3f49f0bf3f4af0bf3f4bf0bf3f4cf0bf3f44f4bf3f45f4bf3f46f4bf3f47f4bf3f48f4bf3f49f4bf3f4cf4bf3f44f8bf3f45f8bf3f46f8bf3f47f8bf3f4bf8bf3f4cf8bf3f44fcbf3f45fcbf3f46fcbf3f4bfcbf3f4b00c03f4c00c03f4b04c03f4a08c03f4b08c03f4a0cc03f4210c03f4310c03f4910c03f4a10c03f4214c03f4314c03f4414c03f4814c03f4914c03f4418c03f4518c03f4718c03f4818c03f451cc03f461cc03f471cc03f44e4cf3f44e8cf3f45e8cf3f44eccf3f45eccf3f49eccf3f4aeccf3f4beccf3f4ceccf3f44f0cf3f45f0cf3f46f0cf3f47f0cf3f48f0cf3f49f0cf3f4cf0cf3f46f4cf3f47f4cf3f4cf4cf3f4cf8cf3f4bfccf3f4cfccf3f4b00d03f4c00d03f4b04d03f4a08d03f4b08d03f4a0cd03f4910d03f4a10d03f4214d03f4314d03f4414d03f4914d03f4318d03f4418d03f4718d03f4818d03f441cd03f451cd03f461cd03f471cd03f4520d03f44e0df3f45e0df3f44e4df3f45e4df3f44e8df3f45e8df3f45ecdf3f46ecdf3f47ecdf3f48ecdf3f49ecdf3f4aecdf3f4becdf3f4cecdf3f4decdf3f46f0df3f47f0df3f48f0df3f4cf0df3f4df0df3f4cf4df3f4cf8df3f4cfcdf3f4b00e03f4c00e03f4b04e03f4b08e03f4a0ce03f4a10e03f4214e03f4314e03f4914e03f4218e03f4318e03f4418e03f4818e03f4918e03f441ce03f451ce03f461ce03f471ce03f481ce03f4520e03f4620e03f45dcef3f45e0ef3f45e4ef3f45e8ef3f46e8ef3f46ecef3f47ecef3f48ecef3f49ecef3f4aecef3f4becef3f4cecef3f4decef3f4df0ef3f4cf4ef3f4cf8ef3f4cfcef3f4c00f03f4b04f03f4b08f03f4a0cf03f4b0cf03f4914f03f4218f03f4318f03f4818f03f4918f03f431cf03f441cf03f471cf03f481cf03f4420f03f4520f03f4620f03f45dcff3f45e0ff3f45e4ff3f46e4ff3f46e8ff3f46ecff3f47ecff3f48ecff3f49ecff3f4aecff3f4becff3f4cecff3f4decff3f4df0ff3f4df4ff3f4cf8ff3f4cfcff3f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs: []

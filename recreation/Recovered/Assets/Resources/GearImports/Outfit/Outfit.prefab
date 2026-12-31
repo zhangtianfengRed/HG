@@ -1,0 +1,197 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6851692463939187949
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4898058084214181439}
+  - component: {fileID: 677566287956170927}
+  - component: {fileID: 8734437940286500072}
+  m_Layer: 0
+  m_Name: Outfit
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4898058084214181439
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6851692463939187949}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &677566287956170927
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6851692463939187949}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 5bae3b473b76840429f4df74bcb718e5, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 0
+--- !u!114 &8734437940286500072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6851692463939187949}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: o_gloves_long [3:3681086050029364368]
+  packName: "[kuroshiba] rei ayanami temporary name outfit mod v1.0.0"
+  setName: "gloves"
+  partName: "o_gloves_long"
+  partType: 4
+  garmentMesh: {fileID: 4300000, guid: 6eed99bb7aed10d4ead1fc8b03df69f2, type: 2}
+  coverage: 3800c0003900c0003b00c0003c00c0003904c0003b04c0003c04c0003908c0003a08c0003b08c00039fccf003afccf003bfccf003900d0003b00d0003c00d0003904d0003b04d0003c04d0003908d0003a08d0003b08d00039fcdf003afcdf003bfcdf003900e0003b00e0003c00e0003904e0003b04e0003908e0003a08e0003b08e00039fcef003afcef003bfcef003900f0003b00f0003904f0003b04f0003908f0003a08f0003b08f00039fcff003afcff003bfcff0038000001390000013b0000013c000001390400013b040001390800013a0800013b08000139fc0f013afc0f013bfc0f0138001001390010013b0010013c00100138041001390410013b0410013c041001390810013a0810013b08100139fc1f013afc1f013bfc1f0138002001390020013b0020013c002001390420013b0420013c042001390820013a0820013b08200139fc2f013afc2f013bfc2f0138003001390030013b0030013c003001390430013b0430013c043001390830013a0830013b08300139fc3f013afc3f013bfc3f01390040013b004001390440013b044001390840013a0840013b08400139fc4f013afc4f013bfc4f01390050013b005001390450013b0450013a0850013b08500139fc5f013afc5f013bfc5f01390060013b006001390460013a0460013b0460013a0860013b08600139fc6f013afc6f013bfc6f01390070013b007001390470013a0470013b0470013a08700139fc7f013afc7f013bfc7f01390080013b008001390480013a0480013b04800139fc8f013afc8f013bfc8f01390090013b009001390490013a0490013b04900139fc9f013afc9f013bfc9f013900a0013b00a0013904a0013a04a0013b04a00139fcaf013afcaf013bfcaf013900b0013b00b0013904b0013a04b0013b04b0013a08b00139f8bf013af8bf0139fcbf013afcbf013bfcbf013900c0013a00c0013b00c0013904c0013a04c0013b04c0013a08c00139f8cf013af8cf0139fccf013afccf013bfccf013a00d0013b00d0013a04d0013b04d0013a08d00139f4df013af4df0139f8df013af8df0139fcdf013afcdf013bfcdf013a00e0013b00e0013a04e0013b04e0013a08e00139f4ef013af4ef0139f8ef013af8ef013afcef013bfcef013a00f0013b00f0013a04f0013b04f0013a08f0013afcff013bfcff013a0000023b0000023a0400023b0400023afc0f023bfc0f023a0010023b0010023a0410023b0410023afc1f023bfc1f023a00f03d3b00f03d3a04f03d3b04f03d3afcff3d3bfcff3d3a00003e3b00003e3a04003e3b04003e3afc0f3e3bfc0f3e3a00103e3b00103e3a04103e3b04103e3a08103e3afc1f3e3bfc1f3e3a00203e3b00203e3a04203e3b04203e3a08203e39f42f3e3af42f3e39f82f3e3af82f3e3afc2f3e3bfc2f3e3a00303e3b00303e3a04303e3b04303e3a08303e39f43f3e3af43f3e39f83f3e3af83f3e39fc3f3e3afc3f3e3bfc3f3e3900403e3a00403e3b00403e3904403e3a04403e3b04403e3a08403e39f84f3e3af84f3e39fc4f3e3afc4f3e3bfc4f3e3900503e3b00503e3904503e3a04503e3b04503e3a08503e39f85f3e3af85f3e39fc5f3e3afc5f3e3bfc5f3e3900603e3b00603e3904603e3a04603e3b04603e39fc6f3e3afc6f3e3bfc6f3e3900703e3b00703e3904703e3a04703e3b04703e39fc7f3e3afc7f3e3bfc7f3e3900803e3b00803e3904803e3a04803e3b04803e39fc8f3e3afc8f3e3bfc8f3e3900903e3b00903e3904903e3a04903e3b04903e3a08903e39fc9f3e3afc9f3e3bfc9f3e3900a03e3b00a03e3904a03e3a04a03e3b04a03e3a08a03e3b08a03e39fcaf3e3afcaf3e3bfcaf3e3900b03e3b00b03e3904b03e3b04b03e3a08b03e3b08b03e39fcbf3e3afcbf3e3bfcbf3e3900c03e3b00c03e3904c03e3b04c03e3908c03e3a08c03e3b08c03e39fccf3e3afccf3e3bfccf3e3800d03e3900d03e3b00d03e3c00d03e3904d03e3b04d03e3c04d03e3908d03e3a08d03e3b08d03e39fcdf3e3afcdf3e3bfcdf3e3800e03e3900e03e3b00e03e3c00e03e3904e03e3b04e03e3c04e03e3908e03e3a08e03e3b08e03e39fcef3e3afcef3e3bfcef3e3800f03e3900f03e3b00f03e3c00f03e3804f03e3904f03e3b04f03e3c04f03e3908f03e3a08f03e3b08f03e39fcff3e3afcff3e3bfcff3e3800003f3900003f3b00003f3c00003f3904003f3b04003f3908003f3a08003f3b08003f39fc0f3f3afc0f3f3bfc0f3f3900103f3b00103f3904103f3b04103f3908103f3a08103f3b08103f39fc1f3f3afc1f3f3bfc1f3f3900203f3b00203f3c00203f3904203f3b04203f3908203f3a08203f3b08203f39fc2f3f3afc2f3f3bfc2f3f3900303f3b00303f3c00303f3904303f3b04303f3c04303f3908303f3a08303f3b08303f39fc3f3f3afc3f3f3bfc3f3f3800403f3900403f3b00403f3c00403f3904403f3b04403f3c04403f3908403f3a08403f3b08403f39fc4f3f3afc4f3f3bfc4f3f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs:
+  - Shrink_Shoulder
+  - Shrink_UpperArm
+  - Shrink_Elbow
+  - Shrink_LowerArm
+  - Shrink_Wrist
+  - Shrink_Hand
+  - Shrink_Finger
+  - ShrinkWaki

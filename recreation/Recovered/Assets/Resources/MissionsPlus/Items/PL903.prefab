@@ -1,0 +1,194 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &534116416385905647
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8687982359442314252}
+  - component: {fileID: 489023552845003497}
+  - component: {fileID: 7280490773656996945}
+  m_Layer: 0
+  m_Name: PL903
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8687982359442314252
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 534116416385905647}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &489023552845003497
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 534116416385905647}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 75404b1dba36acf4d971240323ed6872, type: 2}
+  - {fileID: 2100000, guid: 39bd92fd4ccc3a24495f5f81484af970, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &7280490773656996945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 534116416385905647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: PL903
+  packName: Secret Missions
+  setName: "\u5154\u88C5"
+  partName: Choke_bunny
+  partType: 0
+  garmentMesh: {fileID: 4300000, guid: f0113b50cb20f024fac7e3add06188c5, type: 2}
+  coverage: 
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs:
+  - Breast_big
+  - Basis.001
+  - Shrink_Neck
+  - Shrink_Chest 1

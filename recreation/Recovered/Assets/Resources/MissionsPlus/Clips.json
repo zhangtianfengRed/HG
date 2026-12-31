@@ -1,0 +1,2974 @@
+{
+ "clips": [
+  {
+   "slot": "smextra000",
+   "name": "JumpLand",
+   "id": "sharedassets1.assets:361",
+   "category": "跳跃与落地",
+   "state": "JumpLand",
+   "sha": "a92b31c4d5961ffc2ef66a0d66181a491e50e6da37c1e43bc5987374be610ddc",
+   "src": "clips/sharedassets1_361_JumpLand.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra001",
+   "name": "Run_N_Land",
+   "id": "sharedassets1.assets:362",
+   "category": "跳跃与落地",
+   "state": "JumpLand",
+   "sha": "7fafb4e83b82c7bc8f4462829078c7d17bc368dc49e42af24f0caf4c212eb60d",
+   "src": "clips/sharedassets1_362_Run_N_Land.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra002",
+   "name": "InAir",
+   "id": "sharedassets1.assets:363",
+   "category": "跳跃与落地",
+   "state": "InAir",
+   "sha": "65627afa0285e4f666330d32fd0c5faf6365d2a1eb14619ef823ad75a763c52d",
+   "src": "clips/sharedassets1_363_InAir.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra003",
+   "name": "Chair Dildo Finish",
+   "id": "sharedassets1.assets:364",
+   "category": "特殊互动",
+   "state": "Chair Dildo Finish",
+   "sha": "da6eb6bb489be2edd19446b43de470b4d5bc8317ee64f88b5278a7c1ca317cfd",
+   "src": "clips/sharedassets1_364_Chair_Dildo_Finish.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra004",
+   "name": "Chair Dildo Loop",
+   "id": "sharedassets1.assets:365",
+   "category": "特殊互动",
+   "state": "Chair Dildo Loop",
+   "sha": "0dcc1f4514e9e648aee514a9b392274daa23204a3b61da3472a0abc43a9b33e6",
+   "src": "clips/sharedassets1_365_Chair_Dildo_Loop.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra005",
+   "name": "Chair Dildo Place-Take",
+   "id": "sharedassets1.assets:366",
+   "category": "特殊互动",
+   "state": "Chair Dildo Place-Take 0 | Chair Dildo Place-Take",
+   "sha": "ef05ee7fa8804330267b8e034843ff83801a8269f951d9b5def86bfcd0453e6f",
+   "src": "clips/sharedassets1_366_Chair_Dildo_Place-Take.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ],
+   "handKeys": [
+    {
+     "time": 0.0,
+     "active": false
+    },
+    {
+     "time": 0.9333333373069763,
+     "active": true
+    },
+    {
+     "time": 1.9833333492279053,
+     "active": false
+    },
+    {
+     "time": 3.4166667461395264,
+     "active": false
+    }
+   ]
+  },
+  {
+   "slot": "smextra006",
+   "name": "Shy Jog",
+   "id": "sharedassets1.assets:367",
+   "category": "行走与跑动",
+   "state": "Shy Jog",
+   "sha": "f25c8c8cade088e9c6d4532c6abc96431c9c7e3f2bd6345455c98cbca6c7efcc",
+   "src": "clips/sharedassets1_367_Shy_Jog.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra007",
+   "name": "Standing Masturbation Finisher",
+   "id": "sharedassets1.assets:368",
+   "category": "特殊互动",
+   "state": "Standing Masturbation Finisher",
+   "sha": "0381f01cc935d9a2b57108ebb83167d9a3883f88704433ae6a7e3e2ac295e92d",
+   "src": "clips/sharedassets1_368_Standing_Masturbation_Finisher.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra008",
+   "name": "Standing Masturbtion",
+   "id": "sharedassets1.assets:369",
+   "category": "特殊互动",
+   "state": "Standing Masturbtion",
+   "sha": "ecdc0cf2c6e2555f995598196c13ecbecfe29eca2a71e9d7c9106592ebdf9018",
+   "src": "clips/sharedassets1_369_Standing_Masturbtion.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra009",
+   "name": "Shy Idle",
+   "id": "sharedassets1.assets:370",
+   "category": "待机与伸展",
+   "state": "Shy Blend Tree",
+   "sha": "7f2f7efcbbb0417235dc96174b2bc433a03d16f24797bd285c82f7bc3e97ea43",
+   "src": "clips/sharedassets1_370_Shy_Idle.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra010",
+   "name": "Shy Jog",
+   "id": "sharedassets1.assets:371",
+   "category": "行走与跑动",
+   "state": "Shy Blend Tree",
+   "sha": "dbae41426ac71edfe819a1035d0bc4d49dbfc1a65b163886337ba12c6aa29af5",
+   "src": "clips/sharedassets1_371_Shy_Jog.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra011",
+   "name": "Shy Walk",
+   "id": "sharedassets1.assets:372",
+   "category": "行走与跑动",
+   "state": "Shy Walk 0 | Shy Walk 1 | Shy Blend Tree",
+   "sha": "32224e84ef332236fba567a6fb28d8e2ee7df557082468f23a581fd845ac8bc3",
+   "src": "clips/sharedassets1_372_Shy_Walk.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra012",
+   "name": "Washer Hold Placetake",
+   "id": "sharedassets1.assets:384",
+   "category": "洗衣",
+   "state": "washer place last",
+   "sha": "446195c0a7a9e166f7d91b4e018012fc20311a56b7c6dda858d4d56eaa9c3913",
+   "src": "clips/sharedassets1_384_Washer_Hold_Placetake.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra013",
+   "name": "Washer place take",
+   "id": "sharedassets1.assets:385",
+   "category": "洗衣",
+   "state": "Washer place take | Washer place | Washer take",
+   "sha": "ee0ab84bdb0ce5150893bd2dd193251079acef00b5be983bfcc9a2b5b8497ced",
+   "src": "clips/sharedassets1_385_Washer_place_take.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra014",
+   "name": "Washer turn on",
+   "id": "sharedassets1.assets:386",
+   "category": "洗衣",
+   "state": "Washer turn on",
+   "sha": "797f4a3770456c634026f66dababce718e0715d63e71169318f89ad3565db334",
+   "src": "clips/sharedassets1_386_Washer_turn_on.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra015",
+   "name": "climb box",
+   "id": "sharedassets1.assets:387",
+   "category": "推箱与攀爬",
+   "state": "Climb",
+   "sha": "2bf0f327c7e0afb8b7731b71495e55058ba0678f100e6f36fef4cde2fca3a46f",
+   "src": "clips/sharedassets1_387_climb_box.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra016",
+   "name": "pushing",
+   "id": "sharedassets1.assets:389",
+   "category": "推箱与攀爬",
+   "state": "pushing",
+   "sha": "3dadd4bd5b9c44f55253eaab2bbd171fb2967adf71706e1870741cce72be99ff",
+   "src": "clips/sharedassets1_389_pushing.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra017",
+   "name": "washer open close",
+   "id": "sharedassets1.assets:390",
+   "category": "洗衣",
+   "state": "washer open close | washer open close 0 | washer open | washer close",
+   "sha": "f9656b322beecc124f381d1eb23f7bd3d45e590ca0258e021442d93f0a8d20fd",
+   "src": "clips/sharedassets1_390_washer_open_close.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra018",
+   "name": "washer place last",
+   "id": "sharedassets1.assets:391",
+   "category": "洗衣",
+   "state": "washer take first | washer place | washer collect",
+   "sha": "cd30655c1a66e32c7152e5c34423c37a45faee1ab6be3aec780984847347b20c",
+   "src": "clips/sharedassets1_391_washer_place_last.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra019",
+   "name": "♀-ShowerAnim_1",
+   "id": "sharedassets1.assets:392",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_1 | Shower Idle",
+   "sha": "8a9374d51ff0fd6170c858a3c01824818ef71287c496e357ad2dab6f7d3529ec",
+   "src": "clips/sharedassets1_392_-ShowerAnim_1.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra020",
+   "name": "♀-ShowerAnim_10",
+   "id": "sharedassets1.assets:393",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_10",
+   "sha": "79f947bbe5a4a877e2e93e5035ab054f51776f5481eb1a6af57e40474d06d249",
+   "src": "clips/sharedassets1_393_-ShowerAnim_10.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra021",
+   "name": "♀-ShowerAnim_11",
+   "id": "sharedassets1.assets:394",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_11",
+   "sha": "5c0c1ee6f3aba079b39a022b8f654d482c52eb06249ec9e53e481bc97fa864d5",
+   "src": "clips/sharedassets1_394_-ShowerAnim_11.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra022",
+   "name": "♀-ShowerAnim_12",
+   "id": "sharedassets1.assets:395",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_12",
+   "sha": "aef445ca4c6f59b22d27c5803acddbc88ee866ada2457b12bad2f607c0219984",
+   "src": "clips/sharedassets1_395_-ShowerAnim_12.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra023",
+   "name": "♀-ShowerAnim_13",
+   "id": "sharedassets1.assets:396",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_13",
+   "sha": "23a17e9b755578b67cad047fbbb34cf7fe9ff487125b3ab2a7c1dcdc8aeb13a2",
+   "src": "clips/sharedassets1_396_-ShowerAnim_13.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra024",
+   "name": "♀-ShowerAnim_14",
+   "id": "sharedassets1.assets:397",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_14",
+   "sha": "9cd4f3ca91e91bd2a47a71b2dcf56768e53e93f679f2e9515d437328cc4ac085",
+   "src": "clips/sharedassets1_397_-ShowerAnim_14.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra025",
+   "name": "♀-ShowerAnim_15",
+   "id": "sharedassets1.assets:398",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_15",
+   "sha": "d8561b4cc84d21aae47abfc24e4e743ab92bf99f0135daa425cff24605fae36a",
+   "src": "clips/sharedassets1_398_-ShowerAnim_15.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra026",
+   "name": "♀-ShowerAnim_16",
+   "id": "sharedassets1.assets:399",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_16",
+   "sha": "eacb50345531c1bae926c898336564600cb2b9dabd29aafce9fae3ceec506609",
+   "src": "clips/sharedassets1_399_-ShowerAnim_16.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra027",
+   "name": "♀-ShowerAnim_17",
+   "id": "sharedassets1.assets:400",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_17",
+   "sha": "7e816e2daffa3c2ce875c122f320c849e103c34c522553fba88021dbe72f3fa1",
+   "src": "clips/sharedassets1_400_-ShowerAnim_17.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra028",
+   "name": "♀-ShowerAnim_18",
+   "id": "sharedassets1.assets:401",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_18",
+   "sha": "d6a0822266b5cc189dcdaa93e0dbcd1fb0711d86e7ba7e9f5ea1fe736bd935a8",
+   "src": "clips/sharedassets1_401_-ShowerAnim_18.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra029",
+   "name": "♀-ShowerAnim_19",
+   "id": "sharedassets1.assets:402",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_19",
+   "sha": "471c41d9f6c9121529f263e2fd35aa0ee490e0d95fab470c91e5f7feb2d42650",
+   "src": "clips/sharedassets1_402_-ShowerAnim_19.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra030",
+   "name": "♀-ShowerAnim_2",
+   "id": "sharedassets1.assets:403",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_2",
+   "sha": "0db55a98cb0d8c388994aeca77e7785166756ebccd325242ed5a8e039c02ad8c",
+   "src": "clips/sharedassets1_403_-ShowerAnim_2.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra031",
+   "name": "♀-ShowerAnim_20",
+   "id": "sharedassets1.assets:404",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_20",
+   "sha": "95a4a1b128c3fc3bf9400f16237d02d137e44464da4db3d83ec4670cee10b1a8",
+   "src": "clips/sharedassets1_404_-ShowerAnim_20.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra032",
+   "name": "♀-ShowerAnim_21",
+   "id": "sharedassets1.assets:405",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_21",
+   "sha": "bbc82be790e4e1d45d94fee2156cc268f3f237eeecc22c39e29f90d7af13bd36",
+   "src": "clips/sharedassets1_405_-ShowerAnim_21.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra033",
+   "name": "♀-ShowerAnim_22",
+   "id": "sharedassets1.assets:406",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_22",
+   "sha": "6fedf2253d43b7b04707eab01aca40f637850e74dca201c80697afc2a4b92947",
+   "src": "clips/sharedassets1_406_-ShowerAnim_22.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra034",
+   "name": "♀-ShowerAnim_23",
+   "id": "sharedassets1.assets:407",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_23",
+   "sha": "eeb19d5e9e5f420908feb44e333ea3bad230a01473d2617138b2c964b1a9a749",
+   "src": "clips/sharedassets1_407_-ShowerAnim_23.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra035",
+   "name": "♀-ShowerAnim_24",
+   "id": "sharedassets1.assets:408",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_24",
+   "sha": "b63eb8361817226eb1271e63d7fae9685c1be1fedde8a536ad6fda39751d8d3c",
+   "src": "clips/sharedassets1_408_-ShowerAnim_24.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra036",
+   "name": "♀-ShowerAnim_25",
+   "id": "sharedassets1.assets:409",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_25",
+   "sha": "677f38161888f53cff420528a2d2aea9681b866338bfd275c53b7172c1cd67d8",
+   "src": "clips/sharedassets1_409_-ShowerAnim_25.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra037",
+   "name": "♀-ShowerAnim_26",
+   "id": "sharedassets1.assets:410",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_26",
+   "sha": "a431ed9643e2a67d93df5d4d531371d88139f672f50eb32055877d5809f369e8",
+   "src": "clips/sharedassets1_410_-ShowerAnim_26.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra038",
+   "name": "♀-ShowerAnim_27",
+   "id": "sharedassets1.assets:411",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_27",
+   "sha": "0802e2caa9e81a6f6fea889b3d2688d610a90cd294875ed5fb5c50d926740853",
+   "src": "clips/sharedassets1_411_-ShowerAnim_27.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra039",
+   "name": "♀-ShowerAnim_3",
+   "id": "sharedassets1.assets:412",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_3",
+   "sha": "6a340cc87ff476bb468bb8ae47adcd1661ce5105a1d1bffd1074486ee57e0cf4",
+   "src": "clips/sharedassets1_412_-ShowerAnim_3.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra040",
+   "name": "♀-ShowerAnim_4",
+   "id": "sharedassets1.assets:413",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_4",
+   "sha": "2712cc1e3ddbb6992868ecc55d79e6d8b4daed47d3147a803dda1aafb569a1c5",
+   "src": "clips/sharedassets1_413_-ShowerAnim_4.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra041",
+   "name": "♀-ShowerAnim_5",
+   "id": "sharedassets1.assets:414",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_5",
+   "sha": "4cf6a6faadaa3368c01b0855e0756734d172df51eed0fdb345ff14e7e3981465",
+   "src": "clips/sharedassets1_414_-ShowerAnim_5.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra042",
+   "name": "♀-ShowerAnim_6",
+   "id": "sharedassets1.assets:415",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_6",
+   "sha": "e6a0873612d7bd907af55fd5d5c737e8bb39a3c553e6bbd58b6c54c8faa05146",
+   "src": "clips/sharedassets1_415_-ShowerAnim_6.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra043",
+   "name": "♀-ShowerAnim_7",
+   "id": "sharedassets1.assets:416",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_7",
+   "sha": "a23c476f378dcf8dbd03bbf73f4919366bbea50b82430957ef04767d9e5b8156",
+   "src": "clips/sharedassets1_416_-ShowerAnim_7.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra044",
+   "name": "♀-ShowerAnim_8",
+   "id": "sharedassets1.assets:417",
+   "category": "淋浴",
+   "state": "♀-ShowerAnim_8",
+   "sha": "15ee756ea9dfae30880de91c688ba24dbc0877658cdc620aaa57f222b6fe1832",
+   "src": "clips/sharedassets1_417_-ShowerAnim_8.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra045",
+   "name": "SSIdle",
+   "id": "sharedassets1.assets:418",
+   "category": "待机与伸展",
+   "state": "SSIdle",
+   "sha": "2276baff94c78bce2986c55801bbda4dc29e974b3b91bb28c770ec5d0315f34d",
+   "src": "clips/sharedassets1_418_SSIdle.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra046",
+   "name": "Armature_Idle",
+   "id": "sharedassets1.assets:419",
+   "category": "待机与伸展",
+   "state": "Armature_Idle",
+   "sha": "f10789715f3b27ab2b329bacce4934b4d1d240ffffd91a6d3116502a8a0ab48c",
+   "src": "clips/sharedassets1_419_Armature_Idle.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra047",
+   "name": "Car Pose",
+   "id": "sharedassets1.assets:420",
+   "category": "其他角色动作",
+   "state": "Scene 2",
+   "sha": "7c0d012568b70c8aee126e0a65988b6690af0e8d0f95c1921c14d3c916d0acea",
+   "src": "clips/sharedassets1_420_Car_Pose.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra048",
+   "name": "Covering Breasts",
+   "id": "sharedassets1.assets:421",
+   "category": "遮挡与手部",
+   "state": "Covering Breasts",
+   "sha": "481aac2125f61c80d381b50fb6f203069bab8a42b579df0815b0a694971c4b81",
+   "src": "clips/sharedassets1_421_Covering_Breasts.bin",
+   "bindings": [
+    4
+   ]
+  },
+  {
+   "slot": "smextra049",
+   "name": "CrawlingMovingAnim",
+   "id": "sharedassets1.assets:422",
+   "category": "蹲伏与潜行",
+   "state": "CrawlingMovingAnim",
+   "sha": "8dbd540b2c703723a51c8c4aedd054e80501329ab0e1a393bc351131f511ac32",
+   "src": "clips/sharedassets1_422_CrawlingMovingAnim.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra050",
+   "name": "Crouch Idle",
+   "id": "sharedassets1.assets:423",
+   "category": "蹲伏与潜行",
+   "state": "Crouch Idle",
+   "sha": "62f32544cce21b0625620252f0902d6c30595344d68060553d566def40ddaf03",
+   "src": "clips/sharedassets1_423_Crouch_Idle.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra051",
+   "name": "Expression_Ecstatic",
+   "id": "sharedassets1.assets:424",
+   "category": "神态与面部",
+   "state": "Expression_Ecstatic | ExpressionTree",
+   "sha": "e05c89f6998c5a8d7ac995cd6b5f0b9cd9a5c917d0559ae43ef47cf7c1025917",
+   "src": "clips/sharedassets1_424_Expression_Ecstatic.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra052",
+   "name": "Expression_Excited",
+   "id": "sharedassets1.assets:425",
+   "category": "神态与面部",
+   "state": "Expression_Excited | ExpressionTree",
+   "sha": "e7d2aa598ded0beee70b2ce3d6cfb3c13ef24010b9007d1fe8a79884dd42afcc",
+   "src": "clips/sharedassets1_425_Expression_Excited.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra053",
+   "name": "Expression_Flustered",
+   "id": "sharedassets1.assets:426",
+   "category": "神态与面部",
+   "state": "Expression_Flustered | ExpressionTree",
+   "sha": "358fa4e360bcb0d5c7f9120f5b6b81b70cd0ad790b659c41e56ebaa078f5173c",
+   "src": "clips/sharedassets1_426_Expression_Flustered.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra054",
+   "name": "Expression_Nervous",
+   "id": "sharedassets1.assets:427",
+   "category": "神态与面部",
+   "state": "Expression_Nervous | ExpressionTree",
+   "sha": "91a98cbf711bedf0ddc6f6071602d699a4af81d3ffef6f83157288b35980dee4",
+   "src": "clips/sharedassets1_427_Expression_Nervous.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra055",
+   "name": "Expression_NervousFlustered",
+   "id": "sharedassets1.assets:428",
+   "category": "神态与面部",
+   "state": "Expression_NervousFlustered | ExpressionTree",
+   "sha": "60ae878a645ee7d541798de85deee9a2edd508edf0897ec1c373cc787ad8e84a",
+   "src": "clips/sharedassets1_428_Expression_NervousFlustered.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra056",
+   "name": "Expression_Orgasm",
+   "id": "sharedassets1.assets:429",
+   "category": "神态与面部",
+   "state": "Expression_Orgasm",
+   "sha": "33700158906eb967a786b2fe8e8b3aebdd3d801468b3cd7f1ac2d8613a05ae0d",
+   "src": "clips/sharedassets1_429_Expression_Orgasm.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra057",
+   "name": "Expression_OrgasmRecovery",
+   "id": "sharedassets1.assets:430",
+   "category": "神态与面部",
+   "state": "Expression_OrgasmRecovery",
+   "sha": "50d001d67fba22faaa714e071a0c8e6e6fe83b3eb6fdd0cffead076fd7bfdc5e",
+   "src": "clips/sharedassets1_430_Expression_OrgasmRecovery.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra058",
+   "name": "Expression_Stressed",
+   "id": "sharedassets1.assets:431",
+   "category": "神态与面部",
+   "state": "Expression_Stressed | ExpressionTree",
+   "sha": "5837004968626a56bd87abad47eb462bd1d1b3b6c819371c6262e0f500d50284",
+   "src": "clips/sharedassets1_431_Expression_Stressed.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra059",
+   "name": "Face_Neutral",
+   "id": "sharedassets1.assets:432",
+   "category": "神态与面部",
+   "state": "Face_Neutral | ExpressionTree",
+   "sha": "cc8268a0eb99eb358c2ba00696050a14c399368d58bd8e6698d97c962d1f86ab",
+   "src": "clips/sharedassets1_432_Face_Neutral.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra060",
+   "name": "FaceNervous",
+   "id": "sharedassets1.assets:433",
+   "category": "神态与面部",
+   "state": "FaceNervous",
+   "sha": "5654f43a019dc9f134a0ee835af840285855b2f3c157e9832de0dbfcd6536255",
+   "src": "clips/sharedassets1_433_FaceNervous.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra061",
+   "name": "FacePleasure",
+   "id": "sharedassets1.assets:434",
+   "category": "神态与面部",
+   "state": "FacePleasure",
+   "sha": "8f5075c0c34078e00a1a0e301856ded1a565e6b150506b105a686bece4ffd663",
+   "src": "clips/sharedassets1_434_FacePleasure.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra062",
+   "name": "FaceSurprised",
+   "id": "sharedassets1.assets:435",
+   "category": "神态与面部",
+   "state": "FaceSurprised",
+   "sha": "a328b8b1ba11dd8b791d13777878ce929142dbaff61b36e882b448fa463f8180",
+   "src": "clips/sharedassets1_435_FaceSurprised.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra063",
+   "name": "Run_LeanL_Lfoot",
+   "id": "sharedassets1.assets:436",
+   "category": "行走与跑动",
+   "state": "Run_LeanL_Lfoot 0",
+   "sha": "20ebf64803848ec9774d2614b2e039cd48d42c1217360447803483b085d0f989",
+   "src": "clips/sharedassets1_436_Run_LeanL_Lfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra064",
+   "name": "Run_LeanR_Lfoot",
+   "id": "sharedassets1.assets:437",
+   "category": "行走与跑动",
+   "state": "Run_LeanR_Lfoot 0",
+   "sha": "e146ca688daa56b0bcb16408c8ad7b73db2ff4bbeda43d76717194df6f3ff326",
+   "src": "clips/sharedassets1_437_Run_LeanR_Lfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra065",
+   "name": "Run_Lfoot",
+   "id": "sharedassets1.assets:438",
+   "category": "行走与跑动",
+   "state": "Run_Lfoot 0",
+   "sha": "e9ee2cf2a8c458f57b3e405e8c4e364ea6a10cffb2095d181e0ff2f959a293cc",
+   "src": "clips/sharedassets1_438_Run_Lfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra066",
+   "name": "Jog_LeanL",
+   "id": "sharedassets1.assets:439",
+   "category": "行走与跑动",
+   "state": "Jog_LeanL | StandardBlendTree 0",
+   "sha": "1b945c0f128b65d4961986913a8426b2cb81d89dc55bfb16acff10c1ef5520f0",
+   "src": "clips/sharedassets1_439_Jog_LeanL.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra067",
+   "name": "Jog_LeanR",
+   "id": "sharedassets1.assets:440",
+   "category": "行走与跑动",
+   "state": "Jog_LeanR | StandardBlendTree 0",
+   "sha": "584cd9de53f2fffbce78e8135e88cbe882ab7f644f3fb744b29a2b4b02118974",
+   "src": "clips/sharedassets1_440_Jog_LeanR.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra068",
+   "name": "Jog_Lfoot",
+   "id": "sharedassets1.assets:441",
+   "category": "行走与跑动",
+   "state": "Jog_Lfoot | Shy Blend Tree",
+   "sha": "39453234376a73d0ae339287b363b1103b56fd2b1e2d983d93929cea1ac69467",
+   "src": "clips/sharedassets1_441_Jog_Lfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra069",
+   "name": "Run_LeanL_Lfoot",
+   "id": "sharedassets1.assets:442",
+   "category": "行走与跑动",
+   "state": "Run_LeanL_Lfoot | StandardBlendTree 0",
+   "sha": "b4ba5923248cfdae665d2abcd1b9d56bd89406ac927242bd0849522f298782fa",
+   "src": "clips/sharedassets1_442_Run_LeanL_Lfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra070",
+   "name": "Run_LeanR_Lfoot",
+   "id": "sharedassets1.assets:443",
+   "category": "行走与跑动",
+   "state": "Run_LeanR_Lfoot | StandardBlendTree 0",
+   "sha": "d9e354c782c20ea2530e1a866edeb00c7a053a36630f4ae5734cc12c56ace0bb",
+   "src": "clips/sharedassets1_443_Run_LeanR_Lfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra071",
+   "name": "Run_Lfoot",
+   "id": "sharedassets1.assets:444",
+   "category": "行走与跑动",
+   "state": "Run_Lfoot | StandardBlendTree 0",
+   "sha": "9f04fba6065dab6f19af4db6cf91a2023545578a7e68945a5f78a69b6baf76f0",
+   "src": "clips/sharedassets1_444_Run_Lfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra072",
+   "name": "Walk_LeanL",
+   "id": "sharedassets1.assets:445",
+   "category": "行走与跑动",
+   "state": "Walk_LeanL 0 | StandardBlendTree 0",
+   "sha": "85e25f05a72c746119b9e2c906dfbe524551facefebbdad125510384f8260813",
+   "src": "clips/sharedassets1_445_Walk_LeanL.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra073",
+   "name": "Walk_LeanR",
+   "id": "sharedassets1.assets:446",
+   "category": "行走与跑动",
+   "state": "Walk_LeanR | StandardBlendTree 0",
+   "sha": "9c7b361de25c26739c6c72036bc85b08ee6aafe3a72f7bcc813d9696a2d3360c",
+   "src": "clips/sharedassets1_446_Walk_LeanR.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra074",
+   "name": "Walk_Lfoot",
+   "id": "sharedassets1.assets:447",
+   "category": "行走与跑动",
+   "state": "Walk_Lfoot 0 | StandardBlendTree 0 | First Person",
+   "sha": "381f4ac50d953b383a8dd001f4b9416e49c65deccf3908690f1539d5a4534b0b",
+   "src": "clips/sharedassets1_447_Walk_Lfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra075",
+   "name": "HeadForward",
+   "id": "sharedassets1.assets:448",
+   "category": "神态与面部",
+   "state": "HeadForward",
+   "sha": "fb1584856a3cd1e957eb704f46ba589215167e2c3d107d016fbd329db59ce3ad",
+   "src": "clips/sharedassets1_448_HeadForward.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra076",
+   "name": "Idle Frame",
+   "id": "sharedassets1.assets:449",
+   "category": "待机与伸展",
+   "state": "Idle Frame",
+   "sha": "91f21ad6aaa86f53c8d7510c61b0c8aad16beb7f7e20d59616c5a5e8e5246d12",
+   "src": "clips/sharedassets1_449_Idle_Frame.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra077",
+   "name": "Idle",
+   "id": "sharedassets1.assets:450",
+   "category": "待机与伸展",
+   "state": "Idle Walk Run Blend | StandStill / Walk BlendTree",
+   "sha": "7ac7361362269da2707bd7ae4c087a9084e5189e1d8fa50cf27b74227fa7d7eb",
+   "src": "clips/sharedassets1_450_Idle.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra078",
+   "name": "IdleKick",
+   "id": "sharedassets1.assets:451",
+   "category": "待机与伸展",
+   "state": "IdleKick",
+   "sha": "e2769695ba8d3588d6673a9246409dded6a70343377cb4743aacc2c8ef0786f2",
+   "src": "clips/sharedassets1_451_IdleKick.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra079",
+   "name": "IdleMix",
+   "id": "sharedassets1.assets:452",
+   "category": "待机与伸展",
+   "state": "Rand_Idle_Relax",
+   "sha": "9e451ca7d04703937a2f8df9ab4edad6a03d3f6c0fd72da76e8aa56c098c199e",
+   "src": "clips/sharedassets1_452_IdleMix.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra080",
+   "name": "LookAround",
+   "id": "sharedassets1.assets:453",
+   "category": "待机与伸展",
+   "state": "Armature_LookAround | Rand_Idle_Look",
+   "sha": "e76c4a3c93145460714d36991f0ab3f08baa04d2fd6f61335ff7d4b1b5537742",
+   "src": "clips/sharedassets1_453_LookAround.bin",
+   "bindings": [
+    4,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra081",
+   "name": "LookLeft",
+   "id": "sharedassets1.assets:454",
+   "category": "待机与伸展",
+   "state": "LookLeft | LookLeft 0",
+   "sha": "c1d52c57c6fd57cc01035e7f1a1df1ec9bac750105031fa743e0b9d1b795f21f",
+   "src": "clips/sharedassets1_454_LookLeft.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra082",
+   "name": "Walk_Rfoot",
+   "id": "sharedassets1.assets:455",
+   "category": "行走与跑动",
+   "state": "Walk_Rfoot",
+   "sha": "c8ec09125f74a3391aff18915d1313c7a976c47ceaf98142aff5ba43bbffc3f2",
+   "src": "clips/sharedassets1_455_Walk_Rfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra083",
+   "name": "jogL45",
+   "id": "sharedassets1.assets:456",
+   "category": "行走与跑动",
+   "state": "jogL45",
+   "sha": "1fa4386e8064964b9a927139de353997b3646e75df774e328e4223f4bd5d157e",
+   "src": "clips/sharedassets1_456_jogL45.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra084",
+   "name": "jogR45",
+   "id": "sharedassets1.assets:457",
+   "category": "行走与跑动",
+   "state": "jogR45",
+   "sha": "57aad7dd3958498a2c3031e6777a51e123a3547fd26986ad6468f61cce78e37e",
+   "src": "clips/sharedassets1_457_jogR45.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra085",
+   "name": "walkRelaxedBack",
+   "id": "sharedassets1.assets:458",
+   "category": "行走与跑动",
+   "state": "walkRelaxedBack 0 | First Person",
+   "sha": "0f2abc71884b60a66a4f59517fbeea124061bae56f4a78970f1504fce306541a",
+   "src": "clips/sharedassets1_458_walkRelaxedBack.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra086",
+   "name": "walkRelaxedL45",
+   "id": "sharedassets1.assets:459",
+   "category": "行走与跑动",
+   "state": "walkRelaxedL45 | First Person",
+   "sha": "5b5a01c6cafa65b1286445b1546298d0b3a2c22d5d52b60894ff2afb91d38158",
+   "src": "clips/sharedassets1_459_walkRelaxedL45.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra087",
+   "name": "walkRelaxedL90",
+   "id": "sharedassets1.assets:460",
+   "category": "行走与跑动",
+   "state": "walkRelaxedL90 | First Person",
+   "sha": "80daaaf2e107f1f3ab67564e1b4c95b6f93da80efc60922cfbea4c2909be86ca",
+   "src": "clips/sharedassets1_460_walkRelaxedL90.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra088",
+   "name": "walkRelaxedR45",
+   "id": "sharedassets1.assets:461",
+   "category": "行走与跑动",
+   "state": "walkRelaxedR45 | First Person",
+   "sha": "f00515d2a0490df95f1ce1160a14a2080f24b2b4bd79fbf48155f035770badf1",
+   "src": "clips/sharedassets1_461_walkRelaxedR45.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra089",
+   "name": "walkRelaxedR90",
+   "id": "sharedassets1.assets:462",
+   "category": "行走与跑动",
+   "state": "walkRelaxedR90 | First Person",
+   "sha": "c72b53d455bf861230b0fb302dcb802bd13b085deebf149ac116ce2164833f6e",
+   "src": "clips/sharedassets1_462_walkRelaxedR90.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra090",
+   "name": "Run_N",
+   "id": "sharedassets1.assets:463",
+   "category": "行走与跑动",
+   "state": "Idle Walk Run Blend | StandardBlendTree",
+   "sha": "af165fe64442adab9b05ac1690403a78a4c6c3bdc216fbbed6dcc088a9b7ea9e",
+   "src": "clips/sharedassets1_463_Run_N.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra091",
+   "name": "Pose Brows Angry",
+   "id": "sharedassets1.assets:464",
+   "category": "拍照与表情姿势",
+   "state": "Pose Brows Angry",
+   "sha": "86b819bdd9e83515e1eb3336122a1182880043413585dd6178b27e99c7c90a9f",
+   "src": "clips/sharedassets1_464_Pose_Brows_Angry.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra092",
+   "name": "Pose Brows Annoyed",
+   "id": "sharedassets1.assets:465",
+   "category": "拍照与表情姿势",
+   "state": "Pose Brows Annoyed",
+   "sha": "757c8e806d6c3aa03fb3cb59462a2e7380060e5412e73daa4acdfa4d4b7cd134",
+   "src": "clips/sharedassets1_465_Pose_Brows_Annoyed.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra093",
+   "name": "Pose Brows Embarrassed",
+   "id": "sharedassets1.assets:466",
+   "category": "拍照与表情姿势",
+   "state": "Pose Brows Embarrassed",
+   "sha": "f94b7b68f48278803a4f4e73a8228a4e3fe637deeed3f7096d5194a8ef328b7c",
+   "src": "clips/sharedassets1_466_Pose_Brows_Embarrassed.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra094",
+   "name": "Pose Brows Happy",
+   "id": "sharedassets1.assets:467",
+   "category": "拍照与表情姿势",
+   "state": "Pose Brows Happy",
+   "sha": "4272aa506d93f0edd81821b4aa0c6090df7d3b10165b6c3f6830aefe3e51354b",
+   "src": "clips/sharedassets1_467_Pose_Brows_Happy.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra095",
+   "name": "Pose Brows Relaxed",
+   "id": "sharedassets1.assets:468",
+   "category": "拍照与表情姿势",
+   "state": "Pose Brows Relaxed",
+   "sha": "2171c8e6b6412d02594f63c61590ee2160192cf03d02bd4c516bde61b580ec77",
+   "src": "clips/sharedassets1_468_Pose_Brows_Relaxed.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra096",
+   "name": "Pose Brows Sad",
+   "id": "sharedassets1.assets:469",
+   "category": "拍照与表情姿势",
+   "state": "Pose Brows Sad",
+   "sha": "a261e4eef905390d41a12f1bc19f48cf6bcfc078c7e4ae7fa9a154473e81753d",
+   "src": "clips/sharedassets1_469_Pose_Brows_Sad.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra097",
+   "name": "Pose Eye Angry",
+   "id": "sharedassets1.assets:470",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Angry",
+   "sha": "b562ded6cd748442495c2922b90c7b6497758385cecfe37bc710c361a382c9c5",
+   "src": "clips/sharedassets1_470_Pose_Eye_Angry.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra098",
+   "name": "Pose Eye Annoyed",
+   "id": "sharedassets1.assets:471",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Annoyed",
+   "sha": "a90ed4e31d621046c154eebfc1204d52045b2c88720e56aea8a5779f57bc9fe5",
+   "src": "clips/sharedassets1_471_Pose_Eye_Annoyed.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra099",
+   "name": "Pose Eye Close",
+   "id": "sharedassets1.assets:472",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Close",
+   "sha": "32f221d7d88db8cf9a8d8f6b69799ff267c948a230b2de6650ae8f3a12bb7aa0",
+   "src": "clips/sharedassets1_472_Pose_Eye_Close.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra100",
+   "name": "Pose Eye Embarrassed",
+   "id": "sharedassets1.assets:473",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Embarrassed",
+   "sha": "25baa2f00f483323cbf8826509f6c7bc75fd424ee2e25917f78d7bfd14ebb55b",
+   "src": "clips/sharedassets1_473_Pose_Eye_Embarrassed.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra101",
+   "name": "Pose Eye Happy",
+   "id": "sharedassets1.assets:474",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Happy",
+   "sha": "abd4a3005d3afa1c0e00ef42c7762b76b10d660b4e3278573fa5de8e28a20dc9",
+   "src": "clips/sharedassets1_474_Pose_Eye_Happy.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra102",
+   "name": "Pose Eye Look Away",
+   "id": "sharedassets1.assets:475",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Look Away",
+   "sha": "a3ddeeb9adcdad71133ef91915c5ebe8ea5eaa6dede7df89a8edea8f53cf189c",
+   "src": "clips/sharedassets1_475_Pose_Eye_Look_Away.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra103",
+   "name": "Pose Eye Neutral",
+   "id": "sharedassets1.assets:476",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Neutral",
+   "sha": "05c79da91bb7544b24c4a314d8b2ee109bf29c5b6c77aaaf27baddff5b5c831b",
+   "src": "clips/sharedassets1_476_Pose_Eye_Neutral.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra104",
+   "name": "Pose Eye Sad",
+   "id": "sharedassets1.assets:477",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Sad",
+   "sha": "381f6241f19bc877af0f2e4319a38d53c63ada10cff84d27c5c8ad092d344402",
+   "src": "clips/sharedassets1_477_Pose_Eye_Sad.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra105",
+   "name": "Pose Eye Squint",
+   "id": "sharedassets1.assets:478",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Squint",
+   "sha": "f05768e5f59766cd186e26b230691d0e5da972e5898fa3de4d97259b5fbd51b6",
+   "src": "clips/sharedassets1_478_Pose_Eye_Squint.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra106",
+   "name": "Pose Eye Surprised",
+   "id": "sharedassets1.assets:479",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Surprised",
+   "sha": "4b3c9063818e092470fa012e67d1bba578c64d299677316c0e1aa9d8c370698d",
+   "src": "clips/sharedassets1_479_Pose_Eye_Surprised.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra107",
+   "name": "Pose Eye Wink",
+   "id": "sharedassets1.assets:480",
+   "category": "拍照与表情姿势",
+   "state": "Pose Eye Close | Pose Eye Wink",
+   "sha": "5c171daf7e7eaf3f2846fe55f011cc90e4f53e1dea25251ffbb5f4807a7895a2",
+   "src": "clips/sharedassets1_480_Pose_Eye_Wink.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra108",
+   "name": "Pose Mouth Angry",
+   "id": "sharedassets1.assets:481",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Angry",
+   "sha": "067750bb7feb39134e5c86fc222f96764792a3ddfc93426c607baff4d13a3cbc",
+   "src": "clips/sharedassets1_481_Pose_Mouth_Angry.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra109",
+   "name": "Pose Mouth Big O",
+   "id": "sharedassets1.assets:482",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Big O",
+   "sha": "32707c64ba508186dd451439a2b88adb5c3e67f7917fd49ac3f884dfbceff722",
+   "src": "clips/sharedassets1_482_Pose_Mouth_Big_O.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra110",
+   "name": "Pose Mouth Grin",
+   "id": "sharedassets1.assets:483",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Grin",
+   "sha": "8e684743874e465c156d532b5a38699cbfad4c89e310ccbc496e4f373d6ad092",
+   "src": "clips/sharedassets1_483_Pose_Mouth_Grin.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra111",
+   "name": "Pose Mouth Neutral",
+   "id": "sharedassets1.assets:484",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Neutral",
+   "sha": "cdef8c9713b510442b484b79b7336e075f8610fbd909eaf38117a8a8016f7bf8",
+   "src": "clips/sharedassets1_484_Pose_Mouth_Neutral.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra112",
+   "name": "Pose Mouth O",
+   "id": "sharedassets1.assets:485",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth O",
+   "sha": "3d9f8e5efa67117c0d793305809423e6a427e1be55e1eb037837162583c9cb31",
+   "src": "clips/sharedassets1_485_Pose_Mouth_O.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra113",
+   "name": "Pose Mouth Open Smile",
+   "id": "sharedassets1.assets:486",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Open Smile",
+   "sha": "aad9bacbbde6e9d50189e9b6f488c821ff26bffb877b3d747a469d502357070e",
+   "src": "clips/sharedassets1_486_Pose_Mouth_Open_Smile.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra114",
+   "name": "Pose Mouth Open",
+   "id": "sharedassets1.assets:487",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Open",
+   "sha": "46b077a37ef47d0a1f3894a7a45a00077b07dea20fe14ce8e8cc0ac11958499a",
+   "src": "clips/sharedassets1_487_Pose_Mouth_Open.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra115",
+   "name": "Pose Mouth Smile",
+   "id": "sharedassets1.assets:488",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Happy | Pose Mouth Smile",
+   "sha": "6c5ee0b28b245fee2054bd529bdadd92139036927dfc70ad297a4fb9964e9068",
+   "src": "clips/sharedassets1_488_Pose_Mouth_Smile.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra116",
+   "name": "Pose Mouth Tongue Out",
+   "id": "sharedassets1.assets:489",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Tongue Put | Pose Mouth Tongue Out",
+   "sha": "c8724f6fe75306a85d3c40cb9790851a4e3edce19393c9a02a115330666612bd",
+   "src": "clips/sharedassets1_489_Pose_Mouth_Tongue_Out.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra117",
+   "name": "Pose Mouth Tongue Up",
+   "id": "sharedassets1.assets:490",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Tongue Up",
+   "sha": "cf8ac50364699ac02f1adcc440b9de0cb8832e5222dc23672d3f4e8ed04ca06e",
+   "src": "clips/sharedassets1_490_Pose_Mouth_Tongue_Up.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra118",
+   "name": "Pose Mouth Weak Grin",
+   "id": "sharedassets1.assets:491",
+   "category": "拍照与表情姿势",
+   "state": "Pose Mouth Weak Smile | Pose Mouth Weak Grin",
+   "sha": "65351371ab6e5276660eccf2d0cd43101407a3ed62dc57f8d99bac187d8f7a26",
+   "src": "clips/sharedassets1_491_Pose_Mouth_Weak_Grin.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra119",
+   "name": "Lay Down Idle Begin",
+   "id": "sharedassets1.assets:492",
+   "category": "床铺与休息",
+   "state": "Stand To Lay",
+   "sha": "b732ec9a60aff9927f657b2fbd1dfe9bd2e52337bd3d40becab9f2295bab0c64",
+   "src": "clips/sharedassets1_492_Lay_Down_Idle_Begin.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra120",
+   "name": "Lay Down Idle End",
+   "id": "sharedassets1.assets:493",
+   "category": "床铺与休息",
+   "state": "Lay Down Idle End",
+   "sha": "17b7e02d42876804198e45d98c64ee65364b4998422ad886b4a24c45407684d1",
+   "src": "clips/sharedassets1_493_Lay_Down_Idle_End.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra121",
+   "name": "Lay Down Idle",
+   "id": "sharedassets1.assets:494",
+   "category": "床铺与休息",
+   "state": "Lay Down Idle",
+   "sha": "1afe9d62a32ea1a5723d379701730747326b422d4bbb8598d60923493421ca1f",
+   "src": "clips/sharedassets1_494_Lay_Down_Idle.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra122",
+   "name": "Lay Down Masturbate End",
+   "id": "sharedassets1.assets:495",
+   "category": "特殊互动",
+   "state": "Lay Down Masturbate End 0",
+   "sha": "302d8b12504189795ae0f5fdedb0eeda8ab0db0c4d2c7510cdc503fe06a2d108",
+   "src": "clips/sharedassets1_495_Lay_Down_Masturbate_End.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra123",
+   "name": "Lay Down Masturbate Start Both",
+   "id": "sharedassets1.assets:496",
+   "category": "特殊互动",
+   "state": "Lay Down Masturbate Start | Lay Down Masturbate End",
+   "sha": "a373a6bfcd013ab30aafe0402acd8b9638b62a627585e307145407c41f1cef6b",
+   "src": "clips/sharedassets1_496_Lay_Down_Masturbate_Start_Both.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra124",
+   "name": "Lay Down Masturbate",
+   "id": "sharedassets1.assets:497",
+   "category": "特殊互动",
+   "state": "Lay Down Masturbate",
+   "sha": "2ee9bf13dedaea7c075f42254d538a6dbd4b3554bb5d56e4ef4aea83492f0241",
+   "src": "clips/sharedassets1_497_Lay_Down_Masturbate.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra125",
+   "name": "Lay Down Sleep To Stand",
+   "id": "sharedassets1.assets:498",
+   "category": "床铺与休息",
+   "state": "Lay Sleep Stand",
+   "sha": "ea4149746f361dabc05d6c48ba87a9418b6af56d64f6e8709ef286503a6b9967",
+   "src": "clips/sharedassets1_498_Lay_Down_Sleep_To_Stand.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra126",
+   "name": "Lay Down To Lay Sleep Both",
+   "id": "sharedassets1.assets:499",
+   "category": "床铺与休息",
+   "state": "Lay Sleep Start | Lay Sleep End",
+   "sha": "0e9f0a0f4d73f97a5178f88f956bf2ebaddf7884461b8a12f98295044f4a70b2",
+   "src": "clips/sharedassets1_499_Lay_Down_To_Lay_Sleep_Both.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra127",
+   "name": "Stretch",
+   "id": "sharedassets1.assets:500",
+   "category": "待机与伸展",
+   "state": "Stretch | Rand_Idle_Shoulder",
+   "sha": "cb031461c5a405390a892b2195a44a1ebed411493f8015f96219e4dd51595464",
+   "src": "clips/sharedassets1_500_Stretch.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra128",
+   "name": "TestAnim2",
+   "id": "sharedassets1.assets:501",
+   "category": "其他角色动作",
+   "state": "Scene 0",
+   "sha": "6d96c209f33bcebf6953136a40da410d59566da61e0f21d9a78920e87b9fb95c",
+   "src": "clips/sharedassets1_501_TestAnim2.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra129",
+   "name": "UnblockIdle",
+   "id": "sharedassets1.assets:502",
+   "category": "待机与伸展",
+   "state": "UnblockIdle 0",
+   "sha": "e81ba38868f65c6849f77ea8c6d4f15ceb4bac0c1639179977ff9ad4740add86",
+   "src": "clips/sharedassets1_502_UnblockIdle.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra130",
+   "name": "Vibrator",
+   "id": "sharedassets1.assets:503",
+   "category": "特殊互动",
+   "state": "Vibrator",
+   "sha": "609be7397b28e4756c503e1b7399f79c212ca5168e73c3d43692ebb87ea89a71",
+   "src": "clips/sharedassets1_503_Vibrator.bin",
+   "bindings": [
+    1,
+    4,
+    137
+   ],
+   "zCurve": [
+    -22.45195770263672,
+    2.80649471282959,
+    0.0,
+    -0.006099999882280827
+   ],
+   "unmappedPath": 3550333036
+  },
+  {
+   "slot": "smextra131",
+   "name": "Walk_N",
+   "id": "sharedassets1.assets:504",
+   "category": "行走与跑动",
+   "state": "Idle Walk Run Blend | StandardBlendTree",
+   "sha": "e5c44b38b7e44da528caba35b619182f3011cf653a9af1351220870b45f27447",
+   "src": "clips/sharedassets1_504_Walk_N.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra132",
+   "name": "Yawn",
+   "id": "sharedassets1.assets:505",
+   "category": "待机与伸展",
+   "state": "Yawn | Yawn 0",
+   "sha": "8e1a6841df79c6e3eb85746f5d39e82894ee225e2bb43dcb18f86e22b96b503d",
+   "src": "clips/sharedassets1_505_Yawn.bin",
+   "bindings": [
+    137
+   ]
+  },
+  {
+   "slot": "smextra133",
+   "name": "UNIdle",
+   "id": "sharedassets1.assets:506",
+   "category": "待机与伸展",
+   "state": "StandardBlendTree",
+   "sha": "31da4b95f375f6b1b6f3712eb1178862e1e7d86949f98e8d2070b1c898cfa04b",
+   "src": "clips/sharedassets1_506_UNIdle.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra134",
+   "name": "rig_a_loco_jog_Loop",
+   "id": "sharedassets1.assets:507",
+   "category": "行走与跑动",
+   "state": "StandardBlendTree 0 | First Person",
+   "sha": "8df491c38666ea05e2b97241109163c363012c4e1704c3bb32ab3974dbc69539",
+   "src": "clips/sharedassets1_507_rig_a_loco_jog_Loop.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra135",
+   "name": "ChairEdgeLoop",
+   "id": "sharedassets1.assets:508",
+   "category": "特殊互动",
+   "state": "ChairEdgeLoop",
+   "sha": "b0ac761be09a70d202efd788ee32c113d300d4e84bae43e7749104fc9c367cb1",
+   "src": "clips/sharedassets1_508_ChairEdgeLoop.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra136",
+   "name": "ChairRubFinishFrame",
+   "id": "sharedassets1.assets:509",
+   "category": "特殊互动",
+   "state": "Scene 1 | ChairRubFinishFrame",
+   "sha": "69c4a7ff4264eb8ad55bd6f6eb5ea21444bb988104ac7920723ecd40cb313fb4",
+   "src": "clips/sharedassets1_509_ChairRubFinishFrame.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra137",
+   "name": "ChairRubFinished",
+   "id": "sharedassets1.assets:510",
+   "category": "特殊互动",
+   "state": "ChairRubFinishFrame | ChairRubFinished",
+   "sha": "97239b72e8341fe5404acba855979bbe3e11cfdb827e7dcd85ddad5836bc8d25",
+   "src": "clips/sharedassets1_510_ChairRubFinished.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra138",
+   "name": "ChairRubSitDown",
+   "id": "sharedassets1.assets:511",
+   "category": "特殊互动",
+   "state": "ChairRubSitDown",
+   "sha": "e1a1717a5488114ca6e0e7eee13748b97a185617ac1e06e823f571c2d6cd9d8a",
+   "src": "clips/sharedassets1_511_ChairRubSitDown.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra139",
+   "name": "ClitRub",
+   "id": "sharedassets1.assets:512",
+   "category": "特殊互动",
+   "state": "ClitRub",
+   "sha": "3447b09997b21e07f0fd58a0146f06c0c0df16809159a2c5fcdb457eb9b9a7d4",
+   "src": "clips/sharedassets1_512_ClitRub.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra140",
+   "name": "ClitRubFinished",
+   "id": "sharedassets1.assets:513",
+   "category": "特殊互动",
+   "state": "ClitRubFinished | Orgasm",
+   "sha": "7d569d26f9c9bf1803a36b66394201a79e76a326fc583138e5cf0d537e3ffa14",
+   "src": "clips/sharedassets1_513_ClitRubFinished.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra141",
+   "name": "ClitRubFinishedFrame",
+   "id": "sharedassets1.assets:514",
+   "category": "特殊互动",
+   "state": "Orgasm Frame",
+   "sha": "3bc4c8884c2472bda0c2d60db79f172b3c2e73cdfb52c45d67469e1ad68f4013",
+   "src": "clips/sharedassets1_514_ClitRubFinishedFrame.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra142",
+   "name": "Dildo Finish",
+   "id": "sharedassets1.assets:515",
+   "category": "特殊互动",
+   "state": "Dildo Finish",
+   "sha": "8a4f50b215a4a1ed217185aab096817d55462016ca8c31071c18789b5eafdd56",
+   "src": "clips/sharedassets1_515_Dildo_Finish.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra143",
+   "name": "Dildo Loop",
+   "id": "sharedassets1.assets:516",
+   "category": "特殊互动",
+   "state": "Dildo Loop",
+   "sha": "cba3ea18f57a8791097cfe4a1e03e4b818d10e8b2f9ef38a8ff1ead7ba75afa8",
+   "src": "clips/sharedassets1_516_Dildo_Loop.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra144",
+   "name": "Dildo Sit",
+   "id": "sharedassets1.assets:517",
+   "category": "特殊互动",
+   "state": "Dildo Sit",
+   "sha": "b0173da2f9f61da25b060e5ed0d2f608f43de973d8f0006cead339de556c90d3",
+   "src": "clips/sharedassets1_517_Dildo_Sit.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra145",
+   "name": "Left Hand Cover",
+   "id": "sharedassets1.assets:518",
+   "category": "遮挡与手部",
+   "state": "Left Hand Cover",
+   "sha": "53641c7eb758210bf66fa77d891b5586ee599a01204d93b4f3202c8bb81a80b1",
+   "src": "clips/sharedassets1_518_Left_Hand_Cover.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra146",
+   "name": "MasturbateEnd",
+   "id": "sharedassets1.assets:519",
+   "category": "特殊互动",
+   "state": "MasturbateEnd 0 | MasturbateEnd",
+   "sha": "7b6d5f46fbd805b402605b0753c18723719b101e82423aad38cb0ded8640bd7d",
+   "src": "clips/sharedassets1_519_MasturbateEnd.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra147",
+   "name": "MasturbateEndFrame",
+   "id": "sharedassets1.assets:520",
+   "category": "特殊互动",
+   "state": "MasturbateEndFrame",
+   "sha": "506d73fc02b2ff9525050bba05f56943acc008f0c39e52ff9fd956236fa53c63",
+   "src": "clips/sharedassets1_520_MasturbateEndFrame.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra148",
+   "name": "MasturbateLoop",
+   "id": "sharedassets1.assets:521",
+   "category": "特殊互动",
+   "state": "MasturbateLoop",
+   "sha": "b82ed67d61b79c4cabcb2ad101dbc6dac32628e97dfbe553283021503fbce0f9",
+   "src": "clips/sharedassets1_521_MasturbateLoop.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra149",
+   "name": "NewDildoFinish",
+   "id": "sharedassets1.assets:522",
+   "category": "特殊互动",
+   "state": "NewDildoFinish | Dildo Loop",
+   "sha": "de040c2113ab53b3fa3526077bdbda5a03c7e4eaf336e6120699ea01875e643c",
+   "src": "clips/sharedassets1_522_NewDildoFinish.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra150",
+   "name": "NewDildoLoop",
+   "id": "sharedassets1.assets:523",
+   "category": "特殊互动",
+   "state": "NewDildoLoop",
+   "sha": "cbb0016e589e3ac7148cc5694a959668e72a036484d49f56bcd1b97c27307507",
+   "src": "clips/sharedassets1_523_NewDildoLoop.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra151",
+   "name": "NewDildoSit",
+   "id": "sharedassets1.assets:524",
+   "category": "特殊互动",
+   "state": "NewDildoSit",
+   "sha": "13704ebbabb7b9c128e262b3e6d3204511d982f8630345c0d99b89141ab0f100",
+   "src": "clips/sharedassets1_524_NewDildoSit.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra152",
+   "name": "Orgasm Frame",
+   "id": "sharedassets1.assets:525",
+   "category": "特殊互动",
+   "state": "Orgasm Frame",
+   "sha": "c24fc947efe4832361634e51dd70d750f36525a65f800a6df7bb5fe55f5a347e",
+   "src": "clips/sharedassets1_525_Orgasm_Frame.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra153",
+   "name": "Orgasm",
+   "id": "sharedassets1.assets:526",
+   "category": "特殊互动",
+   "state": "Orgasm",
+   "sha": "3fff2a4b9f97860881e01401936cc53e6ad95d7dede9c6a980db279dff164731",
+   "src": "clips/sharedassets1_526_Orgasm.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra154",
+   "name": "Pee Hold",
+   "id": "sharedassets1.assets:527",
+   "category": "如厕",
+   "state": "Pee Idle",
+   "sha": "40e0f17fa4f8da5b48062f2ed415a3268b4bb23cc556567b5e8d3146fe9c54bd",
+   "src": "clips/sharedassets1_527_Pee_Hold.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra155",
+   "name": "Squat Pee End Fixed",
+   "id": "sharedassets1.assets:528",
+   "category": "如厕",
+   "state": "Squat Pee End Fixed",
+   "sha": "d6008625d2cac9784c66de38db2a893580797c63603166fd1e8bfe7f6e70d35e",
+   "src": "clips/sharedassets1_528_Squat_Pee_End_Fixed.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra156",
+   "name": "Squat Pee Loop Extended",
+   "id": "sharedassets1.assets:529",
+   "category": "如厕",
+   "state": "Squat Pee Loop Extended",
+   "sha": "6a00cdc64b6f180f02a71530bb482cdb47ccda61c33b2f5694375822b384a636",
+   "src": "clips/sharedassets1_529_Squat_Pee_Loop_Extended.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra157",
+   "name": "Squat Pee Start",
+   "id": "sharedassets1.assets:530",
+   "category": "如厕",
+   "state": "Stand Pee Start Fixed | Stand Pee Start Fixed 0 | Squat Pee Start",
+   "sha": "ad424ae61db4886b32131a4fee47a8bac996b936010938a8b6b486178fb94ccb",
+   "src": "clips/sharedassets1_530_Squat_Pee_Start.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra158",
+   "name": "StandPeeEnd",
+   "id": "sharedassets1.assets:531",
+   "category": "如厕",
+   "state": "StandPeeEnd | StandPeeEnd 0 | Uri_1_End",
+   "sha": "b36349312cbc638763b3818a848d44ea8ef829ce5675fb81974f6c2ab26daf94",
+   "src": "clips/sharedassets1_531_StandPeeEnd.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra159",
+   "name": "StandPeeLoop",
+   "id": "sharedassets1.assets:532",
+   "category": "如厕",
+   "state": "StandPeeLoop | Uri_1_Loop",
+   "sha": "c44477d09207fa2c5c5d860fda51e08a9c1dc62a5ea260f797cbc8c95d23060a",
+   "src": "clips/sharedassets1_532_StandPeeLoop.bin",
+   "bindings": [
+    4,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra160",
+   "name": "StandPeeStart",
+   "id": "sharedassets1.assets:533",
+   "category": "如厕",
+   "state": "StandPeeStart | Uri_1_Start",
+   "sha": "de4e5f054bac56e32f27c62e06d9533db8f0e3ef04d8a3cf6ae6fe06e3c4f114",
+   "src": "clips/sharedassets1_533_StandPeeStart.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra161",
+   "name": "pee loop",
+   "id": "sharedassets1.assets:534",
+   "category": "如厕",
+   "state": "pee loop",
+   "sha": "1609adf6f1511a221be707d39787f8ea3a8304cbb40de5dca9b97884587d0e3a",
+   "src": "clips/sharedassets1_534_pee_loop.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra162",
+   "name": "pee start 1",
+   "id": "sharedassets1.assets:535",
+   "category": "如厕",
+   "state": "pee start 1",
+   "sha": "2947e7837c17881e21661f15d0751d9313174c0d6c0483b3e204640a685b923b",
+   "src": "clips/sharedassets1_535_pee_start_1.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra163",
+   "name": "pee start",
+   "id": "sharedassets1.assets:536",
+   "category": "如厕",
+   "state": "pee start",
+   "sha": "3ea140909ee195e052613167ed6d6b0a099a0545d1ac75c8039ef964b58ba7eb",
+   "src": "clips/sharedassets1_536_pee_start.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra164",
+   "name": "Bed Wake Up New",
+   "id": "sharedassets1.assets:539",
+   "category": "床铺与休息",
+   "state": "Lay Down Sleep To Stand",
+   "sha": "fe072889709423d6288fbcb2ae8c111b6ca3f7e1bf8eacb4f13f8741e7fb7a29",
+   "src": "clips/sharedassets1_539_Bed_Wake_Up_New.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra165",
+   "name": "Casual Sit",
+   "id": "sharedassets1.assets:541",
+   "category": "坐下与起身",
+   "state": "Casual Sit | Sit Loop",
+   "sha": "d37bf96a266f85fe9ebc35ed5556eebdb8a9810115cf69804c26737a28181de1",
+   "src": "clips/sharedassets1_541_Casual_Sit.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra166",
+   "name": "Caught",
+   "id": "sharedassets1.assets:542",
+   "category": "被发现",
+   "state": "Caught",
+   "sha": "26005a7b51fa05542deecb69774c6c302e70ba1f43b357e3ff64f1a722443baf",
+   "src": "clips/sharedassets1_542_Caught.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra167",
+   "name": "Chair Masturbation Fast",
+   "id": "sharedassets1.assets:543",
+   "category": "特殊互动",
+   "state": "Chair Masturbation Fast 0 | ChairMasturbation",
+   "sha": "265e52f4fc0a21365a3a20cce7041efdc64233d87661ae9ba836f20836158da7",
+   "src": "clips/sharedassets1_543_Chair_Masturbation_Fast.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra168",
+   "name": "Chair Masturbation Finish",
+   "id": "sharedassets1.assets:544",
+   "category": "特殊互动",
+   "state": "Chair Masturbation Finish",
+   "sha": "165fa3b739981ed98e81fba1348103dbcb1dfbd4405f59429a7eefdfd661f0ac",
+   "src": "clips/sharedassets1_544_Chair_Masturbation_Finish.bin",
+   "bindings": [
+    1,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra169",
+   "name": "Chair Masturbation Start",
+   "id": "sharedassets1.assets:545",
+   "category": "特殊互动",
+   "state": "Chair Masturbation Start | Chair Masturbation End",
+   "sha": "7ba3a598ebef422568927f7b492609965382ca254cd415bf1ff2db347b08b7c6",
+   "src": "clips/sharedassets1_545_Chair_Masturbation_Start.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra170",
+   "name": "Chair Masturbation",
+   "id": "sharedassets1.assets:546",
+   "category": "特殊互动",
+   "state": "Chair Masturbation | ChairMasturbation",
+   "sha": "26ded32419c7d7bb4b61dde007bcecc55faef4383cd4a9a63d9bfe8a399260b0",
+   "src": "clips/sharedassets1_546_Chair_Masturbation.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra171",
+   "name": "Chair Pee End",
+   "id": "sharedassets1.assets:547",
+   "category": "如厕",
+   "state": "Chair Pee End",
+   "sha": "e61eecd738cca356557c893cd6850fab2ef6667326f8717efe2a723863d0bc51",
+   "src": "clips/sharedassets1_547_Chair_Pee_End.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra172",
+   "name": "Chair Pee Start",
+   "id": "sharedassets1.assets:548",
+   "category": "如厕",
+   "state": "Chair Pee Start",
+   "sha": "1ad6f4514cb6e7ac8b41562495f7bff69fffb31350c2197c9f0c129084a024df",
+   "src": "clips/sharedassets1_548_Chair_Pee_Start.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra173",
+   "name": "Chair Pee",
+   "id": "sharedassets1.assets:549",
+   "category": "如厕",
+   "state": "Chair Pee",
+   "sha": "2e1383833baaefc2694b315add35101144610636f97693ddd1746dbc35e3dda0",
+   "src": "clips/sharedassets1_549_Chair_Pee.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra174",
+   "name": "Creep Walk Hands Down",
+   "id": "sharedassets1.assets:550",
+   "category": "蹲伏与潜行",
+   "state": "Creep Walk Hands Down | StandardBlendTree 0 | First Person",
+   "sha": "2ad90e2ebccbd10e95acd96a061e8ab9a92a4fea99c08aad92ee571a3f286cd8",
+   "src": "clips/sharedassets1_550_Creep_Walk_Hands_Down.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra175",
+   "name": "Crouch 2",
+   "id": "sharedassets1.assets:551",
+   "category": "蹲伏与潜行",
+   "state": "CrawlingBlendTree",
+   "sha": "9fdad5ee231fa249d3aa6a18a7edfef9fccbf9f132d480e4c5ded59f54c7b246",
+   "src": "clips/sharedassets1_551_Crouch_2.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra176",
+   "name": "Crouch Walk New",
+   "id": "sharedassets1.assets:552",
+   "category": "蹲伏与潜行",
+   "state": "Crouch Walk New | Crouch Walk New 0 | CrawlingBlendTree",
+   "sha": "4f65dfaa874284d057e262202f7a27a5bf293951df74ed6d063d9abee56b1059",
+   "src": "clips/sharedassets1_552_Crouch_Walk_New.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra177",
+   "name": "Dildo Place",
+   "id": "sharedassets1.assets:553",
+   "category": "特殊互动",
+   "state": "Dildo Place",
+   "sha": "33654b82450123fa94d3969bd3f828b8f792c375f1d667320a5e6a99d9d14ffc",
+   "src": "clips/sharedassets1_553_Dildo_Place.bin",
+   "bindings": [
+    1,
+    95
+   ],
+   "handKeys": [
+    {
+     "time": 0.0,
+     "active": false
+    },
+    {
+     "time": 0.01666666753590107,
+     "active": true
+    },
+    {
+     "time": 1.7666666507720947,
+     "active": false
+    }
+   ]
+  },
+  {
+   "slot": "smextra178",
+   "name": "Dildo Take",
+   "id": "sharedassets1.assets:554",
+   "category": "特殊互动",
+   "state": "Dildo Take",
+   "sha": "b46da20260149c484e8391e66d1278d841ab41b636b8cf77282d2a84974a8bf5",
+   "src": "clips/sharedassets1_554_Dildo_Take.bin",
+   "bindings": [
+    1,
+    95
+   ],
+   "handKeys": [
+    {
+     "time": 0.0,
+     "active": false
+    },
+    {
+     "time": 0.01666666753590107,
+     "active": true
+    },
+    {
+     "time": 1.7666666507720947,
+     "active": false
+    }
+   ]
+  },
+  {
+   "slot": "smextra179",
+   "name": "Dog Pee Begin",
+   "id": "sharedassets1.assets:555",
+   "category": "如厕",
+   "state": "Dog Pee Begin | Uri_Crouch_Start",
+   "sha": "bace264e763de0b019b1fb4debac22aa60eae76fb77e4a8c66612a9e78940638",
+   "src": "clips/sharedassets1_555_Dog_Pee_Begin.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra180",
+   "name": "Dog Pee End",
+   "id": "sharedassets1.assets:556",
+   "category": "如厕",
+   "state": "Dog Pee End | Uri_Crouch_End",
+   "sha": "cd19d311bae64a1b41889ec7a8a01484c1976aa4c2a838c8ac97b6a7cab57fa0",
+   "src": "clips/sharedassets1_556_Dog_Pee_End.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra181",
+   "name": "Dog Pee",
+   "id": "sharedassets1.assets:557",
+   "category": "如厕",
+   "state": "Dog Pee | Uri_Crouch_Loop",
+   "sha": "6314cbd2ff05dd7a1e0ae3e23e386c4eea77d28bb01988d5984f4050654cca0f",
+   "src": "clips/sharedassets1_557_Dog_Pee.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra182",
+   "name": "NewIdleUmotion",
+   "id": "sharedassets1.assets:563",
+   "category": "待机与伸展",
+   "state": "NewIdleUmotion | Idle | StandardBlendTree 0 | First Person",
+   "sha": "ac5e606d7457e733d1179a28829a4b4111d854e757baaf15fb185f705c98d07b",
+   "src": "clips/sharedassets1_563_NewIdleUmotion.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra183",
+   "name": "Bed Wake Up",
+   "id": "sharedassets1.assets:565",
+   "category": "床铺与休息",
+   "state": "Bed Wake Up",
+   "sha": "71175452a513d29c0508ff9b4a1394295c2994e4f2b3cc533da84d1e63d89849",
+   "src": "clips/sharedassets1_565_Bed_Wake_Up.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra184",
+   "name": "Phone in-out",
+   "id": "sharedassets1.assets:566",
+   "category": "手机",
+   "state": "Phone in-out",
+   "sha": "becd113912132323d6d9ad889b634944c63951ee6dd4a4214c15347b1f9f90ee",
+   "src": "clips/sharedassets1_566_Phone_in-out.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra185",
+   "name": "Phone holding",
+   "id": "sharedassets1.assets:567",
+   "category": "手机",
+   "state": "Phone holding",
+   "sha": "cffc5484670e1bd23216181f3e97d4a06cd1e1fd314a91613d1989ba29431ea0",
+   "src": "clips/sharedassets1_567_Phone_holding.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra186",
+   "name": "Breast Cover Flat",
+   "id": "sharedassets1.assets:568",
+   "category": "遮挡与手部",
+   "state": "Breast Cover Blend Tree",
+   "sha": "98ac228eaf50c0c6fafec26400c1ff6d39e5dd1c9bc0b224eadcdf38578901f9",
+   "src": "clips/sharedassets1_568_Breast_Cover_Flat.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra187",
+   "name": "Breast Cover Large",
+   "id": "sharedassets1.assets:569",
+   "category": "遮挡与手部",
+   "state": "Breast Cover Blend Tree",
+   "sha": "055dff0b6a9c9c2e7da1917aaf981b058a0bd1e573121a5909b8f1c431d2d3c2",
+   "src": "clips/sharedassets1_569_Breast_Cover_Large.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra188",
+   "name": "Breast Cupping Flat",
+   "id": "sharedassets1.assets:570",
+   "category": "遮挡与手部",
+   "state": "Breast Cup Blend Tree",
+   "sha": "85b37e412f9872dd2a7a46de979b6dcb88cd97ed16b3c985733f373cb614bc1f",
+   "src": "clips/sharedassets1_570_Breast_Cupping_Flat.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra189",
+   "name": "Breast Cupping Large",
+   "id": "sharedassets1.assets:571",
+   "category": "遮挡与手部",
+   "state": "Breast Cup Blend Tree",
+   "sha": "d3360a89ed58599bfce611bcecff716d634eeff54afc1ffae95e16c0a1b21065",
+   "src": "clips/sharedassets1_571_Breast_Cupping_Large.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra190",
+   "name": "Breast Cupping Medium",
+   "id": "sharedassets1.assets:572",
+   "category": "遮挡与手部",
+   "state": "Breast Cup Blend Tree",
+   "sha": "f332632bf79c4049d7b3c1a2594d0f7e17a7cbd7e0b22e2aaf1b12f86d47d8bd",
+   "src": "clips/sharedassets1_572_Breast_Cupping_Medium.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra191",
+   "name": "Breasts Cover Medium",
+   "id": "sharedassets1.assets:573",
+   "category": "遮挡与手部",
+   "state": "Breast Cover Blend Tree",
+   "sha": "2f0f713ada49addcd78415b37a3342a67837a054b447c768f3a60f5fa1db3a52",
+   "src": "clips/sharedassets1_573_Breasts_Cover_Medium.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra192",
+   "name": "Crouch Bushes Idle",
+   "id": "sharedassets1.assets:574",
+   "category": "蹲伏与潜行",
+   "state": "CrawlingBlendTree | Crouch Bushes Idle",
+   "sha": "505dc78ad0404a2201661f50e487032282a112c8d5250d24fccf77d924ca1d43",
+   "src": "clips/sharedassets1_574_Crouch_Bushes_Idle.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra193",
+   "name": "Crouch Bushes Walk",
+   "id": "sharedassets1.assets:575",
+   "category": "蹲伏与潜行",
+   "state": "CrawlingBlendTree | Crouch Bushes Walk",
+   "sha": "59479f0d92b61700b7ceb15782dad4dd86af24125929e4a3bea0eb3c1434a19d",
+   "src": "clips/sharedassets1_575_Crouch_Bushes_Walk.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra194",
+   "name": "Hold Phone Landscape Transition",
+   "id": "sharedassets1.assets:579",
+   "category": "手机",
+   "state": "Hold Phone Landscape Transition | Hold Phone Landscape Transition Reverse",
+   "sha": "85859638421f72cf321636506b95ff14a7fc73166868a5637a490ab066c428f8",
+   "src": "clips/sharedassets1_579_Hold_Phone_Landscape_Transition.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra195",
+   "name": "Hold Phone Loop",
+   "id": "sharedassets1.assets:580",
+   "category": "手机",
+   "state": "Hold Phone Loop",
+   "sha": "74e5f33f355d35b961e346d1f083d90a3a54bafe82b07c957b0cd329391ea56e",
+   "src": "clips/sharedassets1_580_Hold_Phone_Loop.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra196",
+   "name": "Hold Phone",
+   "id": "sharedassets1.assets:581",
+   "category": "手机",
+   "state": "Hold Phone | Hold Phone Reversed",
+   "sha": "1c421ef1f94c5f6c71d9870b856b770b59873079405dfa17bc4bf46395e9b2a2",
+   "src": "clips/sharedassets1_581_Hold_Phone.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra197",
+   "name": "New Squat Pee End",
+   "id": "sharedassets1.assets:582",
+   "category": "如厕",
+   "state": "Uri_2_End",
+   "sha": "efed270a09d0ea5e0c687f47e7e859b8d0fb7092dde812d89319af68e45a6b85",
+   "src": "clips/sharedassets1_582_New_Squat_Pee_End.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra198",
+   "name": "New Squat Pee Start",
+   "id": "sharedassets1.assets:583",
+   "category": "如厕",
+   "state": "Uri_2_Start",
+   "sha": "b161b84d1fc4a83a3d69d5238857cc08bbb9d1031515d099d1f580ed56544563",
+   "src": "clips/sharedassets1_583_New_Squat_Pee_Start.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra199",
+   "name": "New Squat Pee",
+   "id": "sharedassets1.assets:584",
+   "category": "如厕",
+   "state": "Uri_2_Loop",
+   "sha": "7b4f81379b00328d81db1d650520fa0721dd49eecff4445cb45bd822221c947d",
+   "src": "clips/sharedassets1_584_New_Squat_Pee.bin",
+   "bindings": [
+    4,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra200",
+   "name": "Photo Arm Against Self",
+   "id": "sharedassets1.assets:585",
+   "category": "拍照与表情姿势",
+   "state": "Photo Arm Against Self",
+   "sha": "1e37f773748aa0d33a69fa84c3130b67244bf6936015973f1a2d254614ef9808",
+   "src": "clips/sharedassets1_585_Photo_Arm_Against_Self.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra201",
+   "name": "Photo Arm Back",
+   "id": "sharedassets1.assets:586",
+   "category": "拍照与表情姿势",
+   "state": "Photo Arm Back",
+   "sha": "755bd79c6f6c5876c2ae27093ed0e72c01c1d7f544f1cf57ddc97b2d6f68103a",
+   "src": "clips/sharedassets1_586_Photo_Arm_Back.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra202",
+   "name": "Photo Arm Covering Face",
+   "id": "sharedassets1.assets:587",
+   "category": "拍照与表情姿势",
+   "state": "Photo Arm Covering Face",
+   "sha": "50f593f46efece321e2b4bf082df71201f57f5b70d3e3aa9f96a30b6e1c4fa17",
+   "src": "clips/sharedassets1_587_Photo_Arm_Covering_Face.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra203",
+   "name": "Photo Arm Holding Up",
+   "id": "sharedassets1.assets:588",
+   "category": "拍照与表情姿势",
+   "state": "Photo Arm Holding Up",
+   "sha": "aec7ca6258bee2256aae55a71e9a4bc954ad073d6d59bc0b869e559f359413d7",
+   "src": "clips/sharedassets1_588_Photo_Arm_Holding_Up.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra204",
+   "name": "Photo Body Bend Over Wide",
+   "id": "sharedassets1.assets:589",
+   "category": "拍照与表情姿势",
+   "state": "Photo Body Bend Over",
+   "sha": "4ace2d1dee740c9b554f2c3cd7cfac6c6a753006e2fefc791f074c47d500f249",
+   "src": "clips/sharedassets1_589_Photo_Body_Bend_Over_Wide.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra205",
+   "name": "Photo Body Kneel",
+   "id": "sharedassets1.assets:590",
+   "category": "拍照与表情姿势",
+   "state": "Photo Body Kneel",
+   "sha": "e124a2d0ce962e631ca23c5e97f9e97bb88937de60e76c093f7198a3b25322af",
+   "src": "clips/sharedassets1_590_Photo_Body_Kneel.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra206",
+   "name": "Photo Body Sitting",
+   "id": "sharedassets1.assets:591",
+   "category": "拍照与表情姿势",
+   "state": "Photo Body Sitting",
+   "sha": "ea63e7a442d09f2ee92797774e79931eaef50c5ca3bee99fa8fb8b170bbd061a",
+   "src": "clips/sharedassets1_591_Photo_Body_Sitting.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra207",
+   "name": "Photo Body Squat",
+   "id": "sharedassets1.assets:592",
+   "category": "拍照与表情姿势",
+   "state": "Photo Body Squat",
+   "sha": "08a6853fa42192641b4b61c152ed6765dd42379d02c5a8e92415ef6d2ab4b8dd",
+   "src": "clips/sharedassets1_592_Photo_Body_Squat.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra208",
+   "name": "Photo Hand Flat",
+   "id": "sharedassets1.assets:593",
+   "category": "拍照与表情姿势",
+   "state": "Photo Hand Flat",
+   "sha": "46aeeedfcdfa27a6d9f82253d45ff4996baef6a5786faa8a714a39e8a8ee8c54",
+   "src": "clips/sharedassets1_593_Photo_Hand_Flat.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra209",
+   "name": "Photo Hand Peace",
+   "id": "sharedassets1.assets:594",
+   "category": "拍照与表情姿势",
+   "state": "Photo Hand Peace",
+   "sha": "206bb128b55e79f30f2d6637fbedc57a046a0ca762b501be31aee179678846b1",
+   "src": "clips/sharedassets1_594_Photo_Hand_Peace.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra210",
+   "name": "Photo Hand Point",
+   "id": "sharedassets1.assets:595",
+   "category": "拍照与表情姿势",
+   "state": "Photo Hand Point",
+   "sha": "acdb8bd4c78a4c0a14d1b9440e1967cd579c47667006ffdd9056f2b67fc73361",
+   "src": "clips/sharedassets1_595_Photo_Hand_Point.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra211",
+   "name": "Sit To Stand",
+   "id": "sharedassets1.assets:601",
+   "category": "坐下与起身",
+   "state": "Sit To Stand",
+   "sha": "c2ccc9f7f834d6caf7651785eaccdc71ecae8a00d00da4d9b990d6ca67d6328e",
+   "src": "clips/sharedassets1_601_Sit_To_Stand.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra212",
+   "name": "Stand To Sit",
+   "id": "sharedassets1.assets:603",
+   "category": "坐下与起身",
+   "state": "Stand To Sit",
+   "sha": "54f5ec9c090aaf4b885576deaf6601d65e0664ceeb920186b2d6e8f6fcb26086",
+   "src": "clips/sharedassets1_603_Stand_To_Sit.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra213",
+   "name": "Standing Split",
+   "id": "sharedassets1.assets:604",
+   "category": "其他角色动作",
+   "state": "Standing Split",
+   "sha": "53cacde93d44b43d5444bb999150fe665a787b3187b8e919569a28a3b0456ae5",
+   "src": "clips/sharedassets1_604_Standing_Split.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra214",
+   "name": "Toy Masturbation Finish",
+   "id": "sharedassets1.assets:605",
+   "category": "特殊互动",
+   "state": "Toy Masturbation Finish | Dildo Finish",
+   "sha": "dc18ab877a349534027e6b104dc05c606b69744925a65365916c0b45549aca11",
+   "src": "clips/sharedassets1_605_Toy_Masturbation_Finish.bin",
+   "bindings": [
+    1,
+    4,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra215",
+   "name": "Toy Masturbation Start",
+   "id": "sharedassets1.assets:606",
+   "category": "特殊互动",
+   "state": "Dildo Sit",
+   "sha": "dfd403a929ff4511bca61886b12408fa3665e59aeb84aa49599d85d160557475",
+   "src": "clips/sharedassets1_606_Toy_Masturbation_Start.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra216",
+   "name": "Toy Masturbation",
+   "id": "sharedassets1.assets:607",
+   "category": "特殊互动",
+   "state": "Dildo Loop",
+   "sha": "833f50b2c6f4729ad9b79f237ba3b81027a780c0184089a78925b462b1c90d37",
+   "src": "clips/sharedassets1_607_Toy_Masturbation.bin",
+   "bindings": [
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra217",
+   "name": "UmotionStretch",
+   "id": "sharedassets1.assets:608",
+   "category": "待机与伸展",
+   "state": "UmotionStretch | Rand_Idle_Stretch",
+   "sha": "825cd8cbd774c7b05f077875e2cd99afe4e6f275ad9e93b0387259157b9100b7",
+   "src": "clips/sharedassets1_608_UmotionStretch.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra218",
+   "name": "Wall Dildo Finish",
+   "id": "sharedassets1.assets:609",
+   "category": "特殊互动",
+   "state": "Wall Dildo Finish",
+   "sha": "de97bc27aa13b6709ad8e2341bc10e4a0a6647ae4956652c7e50d3a90cfe284f",
+   "src": "clips/sharedassets1_609_Wall_Dildo_Finish.bin",
+   "bindings": [
+    1,
+    4,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra219",
+   "name": "Wall Dildo",
+   "id": "sharedassets1.assets:610",
+   "category": "特殊互动",
+   "state": "Wall Dildo",
+   "sha": "a61df3bb431465f2459b8228248e85fd3edcd43091b62f22f157ecd3863d292f",
+   "src": "clips/sharedassets1_610_Wall_Dildo.bin",
+   "bindings": [
+    4,
+    95,
+    137
+   ]
+  },
+  {
+   "slot": "smextra220",
+   "name": "WallDildoPlace",
+   "id": "sharedassets1.assets:611",
+   "category": "特殊互动",
+   "state": "WallDildoPlace",
+   "sha": "61a50fa194b0b1d05ef581913af112ca966f0cadcd6baa58af9858cf31d77f7b",
+   "src": "clips/sharedassets1_611_WallDildoPlace.bin",
+   "bindings": [
+    1,
+    4,
+    95
+   ],
+   "handKeys": [
+    {
+     "time": 0.0,
+     "active": true
+    },
+    {
+     "time": 1.0833333730697632,
+     "active": false
+    },
+    {
+     "time": 2.0,
+     "active": false
+    }
+   ]
+  },
+  {
+   "slot": "smextra221",
+   "name": "WallDildoTake",
+   "id": "sharedassets1.assets:612",
+   "category": "特殊互动",
+   "state": "WallDildoTake",
+   "sha": "2c97551dec47a0b764703a08683c2bbb0f97eb14c7c6d5eb0bc777dc5692bf90",
+   "src": "clips/sharedassets1_612_WallDildoTake.bin",
+   "bindings": [
+    1,
+    4,
+    95
+   ],
+   "handKeys": [
+    {
+     "time": 0.0,
+     "active": false
+    },
+    {
+     "time": 0.01666666753590107,
+     "active": true
+    },
+    {
+     "time": 1.0833333730697632,
+     "active": true
+    },
+    {
+     "time": 1.100000023841858,
+     "active": false
+    },
+    {
+     "time": 2.0,
+     "active": false
+    }
+   ]
+  },
+  {
+   "slot": "smextra222",
+   "name": "jogR45",
+   "id": "sharedassets1.assets:613",
+   "category": "行走与跑动",
+   "state": "First Person",
+   "sha": "e6b43a38db9d583ce852243e6aae30c12a01e17b0c88485851ef480c642e8718",
+   "src": "clips/sharedassets1_613_jogR45.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra223",
+   "name": "jogL45",
+   "id": "sharedassets1.assets:614",
+   "category": "行走与跑动",
+   "state": "First Person",
+   "sha": "42f57b60e43fdb7c17040a826b3953a6da57d4bd8dae73315a3412f1dfb02404",
+   "src": "clips/sharedassets1_614_jogL45.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra224",
+   "name": "walkRelaxedBack",
+   "id": "sharedassets1.assets:615",
+   "category": "行走与跑动",
+   "state": "walkRelaxedBack",
+   "sha": "a1d667abcb739feaf5a906487935241b2fd790b7fa88784dacf3e0c5f8e89635",
+   "src": "clips/sharedassets1_615_walkRelaxedBack.bin",
+   "bindings": [
+    4,
+    95
+   ]
+  },
+  {
+   "slot": "smextra225",
+   "name": "Walk_Lfoot",
+   "id": "sharedassets1.assets:616",
+   "category": "行走与跑动",
+   "state": "Walk_Lfoot",
+   "sha": "575dd4948a09dcc369ac5a9bae5a9d7c94103c5dd20c0358af9837d821401e57",
+   "src": "clips/sharedassets1_616_Walk_Lfoot.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra226",
+   "name": "Walk_LeanL",
+   "id": "sharedassets1.assets:617",
+   "category": "行走与跑动",
+   "state": "Walk_LeanL",
+   "sha": "30940f7c1634fdaaba6d5b32bf1fc12f0388fc1566edba8ee037244c60421d24",
+   "src": "clips/sharedassets1_617_Walk_LeanL.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra227",
+   "name": "Walk_N_Land",
+   "id": "sharedassets1.assets:618",
+   "category": "跳跃与落地",
+   "state": "JumpLand",
+   "sha": "1cec98ef7976aa9606a3ac18030865436e96680f4537d21821ecf2c568a11594",
+   "src": "clips/sharedassets1_618_Walk_N_Land.bin",
+   "bindings": [
+    95
+   ]
+  },
+  {
+   "slot": "smextra228",
+   "name": "JumpStart",
+   "id": "sharedassets1.assets:619",
+   "category": "跳跃与落地",
+   "state": "JumpStart",
+   "sha": "70873a46d33316d60fac97c33f027381f93e286b54b9a627dcb12272d3df5ff6",
+   "src": "clips/sharedassets1_619_JumpStart.bin",
+   "bindings": [
+    95
+   ]
+  }
+ ]
+}

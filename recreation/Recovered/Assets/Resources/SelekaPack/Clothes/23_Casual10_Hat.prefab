@@ -1,0 +1,189 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2316122194879505745
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8981674092959144802}
+  - component: {fileID: 2571257652820152959}
+  - component: {fileID: 1739207378927262728}
+  m_Layer: 0
+  m_Name: 23_Casual10_Hat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8981674092959144802
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2316122194879505745}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &2571257652820152959
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2316122194879505745}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 00fbd41d5f0a3754382775ed63ed9fa4, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &1739207378927262728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2316122194879505745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: Casual10 / Casual10_Hat #23
+  packName: "Seleka-san \xB7 NPC"
+  setName: Casual10
+  partName: Casual10_Hat
+  partType: 7
+  garmentMesh: {fileID: 4300000, guid: db497c026010696468d344effae21867, type: 2}
+  coverage: 4a000000440400004a040000490c0000491000004714000048140000491400004418000045180000461800004718000045e00f0045e40f0046e40f0045e80f0046e80f0045ec0f0046ec0f0047ec0f0047f00f0048f00f0048f40f0049f40f0049f80f004afc0f004a00100044041000490410004a0410004408100049081000490c10004810100049101000481410004418100045181000461810004718100045dc1f0046dc1f0045e01f0046e01f0045e41f0046e41f0046e81f0045ec1f0046ec1f0046f01f0047f01f0048f01f0048f41f0049f41f0049f81f0044fc1f0049fc1f004afc1f004900200044042000490420004408200049082000490c200048102000491020004414200045142000461420004714200048142000441820004618200045e02f0045e42f0045e82f0046e82f0045ec2f0046ec2f0045f02f0046f02f0047f02f0048f42f0048f82f0049f82f0049fc2f004400300049003000490430004808300049083000480c3000490c30004610300047103000481030004414300045143000461430004714300045e03f0044e43f0045e43f0044e83f0045e83f0044ec3f0045ec3f0044f03f0045f03f0046f03f0046f43f0047f43f0048f43f0048f83f0044fc3f0048fc3f0044004000470040004800400044044000470440004804400044084000460840004708400048084000440c4000450c4000460c4000470c40004410400045104000461040004710400044e84f0044ec4f0045ec4f0044f04f0045f04f0044f44f0045f44f0046f44f0047f44f0044f84f0045f84f0046f84f0047f84f0047fc4f0048fc4f00440050004500500046005000470050004404500045045000460450004704500044085000450850004608500045f85f0044fc5f0045fc5f0046fc5f0047fc5f004400b03f4500b03f4600b03f4700b03f4404b03f4504b03f4604b03f4704b03f4408b03f4508b03f4608b03f4708b03f440cb03f450cb03f44f8bf3f45f8bf3f46f8bf3f44fcbf3f45fcbf3f46fcbf3f47fcbf3f4400c03f4700c03f4800c03f4404c03f4704c03f4804c03f4708c03f4808c03f440cc03f450cc03f460cc03f470cc03f480cc03f4410c03f4510c03f4610c03f4710c03f44eccf3f44f0cf3f45f0cf3f44f4cf3f45f4cf3f46f4cf3f47f4cf3f45f8cf3f46f8cf3f47f8cf3f44fccf3f48fccf3f4400d03f4800d03f4900d03f4904d03f4408d03f4908d03f480cd03f490cd03f4810d03f4414d03f4514d03f4614d03f4714d03f44e4df3f44e8df3f44ecdf3f45ecdf3f44f0df3f45f0df3f46f0df3f47f4df3f48f4df3f48f8df3f49f8df3f44fcdf3f49fcdf3f4400e03f4900e03f4904e03f4908e03f490ce03f4810e03f4910e03f4414e03f4714e03f4814e03f4418e03f4518e03f4618e03f44e0ef3f44e4ef3f45e4ef3f44e8ef3f45e8ef3f46e8ef3f44ecef3f45ecef3f46ecef3f46f0ef3f47f0ef3f48f4ef3f49f8ef3f49fcef3f4400f03f4a00f03f4904f03f4a04f03f4408f03f4908f03f490cf03f4910f03f4714f03f4814f03f4914f03f4318f03f4418f03f4518f03f4618f03f4718f03f45e0ff3f44e4ff3f45e4ff3f45e8ff3f46e8ff3f45ecff3f46ecff3f47ecff3f47f0ff3f48f0ff3f48f4ff3f49f8ff3f44fcff3f49fcff3f4afcff3f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs: []

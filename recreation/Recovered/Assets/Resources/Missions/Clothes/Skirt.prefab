@@ -1,0 +1,198 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3278434373033949358
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1496898505691591438}
+  - component: {fileID: 5157313651299495460}
+  - component: {fileID: 5832726549300649975}
+  m_Layer: 0
+  m_Name: Skirt
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1496898505691591438
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3278434373033949358}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &5157313651299495460
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3278434373033949358}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: f5701d0b0d27ad3498f2ac53a64ecaf4, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &5832726549300649975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3278434373033949358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: Skirt
+  packName: Secret Missions
+  setName: Eyo
+  partName: "\u767E\u8936\u88D9"
+  partType: 2
+  garmentMesh: {fileID: 4300000, guid: 35dedf83c2c4b7647b49654f31544fe3, type: 2}
+  coverage: 310000002f04000030040000310400002e0800002f0800002c0c00002d0c00002e0c00002a1000002b1000002c1000002714000028140000291400002a1400002518000026180000271800002ce80f0030e80f0031e80f0024ec0f0025ec0f0026ec0f0027ec0f0028ec0f0029ec0f002aec0f002bec0f002cec0f002dec0f002eec0f002fec0f0030ec0f0031ec0f002f04100030041000310410002e0810002f0810002c0c10002d0c10002a1010002b1010002c1010002714100028141000291410002a14100025181000261810002718100030e81f0031e81f0024ec1f0025ec1f0026ec1f0027ec1f0028ec1f0029ec1f002aec1f002bec1f002cec1f002dec1f002eec1f002fec1f0030ec1f0031ec1f002f04200030042000310420002d0820002e0820002f0820002c0c20002d0c20002b1020002c1020002714200028142000291420002a14200025182000261820002718200024ec2f0025ec2f0026ec2f0027ec2f0028ec2f0029ec2f002aec2f002bec2f002cec2f002dec2f002eec2f002fec2f0030ec2f0031ec2f0030003000310030002f04300030043000310430002d0830002e0830002f0830002c0c30002d0c30002b1030002c103000261430002714300028143000291430002a1430002b14300025183000261830002718300024ec3f0025ec3f0026ec3f0027ec3f0028ec3f0029ec3f002aec3f002bec3f002cec3f002dec3f002eec3f002fec3f0030ec3f0031ec3f002df03f002ef03f002ff03f0030f03f0031f03f002f00400030004000310040002e0440002f044000300440002d0840002e0840002c0c40002d0c40002b1040002c104000261440002714400028144000291440002a144000251840002618400024ec4f0025ec4f0026ec4f0027ec4f0028ec4f0029ec4f002aec4f002bec4f0028f04f002af04f002bf04f002cf04f002df04f002ef04f002ff04f0030f04f0031f04f002ff44f0030f44f0031f44f0031f84f0030fc4f0031fc4f002e0050002f005000300050002d0450002e0450002f0450002c0850002d0850002b0c50002c0c500028105000291050002a1050002b10500025145000261450002714500028145000291450002518500024ec5f0025ec5f0026ec5f0026f05f0027f05f0028f05f0029f05f002af05f002bf05f002cf05f002df05f002ef05f002ff05f002df45f002ef45f002ff45f0030f45f0031f45f002ff85f0030f85f0031f85f002ffc5f0030fc5f0031fc5f002d0060002e0060002c0460002d0460002e0460002b0860002c086000290c60002a0c60002b0c60002610600027106000281060002910600025146000261460002714600024f06f0025f06f0026f06f0027f06f0028f06f0029f06f002af06f002bf06f002cf06f0029f46f002af46f002bf46f002cf46f002df46f002ef46f002cf86f002df86f002ef86f002ff86f002dfc6f002efc6f002ffc6f002b0070002c0070002d0070002a0470002b0470002c047000290870002a0870002b087000280c7000290c70002a0c700025107000261070002710700028107000251470002614700024f07f0025f07f0026f07f0027f07f0024f47f0025f47f0026f47f0027f47f0028f47f0029f47f002af47f002bf47f0029f87f002af87f002bf87f002cf87f002df87f002bfc7f002cfc7f002dfc7f0028008000290080002a0080002b008000290480002a0480002b0480002708800028088000290880002a088000260c8000270c8000280c8000251080002610800024f48f0025f48f0026f48f0027f48f0028f48f0026f88f0027f88f0028f88f0029f88f002af88f0028fc8f0029fc8f002afc8f002bfc8f0026009000270090002800900029009000260490002704900028049000250890002608900027089000240c9000250c9000260c9000270c90002510900024f49f0024f89f0025f89f0026f89f0027f89f0024fc9f0025fc9f0026fc9f0027fc9f0028fc9f002400a0002500a0002404a0002504a0002604a0002408a0002508a00024fcaf0025fcaf002400603f2500603f2600603f2404603f2504603f2604603f2408603f2508603f2608603f240c603f24f86f3f25fc6f3f2600703f2700703f2800703f2900703f2604703f2704703f2804703f2508703f2608703f2708703f2808703f240c703f250c703f260c703f24f87f3f25f87f3f26f87f3f27f87f3f24fc7f3f25fc7f3f26fc7f3f27fc7f3f28fc7f3f2900803f2a00803f2b00803f2904803f2a04803f2708803f2808803f2908803f2a08803f260c803f270c803f280c803f2510803f2610803f24f48f3f25f48f3f26f48f3f27f48f3f28f48f3f26f88f3f27f88f3f28f88f3f29f88f3f2af88f3f27fc8f3f28fc8f3f29fc8f3f2afc8f3f2bfc8f3f2b00903f2c00903f2d00903f2a04903f2b04903f2c04903f2908903f2a08903f2b08903f280c903f290c903f2a0c903f2510903f2610903f2710903f2810903f2514903f2614903f24f09f3f25f09f3f26f09f3f24f49f3f25f49f3f26f49f3f27f49f3f28f49f3f29f49f3f2af49f3f2bf49f3f2cf49f3f29f89f3f2af89f3f2bf89f3f2cf89f3f2df89f3f2bfc9f3f2cfc9f3f2dfc9f3f2d00a03f2e00a03f2c04a03f2d04a03f2e04a03f2b08a03f2c08a03f290ca03f2a0ca03f2b0ca03f2710a03f2810a03f2910a03f2514a03f2614a03f24f0af3f25f0af3f26f0af3f27f0af3f28f0af3f29f0af3f2af0af3f2bf0af3f27f4af3f28f4af3f29f4af3f2af4af3f2bf4af3f2cf4af3f2df4af3f2ef4af3f2df8af3f2ef8af3f2ff8af3f2dfcaf3f2efcaf3f2ffcaf3f2e00b03f2f00b03f2d04b03f2e04b03f2c08b03f2d08b03f2b0cb03f2c0cb03f2910b03f2a10b03f2b10b03f2514b03f2614b03f2714b03f2814b03f2914b03f2518b03f24ecbf3f25f0bf3f26f0bf3f27f0bf3f28f0bf3f29f0bf3f2af0bf3f2bf0bf3f2cf0bf3f2df0bf3f2ef0bf3f2ff0bf3f2df4bf3f2ef4bf3f2ff4bf3f30f4bf3f31f4bf3f2ff8bf3f30f8bf3f31f8bf3f2ffcbf3f30fcbf3f2f00c03f3000c03f3100c03f2e04c03f2f04c03f3004c03f2d08c03f2e08c03f2c0cc03f2d0cc03f2a10c03f2b10c03f2c10c03f2614c03f2714c03f2814c03f2914c03f2a14c03f2518c03f2618c03f24eccf3f25eccf3f26eccf3f27eccf3f28eccf3f29eccf3f2aeccf3f27f0cf3f28f0cf3f29f0cf3f2af0cf3f2bf0cf3f2cf0cf3f2df0cf3f2ef0cf3f2ff0cf3f30f0cf3f31f0cf3f2ff4cf3f30f4cf3f31f4cf3f31f8cf3f30fccf3f31fccf3f3000d03f3100d03f2f04d03f3004d03f3104d03f2d08d03f2e08d03f2f08d03f2c0cd03f2d0cd03f2b10d03f2c10d03f2714d03f2814d03f2914d03f2a14d03f2b14d03f2518d03f2618d03f24ecdf3f25ecdf3f26ecdf3f27ecdf3f28ecdf3f29ecdf3f2aecdf3f2becdf3f2cecdf3f2decdf3f2eecdf3f2fecdf3f30ecdf3f31ecdf3f2cf0df3f2df0df3f2ef0df3f2ff0df3f30f0df3f31f0df3f2f04e03f3004e03f3104e03f2d08e03f2e08e03f2f08e03f2c0ce03f2d0ce03f2b10e03f2c10e03f2714e03f2814e03f2914e03f2a14e03f2518e03f2618e03f2718e03f24ecef3f25ecef3f26ecef3f27ecef3f28ecef3f29ecef3f2aecef3f2becef3f2cecef3f2decef3f2eecef3f2fecef3f30ecef3f31ecef3f2f04f03f3004f03f3104f03f2e08f03f2f08f03f2c0cf03f2d0cf03f2e0cf03f2a10f03f2b10f03f2c10f03f2714f03f2814f03f2914f03f2a14f03f2518f03f2618f03f2718f03f30e8ff3f31e8ff3f24ecff3f25ecff3f26ecff3f27ecff3f28ecff3f29ecff3f2aecff3f2becff3f2cecff3f2decff3f2eecff3f2fecff3f30ecff3f31ecff3f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs:
+  - Stocking
+  - Waist_corset
+  - Breast_big
+  - Shrink_Spine 1
+  - Shrink_Spine 2
+  - Shrink_Hips
+  - Shrink_UpperLeg
+  - BigHip
+  - AddSenaniku

@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "key": "m00",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "短发 · 默认",
+      "parts": [
+        "sakura_bob_A"
+      ],
+      "shop": "本体 · Sakura_bob_hair_typeA_Selestia · 原价 10",
+      "gate": "仅在预览中试穿，不读取购买状态。"
+    },
+    {
+      "key": "m03",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "侧鲍勃",
+      "parts": [
+        "front.L",
+        "front_A",
+        "front_B",
+        "front_C",
+        "back",
+        "base"
+      ],
+      "shop": "本体 · SIDEBOB_hair_MANUKA · 原价 50",
+      "gate": "仅在预览中试穿，不读取购买状态。"
+    },
+    {
+      "key": "m09",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "围巾发型",
+      "parts": [
+        "hair"
+      ],
+      "shop": "本体 · Selestia_fuyu_mafu_girls · 原价 50",
+      "gate": "仅在预览中试穿，不读取购买状态。"
+    },
+    {
+      "key": "m12",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "职场发型",
+      "parts": [
+        "hair"
+      ],
+      "shop": "本体 · InvertedHair_maya · 原价 50",
+      "gate": "仅在预览中试穿，不读取购买状态。"
+    },
+    {
+      "key": "m15",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "长发",
+      "parts": [
+        "hair",
+        "hair_back"
+      ],
+      "shop": "本体 · ShuHair_manuka · 原价 50",
+      "gate": "仅在预览中试穿，不读取购买状态。"
+    }
+  ]
+}

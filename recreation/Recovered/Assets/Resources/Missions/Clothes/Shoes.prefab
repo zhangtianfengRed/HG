@@ -1,0 +1,195 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3171057659519036466
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8527018777698737367}
+  - component: {fileID: 6310588208673019958}
+  - component: {fileID: 3700355639492757569}
+  m_Layer: 0
+  m_Name: Shoes
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8527018777698737367
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3171057659519036466}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &6310588208673019958
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3171057659519036466}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 34085461f4f25c84fb01e8daaa089026, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &3700355639492757569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3171057659519036466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: Shoes
+  packName: Secret Missions
+  setName: Eyo
+  partName: "\u8FD0\u52A8\u978B"
+  partType: 5
+  garmentMesh: {fileID: 4300000, guid: f6b9b6d74f29e1c46858459d126bd681, type: 2}
+  coverage: 0100100002001000030010000400100005001000010410000204100003041000040410000108100002081000030810000408100002e41f0003e41f0002e81f0003e81f0004e81f0002ec1f0003ec1f0004ec1f0002f01f0003f01f0004f01f0001f41f0002f41f0003f41f0004f41f0001f81f0002f81f0003f81f0004f81f0001fc1f0002fc1f0003fc1f0004fc1f000100200002002000040020000500200001042000040420000108200002082000030820000408200005082000010c2000020c2000030c2000040c200002e02f0003e02f0001e42f0002e42f0003e42f0004e42f0001e82f0002e82f0003e82f0004e82f0001ec2f0002ec2f0003ec2f0004ec2f0001f02f0002f02f0004f02f0005f02f0001f42f0002f42f0004f42f0005f42f0001f82f0004f82f0005f82f0006f82f0001fc2f0004fc2f0005fc2f0006fc2f000100300004003000050030000104300004043000010830000408300005083000010c3000020c3000030c3000040c3000050c300002e03f0003e03f0001e43f0002e43f0003e43f0004e43f0001e83f0003e83f0004e83f0001ec3f0004ec3f0001f03f0004f03f0005f03f0001f43f0005f43f0001f83f0005f83f0006f83f0001fc3f0005fc3f0006fc3f00010040000400400001044000040440000108400002084000030840000408400005084000010c4000020c4000030c4000040c400002e04f0003e04f0001e44f0002e44f0003e44f0004e44f0001e84f0003e84f0004e84f0001ec4f0003ec4f0004ec4f0001f04f0004f04f0005f04f0001f44f0004f44f0005f44f0001f84f0005f84f0006f84f0001fc4f0005fc4f0006fc4f000100500002005000030050000400500005005000060050000104500002045000030450000404500005045000010850000208500003085000040850000508500002e45f0003e45f0001e85f0002e85f0003e85f0004e85f0001ec5f0002ec5f0003ec5f0004ec5f0001f05f0002f05f0003f05f0004f05f0001f45f0002f45f0003f45f0004f45f0005f45f0001f85f0002f85f0003f85f0004f85f0005f85f0001fc5f0002fc5f0003fc5f0004fc5f0005fc5f0006fc5f0001e86f0001ec6f0002ec6f0002f06f0003f06f0002f46f0003f46f0002f86f0001e8af3f01ecaf3f02ecaf3f02f0af3f03f0af3f02f4af3f03f4af3f02f8af3f0100b03f0200b03f0300b03f0400b03f0500b03f0600b03f0104b03f0204b03f0304b03f0404b03f0504b03f0108b03f0208b03f0308b03f0408b03f0508b03f02e4bf3f03e4bf3f01e8bf3f02e8bf3f03e8bf3f04e8bf3f01ecbf3f02ecbf3f03ecbf3f04ecbf3f01f0bf3f02f0bf3f03f0bf3f04f0bf3f01f4bf3f02f4bf3f03f4bf3f04f4bf3f05f4bf3f01f8bf3f02f8bf3f03f8bf3f04f8bf3f05f8bf3f01fcbf3f02fcbf3f03fcbf3f04fcbf3f05fcbf3f06fcbf3f0100c03f0400c03f0104c03f0404c03f0108c03f0208c03f0308c03f0408c03f0508c03f010cc03f020cc03f030cc03f040cc03f02e0cf3f03e0cf3f01e4cf3f02e4cf3f03e4cf3f04e4cf3f01e8cf3f03e8cf3f04e8cf3f01eccf3f03eccf3f04eccf3f01f0cf3f04f0cf3f05f0cf3f01f4cf3f04f4cf3f05f4cf3f01f8cf3f05f8cf3f06f8cf3f01fccf3f05fccf3f06fccf3f0100d03f0400d03f0500d03f0104d03f0404d03f0108d03f0408d03f0508d03f010cd03f020cd03f030cd03f040cd03f050cd03f02e0df3f03e0df3f01e4df3f02e4df3f03e4df3f04e4df3f01e8df3f03e8df3f04e8df3f01ecdf3f04ecdf3f01f0df3f04f0df3f05f0df3f01f4df3f05f4df3f01f8df3f05f8df3f06f8df3f01fcdf3f05fcdf3f06fcdf3f0100e03f0200e03f0400e03f0500e03f0104e03f0404e03f0108e03f0208e03f0308e03f0408e03f0508e03f010ce03f020ce03f030ce03f040ce03f02e0ef3f03e0ef3f01e4ef3f02e4ef3f03e4ef3f04e4ef3f01e8ef3f02e8ef3f03e8ef3f04e8ef3f01ecef3f02ecef3f03ecef3f04ecef3f01f0ef3f02f0ef3f04f0ef3f05f0ef3f01f4ef3f02f4ef3f04f4ef3f05f4ef3f01f8ef3f04f8ef3f05f8ef3f06f8ef3f01fcef3f04fcef3f05fcef3f06fcef3f0100f03f0200f03f0300f03f0400f03f0500f03f0104f03f0204f03f0304f03f0404f03f0108f03f0208f03f0308f03f0408f03f02e4ff3f03e4ff3f02e8ff3f03e8ff3f04e8ff3f02ecff3f03ecff3f04ecff3f02f0ff3f03f0ff3f04f0ff3f01f4ff3f02f4ff3f03f4ff3f04f4ff3f01f8ff3f02f8ff3f03f8ff3f04f8ff3f01fcff3f02fcff3f03fcff3f04fcff3f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs:
+  - Foot_hill
+  - Toenail_long
+  - Toenail_long_sharp
+  - Shrink_Ankle
+  - Shrink_Foot
+  - Shrink_Toe

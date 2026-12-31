@@ -1,0 +1,194 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1495771699979646111
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4658020896893050738}
+  - component: {fileID: 1661221455807823086}
+  - component: {fileID: 3063835800467941312}
+  m_Layer: 0
+  m_Name: 52_Base_underwear
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4658020896893050738
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1495771699979646111}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &1661221455807823086
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1495771699979646111}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 0abdecced52a3524094f3823d47100c2, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &3063835800467941312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1495771699979646111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: Goth3 / Base_underwear #52
+  packName: "Seleka-san \xB7 NPC"
+  setName: Goth3
+  partName: Base_underwear
+  partType: 8
+  garmentMesh: {fileID: 4300000, guid: eb34496c238028244a15b653d79ec2c5, type: 2}
+  coverage: 23000000230400002404000024080000240c0000250c00002b0c000025100000261000002710000028100000291000002a1000002b100000281400002914000027ec0f0028ec0f0024f00f0025f00f0026f00f0024f40f0023f80f0024f80f0023fc0f0024081000240c1000250c1000241010002510100026101000291010002a1010002b1010002614100027141000281410002914100027ec1f0028ec1f0024f01f0025f01f0026f01f0024f41f0024f81f00251020002b10200025142000261420002714200028142000291420002a1420002b14200025ec2f0027ec2f0028ec2f0024f02f0025f02f0026f02f0028f02f002b103000261430002714300028143000291430002a14300025ec3f0026ec3f0027ec3f0025f03f0026f03f0027f03f0028f03f0029f03f002a1040002b1040002614400027144000281440002a14400026ec4f0025f04f0026f04f0027f04f0028f04f0029f04f002710500028105000291050002a1050002b10500027145000281450002914500026f05f0027f05f0028f05f0029f05f002a086000280c6000290c60002a0c600027106000281060002910600027f06f0028f06f0029f06f0027f46f0028f46f0029f46f00290070002a007000290470002a04700028087000290870002a087000280c7000290c70002a0c700027f47f0028f47f0029f47f0027f87f0028f87f0029f87f0029fc7f002afc7f00280080002804800028f88f0028fc8f0029fc8f002800803f2900803f2804803f28fc8f3f2900903f2a00903f2804903f2904903f2a04903f2708903f2808903f2908903f2a08903f270c903f280c903f290c903f28f49f3f29f49f3f28f89f3f29f89f3f2af89f3f28fc9f3f29fc9f3f2afc9f3f2b08a03f280ca03f2a0ca03f2b0ca03f2610a03f2710a03f2810a03f2910a03f27f0af3f28f0af3f29f0af3f27f4af3f28f4af3f29f4af3f2b0cb03f2610b03f2710b03f2810b03f2a10b03f2614b03f2714b03f2814b03f2914b03f27f0bf3f28f0bf3f29f0bf3f2b10c03f2514c03f2614c03f2714c03f2814c03f2914c03f2a14c03f26eccf3f26f0cf3f27f0cf3f28f0cf3f29f0cf3f2510d03f2b10d03f2514d03f2614d03f2714d03f2814d03f2914d03f2a14d03f25ecdf3f26ecdf3f27ecdf3f28ecdf3f29ecdf3f25f0df3f26f0df3f27f0df3f28f0df3f240ce03f2510e03f2610e03f2b10e03f2614e03f2714e03f2814e03f2914e03f2a14e03f26ecef3f27ecef3f28ecef3f29ecef3f25f0ef3f26f0ef3f2404f03f2408f03f240cf03f250cf03f2510f03f2610f03f2710f03f2a10f03f2b10f03f2714f03f2814f03f2914f03f2a14f03f26ecff3f27ecff3f28ecff3f24f0ff3f25f0ff3f26f0ff3f24f4ff3f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs:
+  - Stocking
+  - Shrink_Spine 2
+  - Shrink_Hips
+  - Shrink_UpperLeg
+  - BigHip

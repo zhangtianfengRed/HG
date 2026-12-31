@@ -1,0 +1,189 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6026749998014534939
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7492892832609475148}
+  - component: {fileID: 4801374712018647902}
+  - component: {fileID: 1748439355422723434}
+  m_Layer: 0
+  m_Name: 55_dancer_headset
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7492892832609475148
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6026749998014534939}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &4801374712018647902
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6026749998014534939}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: c119533ad3465684f9af1d56d9c5e22f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &1748439355422723434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6026749998014534939}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: Dancer2 / dancer_headset #55
+  packName: "Seleka-san \xB7 NPC"
+  setName: Dancer2
+  partName: dancer_headset
+  partType: 7
+  garmentMesh: {fileID: 4300000, guid: 91e464dabcbb24142a5371c1f4d24b5a, type: 2}
+  coverage: 4a0000004b0000004a0400004b0400004a0800004b0800004a0010004b0010004a0410004b0410004a0810004b0810004a0020004b0020004a0420004b0420004a0820004b0820004a003000490430004a043000490830004a0830004000400041004000420040004300400044004000490040004a004000400440004104400042044000430440004404400048044000490440004a0440004b0440004108400042084000430840004408400048084000490840004a0840004b08400042f84f0043f84f0041fc4f0042fc4f0043fc4f0044fc4f0040005000410050004200500043005000440050004500500046005000470050004800500049005000400450004104500042045000430450004404500045045000460450004704500048045000490450004a0450004b04500041085000420850004308500044085000460850004708500048085000490850004a0850004b08500042f85f0043f85f0041fc5f0042fc5f0043fc5f0044fc5f0041006000420060004300600044006000450060004600600047006000480060004104600042046000430460004404600045046000460460004704600048046000490460004a0460004b0460004108600042086000430860004408600045086000460860004708600048086000490860004a0860004b08600041fc6f0042fc6f0043fc6f0044fc6f004a0470004a0870004a00903f4b00903f4a04903f4b04903f4100a03f4200a03f4300a03f4400a03f4500a03f4600a03f4700a03f4800a03f4900a03f4a00a03f4b00a03f4104a03f4204a03f4304a03f4404a03f4504a03f4604a03f4704a03f4804a03f4904a03f4a04a03f4b04a03f41f8af3f42f8af3f43f8af3f44f8af3f41fcaf3f42fcaf3f43fcaf3f44fcaf3f45fcaf3f46fcaf3f47fcaf3f48fcaf3f4000b03f4100b03f4200b03f4300b03f4400b03f4500b03f4600b03f4700b03f4800b03f4900b03f4a00b03f4b00b03f4104b03f4204b03f4304b03f4404b03f4704b03f4804b03f4904b03f4a04b03f4b04b03f4208b03f4308b03f41f8bf3f42f8bf3f43f8bf3f44f8bf3f40fcbf3f41fcbf3f42fcbf3f43fcbf3f44fcbf3f45fcbf3f46fcbf3f47fcbf3f48fcbf3f49fcbf3f4000c03f4100c03f4200c03f4300c03f4400c03f4900c03f4a00c03f4b00c03f4104c03f4204c03f4304c03f4404c03f4904c03f4a04c03f4b04c03f4208c03f4308c03f4a08c03f41f8cf3f42f8cf3f43f8cf3f44f8cf3f40fccf3f41fccf3f42fccf3f43fccf3f44fccf3f49fccf3f4afccf3f4a00d03f4904d03f4a04d03f4a08d03f4afcdf3f4a00e03f4b00e03f4a04e03f4b04e03f4a08e03f4b08e03f4a00f03f4b00f03f4a04f03f4b04f03f4a08f03f4b08f03f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs: []

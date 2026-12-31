@@ -1,0 +1,195 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2586221626153236291
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 629937324088335184}
+  - component: {fileID: 2502399810868172197}
+  - component: {fileID: 4860128542297319181}
+  m_Layer: 0
+  m_Name: 01_School_Shoes
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &629937324088335184
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2586221626153236291}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &2502399810868172197
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2586221626153236291}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: e994d6e7d27513946a87c3336c181ee0, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &4860128542297319181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2586221626153236291}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: Prefab_Character4 / School_Shoes #1
+  packName: "Seleka-san \xB7 NPC"
+  setName: Prefab_Character4
+  partName: School_Shoes
+  partType: 5
+  garmentMesh: {fileID: 4300000, guid: 1041a1d3a5c676e4288fdda6acd3fa3b, type: 2}
+  coverage: 010000000004000001040000020400000304000000080000010800000208000003080000010c000000e40f0001e40f0002e40f0000e80f0001e80f0002e80f0000ec0f0001ec0f0002ec0f0000f00f0001f00f0002f00f0000f40f0001f40f0002f40f0000f80f0001f80f0000001000010010000200100003001000040010000500100006001000000410000404100005041000060410000008100003081000040810000508100006081000000c1000010c1000020c1000030c1000040c1000050c1000060c100000e41f0001e41f0000e81f0001e81f0002e81f0000ec1f0001ec1f0002ec1f0003ec1f0000f01f0001f01f0002f01f0003f01f0000f41f0001f41f0002f41f0003f41f0000f81f0001f81f0002f81f0003f81f0004f81f0000fc1f0001fc1f0002fc1f0003fc1f0004fc1f0005fc1f0000002000060020000004200000082000000c2000010c2000020c2000030c2000040c2000050c2000060c200000102000011020000210200000e02f0001e02f0000e42f0001e42f0002e42f0000e82f0002e82f0003e82f0000ec2f0003ec2f0000f02f0003f02f0000f42f0003f42f0004f42f0000f82f0004f82f0005f82f0000fc2f0004fc2f0005fc2f0006fc2f0007fc2f00000030000004300000083000000c3000010c3000020c3000030c3000040c3000050c3000060c300000e03f0001e03f0002e03f0000e43f0001e43f0002e43f0003e43f0000e83f0003e83f0000ec3f0003ec3f0004ec3f0000f03f0003f03f0004f03f0000f43f0004f43f0005f43f0000f83f0004f83f0005f83f0006f83f0000fc3f0005fc3f0006fc3f0007fc3f00000040000100400006004000000440000104400002044000040440000604400000084000010840000208400003084000040840000508400006084000000c4000010c4000020c4000030c4000050c4000060c400002e04f0000e44f0001e44f0002e44f0003e44f0000e84f0002e84f0003e84f0000ec4f0001ec4f0002ec4f0000f04f0002f04f0003f04f0004f04f0000f44f0004f44f0000f84f0004f84f0005f84f0000fc4f0001fc4f0005fc4f0006fc4f0007fc4f00010050000200500003005000040050000500500006005000020450000304500004045000050450000604500000e45f0001e45f0000e85f0001e85f0002e85f0000ec5f0001ec5f0000f05f0001f05f0002f05f0003f05f0000f45f0001f45f0003f45f0004f45f0000f85f0001f85f0002f85f0003f85f0004f85f0005f85f0000fc5f0001fc5f0002fc5f0003fc5f0004fc5f0005fc5f0006fc5f0001f06f0002f46f0002f8af3f0100b03f0200b03f0300b03f0400b03f0500b03f0600b03f0104b03f0204b03f0304b03f0404b03f0504b03f0604b03f0208b03f0308b03f0508b03f00e8bf3f01e8bf3f00ecbf3f01ecbf3f00f0bf3f01f0bf3f00f4bf3f01f4bf3f02f4bf3f03f4bf3f04f4bf3f00f8bf3f01f8bf3f02f8bf3f03f8bf3f04f8bf3f01fcbf3f02fcbf3f03fcbf3f04fcbf3f05fcbf3f0000c03f0100c03f0600c03f0004c03f0104c03f0604c03f0008c03f0108c03f0208c03f0308c03f0408c03f0508c03f0608c03f000cc03f010cc03f020cc03f030cc03f040cc03f00e0cf3f00e4cf3f01e4cf3f02e4cf3f00e8cf3f01e8cf3f02e8cf3f00eccf3f01eccf3f00f0cf3f01f0cf3f00f4cf3f02f4cf3f03f4cf3f04f4cf3f00f8cf3f04f8cf3f05f8cf3f00fccf3f01fccf3f05fccf3f06fccf3f0000d03f0004d03f0008d03f0608d03f000cd03f010cd03f020cd03f030cd03f040cd03f050cd03f060cd03f00e0df3f01e0df3f00e4df3f01e4df3f02e4df3f00e8df3f02e8df3f00ecdf3f01ecdf3f02ecdf3f00f0df3f02f0df3f03f0df3f00f4df3f04f4df3f05f4df3f00f8df3f05f8df3f06f8df3f00fcdf3f06fcdf3f0000e03f0600e03f0004e03f0008e03f0408e03f0508e03f0608e03f000ce03f010ce03f020ce03f030ce03f040ce03f050ce03f060ce03f00e0ef3f01e0ef3f02e0ef3f00e4ef3f02e4ef3f00e8ef3f02e8ef3f00ecef3f02ecef3f03ecef3f00f0ef3f03f0ef3f04f0ef3f00f4ef3f03f4ef3f04f4ef3f00f8ef3f04f8ef3f05f8ef3f06f8ef3f00fcef3f05fcef3f06fcef3f0000f03f0100f03f0200f03f0300f03f0400f03f0500f03f0600f03f0004f03f0104f03f0204f03f0304f03f0404f03f0504f03f0604f03f0008f03f0108f03f0208f03f0308f03f0408f03f0508f03f0608f03f000cf03f010cf03f020cf03f030cf03f00e0ff3f01e0ff3f02e0ff3f00e4ff3f01e4ff3f02e4ff3f00e8ff3f02e8ff3f00ecff3f02ecff3f00f0ff3f02f0ff3f03f0ff3f00f4ff3f02f4ff3f03f4ff3f04f4ff3f00f8ff3f01f8ff3f02f8ff3f03f8ff3f04f8ff3f05f8ff3f00fcff3f01fcff3f02fcff3f03fcff3f04fcff3f05fcff3f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs:
+  - Foot_hill
+  - Toenail_long
+  - Toenail_long_sharp
+  - Shrink_Ankle
+  - Shrink_Foot
+  - Shrink_Toe

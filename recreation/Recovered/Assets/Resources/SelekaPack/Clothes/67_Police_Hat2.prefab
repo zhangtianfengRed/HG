@@ -1,0 +1,189 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &251815990911812874
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5926864879384069491}
+  - component: {fileID: 4751225073477158058}
+  - component: {fileID: 5888792254912458882}
+  m_Layer: 0
+  m_Name: 67_Police_Hat2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5926864879384069491
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251815990911812874}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &4751225073477158058
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251815990911812874}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2b406df7b662a47469f8996f38ec3fd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 0}
+  m_Bones: []
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!114 &5888792254912458882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251815990911812874}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6da134d60bb4fe7ac6631cb555df2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  label: Police2 / Police_Hat2 #67
+  packName: "Seleka-san \xB7 NPC"
+  setName: Police2
+  partName: Police_Hat2
+  partType: 7
+  garmentMesh: {fileID: 4300000, guid: f7cdfe2f1feb7c948adc87751613b83e, type: 2}
+  coverage: 4a0000004a0400004a0800004a0c00004a100000491400004a140000431800004418000045180000461800004718000048180000431c0000441c0000451c00004520000044e80f0045e80f0046e80f0046ec0f0047ec0f0048ec0f0049f00f004af00f004af40f004af80f004afc0f004a0010004a0410004a0810004a0c10004a101000491410004a14100043181000441810004518100046181000471810004818100049181000431c1000441c1000451c100044e81f0045e81f0045ec1f0046ec1f0047ec1f0048ec1f0048f01f0049f01f004af01f004af41f004af81f004bf81f004afc1f004a0020004a0420004a0820004a0c20004a1020004714200048142000491420004a142000431820004418200045182000461820004718200048182000431c2000441c2000451c2000461c200044e82f0045e82f0046e82f0044ec2f0045ec2f0046ec2f0047ec2f0048ec2f0048f02f0049f02f004af02f0049f42f004af42f004af82f004bf82f004afc2f004a0030004a0430004a0830004a0c300048103000491030004a10300044143000451430004614300047143000481430004914300043183000441830004518300046183000441c3000451c3000461c300045e83f0046e83f0044ec3f0045ec3f0046ec3f0045f03f0046f03f0047f03f0048f03f0049f03f0048f43f0049f43f004af43f0049f83f004af83f004afc3f00490040004a004000490440004a044000490840004a084000470c4000480c4000490c40004a0c400044104000461040004710400048104000491040004314400044144000451440004614400047144000441840004518400046184000461c400044ec4f0045ec4f0046ec4f0047ec4f0044f04f0045f04f0046f04f0045f44f0046f44f0047f44f0048f44f0047f84f0048f84f0049f84f004af84f0049fc4f004afc4f00470050004800500049005000460450004704500048045000490450004508500046085000470850004808500049085000440c5000450c5000460c5000470c5000480c5000490c50004310500044105000451050004610500043145000441450004514500046145000451850004618500044f05f0045f05f0046f05f0047f05f0044f45f0045f45f0046f45f0044f85f0045f85f0046f85f0047f85f0044fc5f0045fc5f0046fc5f0047fc5f0048fc5f0049fc5f00440060004500600046006000440460004504600046046000440860004508600046086000440c6000450c6000460c600044106000451060004610600044f46f0045f46f0046f46f0047f46f0044f86f0045f86f0046f86f0047f86f0044fc6f0045fc6f0046fc6f004600700045047000460470004608700046fc7f004500903f4600903f4404903f4504903f4604903f4508903f4608903f46fc9f3f4400a03f4500a03f4600a03f4404a03f4504a03f4604a03f4704a03f4408a03f4508a03f4608a03f430ca03f440ca03f450ca03f460ca03f4410a03f4510a03f4610a03f4614a03f45f4af3f46f4af3f47f4af3f44f8af3f45f8af3f46f8af3f44fcaf3f45fcaf3f46fcaf3f4700b03f4800b03f4900b03f4704b03f4804b03f4904b03f4708b03f4808b03f4908b03f440cb03f450cb03f460cb03f470cb03f480cb03f490cb03f4310b03f4410b03f4510b03f4610b03f4710b03f4314b03f4414b03f4514b03f4614b03f4518b03f4618b03f44f0bf3f45f0bf3f46f0bf3f47f0bf3f44f4bf3f45f4bf3f46f4bf3f44f8bf3f45f8bf3f46f8bf3f47f8bf3f48f8bf3f45fcbf3f46fcbf3f47fcbf3f48fcbf3f49fcbf3f4900c03f4a00c03f4904c03f4a04c03f4908c03f4a08c03f490cc03f4a0cc03f4410c03f4510c03f4610c03f4710c03f4810c03f4910c03f4314c03f4414c03f4514c03f4614c03f4714c03f4318c03f4418c03f4518c03f4618c03f44eccf3f45eccf3f46eccf3f47eccf3f44f0cf3f45f0cf3f46f0cf3f45f4cf3f46f4cf3f47f4cf3f48f4cf3f49f4cf3f48f8cf3f49f8cf3f4af8cf3f49fccf3f4afccf3f4a00d03f4a04d03f4a08d03f4a0cd03f4810d03f4910d03f4a10d03f4414d03f4514d03f4614d03f4714d03f4814d03f4914d03f4318d03f4418d03f4518d03f4618d03f4718d03f441cd03f451cd03f461cd03f45e8df3f46e8df3f47e8df3f44ecdf3f45ecdf3f46ecdf3f45f0df3f46f0df3f47f0df3f48f0df3f48f4df3f49f4df3f4af4df3f49f8df3f4af8df3f4afcdf3f4a00e03f4a04e03f4a08e03f4a0ce03f4910e03f4a10e03f4714e03f4814e03f4914e03f4318e03f4418e03f4518e03f4618e03f4718e03f4818e03f431ce03f441ce03f451ce03f44e8ef3f45e8ef3f46e8ef3f44ecef3f45ecef3f46ecef3f47ecef3f48f0ef3f49f0ef3f49f4ef3f4af4ef3f4af8ef3f4bf8ef3f4afcef3f4a00f03f4a04f03f4a08f03f4a0cf03f4a10f03f4814f03f4914f03f4a14f03f4318f03f4418f03f4518f03f4618f03f4718f03f4818f03f431cf03f441cf03f451cf03f4520f03f44e8ff3f45e8ff3f46e8ff3f45ecff3f46ecff3f47ecff3f48ecff3f48f0ff3f49f0ff3f4af0ff3f4af4ff3f4af8ff3f4bf8ff3f4afcff3f
+  fitRevision: 2
+  bones:
+  - Hips
+  - Spine
+  - Chest
+  - Neck
+  - Head
+  - LeftEye
+  - RightEye
+  - Selestia_hair_root
+  - Cheek_root_L
+  - Cheek_L
+  - Cheek_L_end
+  - Cheek_root_R
+  - Cheek_R
+  - Cheek_R_end
+  - Tang
+  - Tang.001
+  - Tang.001_end
+  - Shoulder_L
+  - UpperArm_L
+  - LowerArm_L
+  - Hand_L
+  - ThumbProximal_L
+  - ThumbIntermediate_L
+  - ThumbDistal_L
+  - IndexProximal_L
+  - IndexIntermediate_L
+  - IndexDistal_L
+  - MiddleProximal_L
+  - MiddleIntermediate_L
+  - MiddleDistal_L
+  - RingProximal_L
+  - RingIntermediate_L
+  - RingDistal_L
+  - LittleProximal_L
+  - LittleIntermediate_L
+  - LittleDistal_L
+  - LowerArm_twist_L
+  - UpperArm_twist_L
+  - Shoulder_R
+  - UpperArm_R
+  - LowerArm_R
+  - Hand_R
+  - ThumbProximal_R
+  - ThumbIntermediate_R
+  - ThumbDistal_R
+  - IndexProximal_R
+  - IndexIntermediate_R
+  - IndexDistal_R
+  - MiddleProximal_R
+  - MiddleIntermediate_R
+  - MiddleDistal_R
+  - RingProximal_R
+  - RingIntermediate_R
+  - RingDistal_R
+  - LittleProximal_R
+  - LittleIntermediate_R
+  - LittleDistal_R
+  - LowerArm_twist_R
+  - UpperArm_twist_R
+  - Breast_L
+  - Breast_L.001
+  - Breast_L.001_end
+  - Breast_R
+  - Breast_R.001
+  - Breast_R.001_end
+  - UpperLeg_L
+  - LowerLeg_L
+  - Foot_L
+  - Toe_L
+  - UpperLeg_R
+  - LowerLeg_R
+  - Foot_R
+  - Toe_R
+  - Butt_L
+  - Butt_L_end
+  - Butt_R
+  - Butt_R_end
+  - Saccu_Skirt_root
+  bodyVertexCount: 18601
+  morphs: []

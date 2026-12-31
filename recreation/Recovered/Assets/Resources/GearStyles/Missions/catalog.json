@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "key": "PL144",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "苹果发型",
+      "parts": [
+        "PL144",
+        "PL617",
+        "PL1759",
+        "PL1837",
+        "PL1946"
+      ],
+      "shop": "Secret Missions · Apple Hair",
+      "gate": "原主角节点，共 5 件。未确认独立购买条件。"
+    },
+    {
+      "key": "PL808",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "任务默认发型",
+      "parts": [
+        "PL808"
+      ],
+      "shop": "Secret Missions · level2:808",
+      "gate": "原主角节点，共 1 件。未确认独立购买条件。"
+    },
+    {
+      "key": "PL1206",
+      "group": "发型",
+      "slot": "Hair",
+      "name": "短发",
+      "parts": [
+        "PL1206",
+        "PL1321"
+      ],
+      "shop": "Secret Missions · Bob Hair",
+      "gate": "原主角节点，共 2 件。未确认独立购买条件。"
+    }
+  ]
+}
