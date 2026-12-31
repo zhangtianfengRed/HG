@@ -1,0 +1,54 @@
+﻿Profile引用,Profile,组件引用,类型,active,字段推定,override,序列化值,payload偏移
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2246,WhiteBalance,1,temperature,1,0.0,8
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2246,WhiteBalance,1,tint,1,0.0,16
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2236,Tonemapping,1,mode,1,0,8
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2272,Vignette,1,intensity,1,0.0,40
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2272,Vignette,1,smoothness,1,0.2,48
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2234,ColorAdjustments,1,postExposure,1,0.0,8
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2234,ColorAdjustments,1,contrast,1,0.0,16
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2234,ColorAdjustments,1,hueShift,1,0.0,44
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2234,ColorAdjustments,1,saturation,1,0.0,52
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2245,Bloom,1,threshold,1,0.9,16
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2245,Bloom,1,intensity,1,0.0,24
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2245,Bloom,1,scatter,1,0.7,32
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2270,DepthOfField,1,mode,1,0,8
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2270,DepthOfField,1,focusDistance,1,10.0,48
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2271,ChromaticAberration,1,intensity,1,0.0,8
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2235,FilmGrain,1,type,1,0,8
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2235,FilmGrain,1,intensity,1,0.0,16
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2235,FilmGrain,1,response,1,0.8,24
+globalgamemanagers.assets:2249,DefaultVolumeProfile,globalgamemanagers.assets:2274,LensDistortion,1,intensity,1,0.0,8
+globalgamemanagers.assets:2252,SampleSceneProfile,globalgamemanagers.assets:2260,Tonemapping,1,mode,1,1,8
+globalgamemanagers.assets:2252,SampleSceneProfile,globalgamemanagers.assets:2224,Bloom,1,threshold,1,1.0,16
+globalgamemanagers.assets:2252,SampleSceneProfile,globalgamemanagers.assets:2224,Bloom,1,intensity,1,0.25,24
+globalgamemanagers.assets:2252,SampleSceneProfile,globalgamemanagers.assets:2224,Bloom,1,scatter,1,0.5,32
+globalgamemanagers.assets:2252,SampleSceneProfile,globalgamemanagers.assets:2240,Vignette,1,intensity,1,0.2,40
+globalgamemanagers.assets:2252,SampleSceneProfile,globalgamemanagers.assets:2240,Vignette,1,smoothness,0,0.2,48
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:262,Tonemapping,1,mode,1,1,8
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:257,Bloom,1,threshold,1,1.0,16
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:257,Bloom,1,intensity,1,0.8,24
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:257,Bloom,1,scatter,1,0.72,32
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:261,DepthOfField,1,mode,1,2,8
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:261,DepthOfField,1,focusDistance,1,3.0,48
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:259,ChromaticAberration,1,intensity,1,0.06,8
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:252,LensDistortion,1,intensity,1,0.0,8
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:253,ColorAdjustments,1,postExposure,1,0.0,8
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:253,ColorAdjustments,1,contrast,1,10.0,16
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:253,ColorAdjustments,1,hueShift,1,0.0,44
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:253,ColorAdjustments,1,saturation,1,6.0,52
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:263,WhiteBalance,1,temperature,1,0.0,8
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:263,WhiteBalance,1,tint,1,0.0,16
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:258,Vignette,1,intensity,1,0.3,40
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:258,Vignette,1,smoothness,1,0.42,48
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:260,FilmGrain,1,type,1,0,8
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:260,FilmGrain,1,intensity,1,0.16,16
+sharedassets0.assets:254,HomeSelectLook,sharedassets0.assets:260,FilmGrain,1,response,1,0.8,24
+sharedassets2.assets:493,Day_Global Volume Profile,sharedassets2.assets:490,Vignette,1,intensity,1,0.365,40
+sharedassets2.assets:493,Day_Global Volume Profile,sharedassets2.assets:490,Vignette,1,smoothness,0,0.2,48
+sharedassets2.assets:493,Day_Global Volume Profile,sharedassets2.assets:489,ColorAdjustments,1,postExposure,1,0.64,8
+sharedassets2.assets:493,Day_Global Volume Profile,sharedassets2.assets:489,ColorAdjustments,1,contrast,1,6.2,16
+sharedassets2.assets:493,Day_Global Volume Profile,sharedassets2.assets:489,ColorAdjustments,1,hueShift,0,0.0,44
+sharedassets2.assets:493,Day_Global Volume Profile,sharedassets2.assets:489,ColorAdjustments,1,saturation,1,13.3,52
+sharedassets2.assets:493,Day_Global Volume Profile,sharedassets2.assets:495,Tonemapping,1,mode,1,2,8
+sharedassets2.assets:493,Day_Global Volume Profile,sharedassets2.assets:494,WhiteBalance,1,temperature,1,-8.2,8
+sharedassets2.assets:493,Day_Global Volume Profile,sharedassets2.assets:494,WhiteBalance,1,tint,1,0.0,16

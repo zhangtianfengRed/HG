@@ -1,0 +1,528 @@
+{
+ "DefaultVolumeProfile": [
+  {
+   "key": "globalgamemanagers.assets:2219",
+   "type": "LiftGammaGain",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2265",
+   "type": "ColorLookup",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2261",
+   "type": "ScreenSpaceLensFlare",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2262",
+   "type": "ShadowsMidtonesHighlights",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2246",
+   "type": "WhiteBalance",
+   "active": 1,
+   "parameters": {
+    "temperature": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 8
+    },
+    "tint": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 16
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2221",
+   "type": "SplitToning",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2236",
+   "type": "Tonemapping",
+   "active": 1,
+   "parameters": {
+    "mode": {
+     "override": 1,
+     "value": 0,
+     "offset": 8
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2272",
+   "type": "Vignette",
+   "active": 1,
+   "parameters": {
+    "intensity": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 40
+    },
+    "smoothness": {
+     "override": 1,
+     "value": 0.2,
+     "offset": 48
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2264",
+   "type": "ColorCurves",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2277",
+   "type": "ChannelMixer",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2234",
+   "type": "ColorAdjustments",
+   "active": 1,
+   "parameters": {
+    "postExposure": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 8
+    },
+    "contrast": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 16
+    },
+    "hueShift": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 44
+    },
+    "saturation": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 52
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2245",
+   "type": "Bloom",
+   "active": 1,
+   "parameters": {
+    "threshold": {
+     "override": 1,
+     "value": 0.9,
+     "offset": 16
+    },
+    "intensity": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 24
+    },
+    "scatter": {
+     "override": 1,
+     "value": 0.7,
+     "offset": 32
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2270",
+   "type": "DepthOfField",
+   "active": 1,
+   "parameters": {
+    "mode": {
+     "override": 1,
+     "value": 0,
+     "offset": 8
+    },
+    "focusDistance": {
+     "override": 1,
+     "value": 10.0,
+     "offset": 48
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2226",
+   "type": "MotionBlur",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2271",
+   "type": "ChromaticAberration",
+   "active": 1,
+   "parameters": {
+    "intensity": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 8
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2238",
+   "type": "PaniniProjection",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2235",
+   "type": "FilmGrain",
+   "active": 1,
+   "parameters": {
+    "type": {
+     "override": 1,
+     "value": 0,
+     "offset": 8
+    },
+    "intensity": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 16
+    },
+    "response": {
+     "override": 1,
+     "value": 0.8,
+     "offset": 24
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2274",
+   "type": "LensDistortion",
+   "active": 1,
+   "parameters": {
+    "intensity": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 8
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2244",
+   "type": "ProbeVolumesOptions",
+   "active": 1,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2225",
+   "type": "WorldToonLook",
+   "active": 1,
+   "parameters": {}
+  }
+ ],
+ "SampleSceneProfile": [
+  {
+   "key": "globalgamemanagers.assets:2260",
+   "type": "Tonemapping",
+   "active": 1,
+   "parameters": {
+    "mode": {
+     "override": 1,
+     "value": 1,
+     "offset": 8
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2224",
+   "type": "Bloom",
+   "active": 1,
+   "parameters": {
+    "threshold": {
+     "override": 1,
+     "value": 1.0,
+     "offset": 16
+    },
+    "intensity": {
+     "override": 1,
+     "value": 0.25,
+     "offset": 24
+    },
+    "scatter": {
+     "override": 1,
+     "value": 0.5,
+     "offset": 32
+    }
+   }
+  },
+  {
+   "key": "globalgamemanagers.assets:2273",
+   "type": "MotionBlur",
+   "active": 0,
+   "parameters": {}
+  },
+  {
+   "key": "globalgamemanagers.assets:2240",
+   "type": "Vignette",
+   "active": 1,
+   "parameters": {
+    "intensity": {
+     "override": 1,
+     "value": 0.2,
+     "offset": 40
+    },
+    "smoothness": {
+     "override": 0,
+     "value": 0.2,
+     "offset": 48
+    }
+   }
+  }
+ ],
+ "HomeSelectLook": [
+  {
+   "key": "sharedassets0.assets:262",
+   "type": "Tonemapping",
+   "active": 1,
+   "parameters": {
+    "mode": {
+     "override": 1,
+     "value": 1,
+     "offset": 8
+    }
+   }
+  },
+  {
+   "key": "sharedassets0.assets:257",
+   "type": "Bloom",
+   "active": 1,
+   "parameters": {
+    "threshold": {
+     "override": 1,
+     "value": 1.0,
+     "offset": 16
+    },
+    "intensity": {
+     "override": 1,
+     "value": 0.8,
+     "offset": 24
+    },
+    "scatter": {
+     "override": 1,
+     "value": 0.72,
+     "offset": 32
+    }
+   }
+  },
+  {
+   "key": "sharedassets0.assets:261",
+   "type": "DepthOfField",
+   "active": 1,
+   "parameters": {
+    "mode": {
+     "override": 1,
+     "value": 2,
+     "offset": 8
+    },
+    "focusDistance": {
+     "override": 1,
+     "value": 3.0,
+     "offset": 48
+    }
+   }
+  },
+  {
+   "key": "sharedassets0.assets:259",
+   "type": "ChromaticAberration",
+   "active": 1,
+   "parameters": {
+    "intensity": {
+     "override": 1,
+     "value": 0.06,
+     "offset": 8
+    }
+   }
+  },
+  {
+   "key": "sharedassets0.assets:252",
+   "type": "LensDistortion",
+   "active": 1,
+   "parameters": {
+    "intensity": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 8
+    }
+   }
+  },
+  {
+   "key": "sharedassets0.assets:253",
+   "type": "ColorAdjustments",
+   "active": 1,
+   "parameters": {
+    "postExposure": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 8
+    },
+    "contrast": {
+     "override": 1,
+     "value": 10.0,
+     "offset": 16
+    },
+    "hueShift": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 44
+    },
+    "saturation": {
+     "override": 1,
+     "value": 6.0,
+     "offset": 52
+    }
+   }
+  },
+  {
+   "key": "sharedassets0.assets:263",
+   "type": "WhiteBalance",
+   "active": 1,
+   "parameters": {
+    "temperature": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 8
+    },
+    "tint": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 16
+    }
+   }
+  },
+  {
+   "key": "sharedassets0.assets:258",
+   "type": "Vignette",
+   "active": 1,
+   "parameters": {
+    "intensity": {
+     "override": 1,
+     "value": 0.3,
+     "offset": 40
+    },
+    "smoothness": {
+     "override": 1,
+     "value": 0.42,
+     "offset": 48
+    }
+   }
+  },
+  {
+   "key": "sharedassets0.assets:260",
+   "type": "FilmGrain",
+   "active": 1,
+   "parameters": {
+    "type": {
+     "override": 1,
+     "value": 0,
+     "offset": 8
+    },
+    "intensity": {
+     "override": 1,
+     "value": 0.16,
+     "offset": 16
+    },
+    "response": {
+     "override": 1,
+     "value": 0.8,
+     "offset": 24
+    }
+   }
+  }
+ ],
+ "Day_Global Volume Profile": [
+  {
+   "key": "sharedassets2.assets:490",
+   "type": "Vignette",
+   "active": 1,
+   "parameters": {
+    "intensity": {
+     "override": 1,
+     "value": 0.365,
+     "offset": 40
+    },
+    "smoothness": {
+     "override": 0,
+     "value": 0.2,
+     "offset": 48
+    }
+   }
+  },
+  {
+   "key": "sharedassets2.assets:489",
+   "type": "ColorAdjustments",
+   "active": 1,
+   "parameters": {
+    "postExposure": {
+     "override": 1,
+     "value": 0.64,
+     "offset": 8
+    },
+    "contrast": {
+     "override": 1,
+     "value": 6.2,
+     "offset": 16
+    },
+    "hueShift": {
+     "override": 0,
+     "value": 0.0,
+     "offset": 44
+    },
+    "saturation": {
+     "override": 1,
+     "value": 13.3,
+     "offset": 52
+    }
+   }
+  },
+  {
+   "key": "sharedassets2.assets:495",
+   "type": "Tonemapping",
+   "active": 1,
+   "parameters": {
+    "mode": {
+     "override": 1,
+     "value": 2,
+     "offset": 8
+    }
+   }
+  },
+  {
+   "key": "sharedassets2.assets:494",
+   "type": "WhiteBalance",
+   "active": 1,
+   "parameters": {
+    "temperature": {
+     "override": 1,
+     "value": -8.2,
+     "offset": 8
+    },
+    "tint": {
+     "override": 1,
+     "value": 0.0,
+     "offset": 16
+    }
+   }
+  },
+  {
+   "key": "sharedassets2.assets:491",
+   "type": "LiftGammaGain",
+   "active": 1,
+   "parameters": {}
+  }
+ ]
+}

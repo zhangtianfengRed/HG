@@ -59,3 +59,5 @@ Thumbs.db
 /validation/**/__pycache__/
 /validation/BindProbe/Assets/
 /validation/BindProbe/Packages/
+/validation/**/*before*/
+/validation/**/*.cs

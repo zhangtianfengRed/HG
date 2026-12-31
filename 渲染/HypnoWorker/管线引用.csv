@@ -1,0 +1,12 @@
+﻿源,名称,目标,名称,payload引用偏移,目标首字节
+globalgamemanagers.assets:2250,PC_RPAsset,globalgamemanagers.assets:2251,PC_Renderer,28,0
+globalgamemanagers.assets:2250,PC_RPAsset,globalgamemanagers.assets:2252,SampleSceneProfile,356,4
+globalgamemanagers.assets:2250,PC_RPAsset,globalgamemanagers.assets:2254,WorldRenderer,40,0
+globalgamemanagers.assets:2251,PC_Renderer,globalgamemanagers.assets:2275,ScreenSpaceAmbientOcclusion,112,1
+globalgamemanagers.assets:2254,WorldRenderer,globalgamemanagers.assets:2237,WorldLook,112,1
+globalgamemanagers.assets:2254,WorldRenderer,globalgamemanagers.assets:2259,WorldOutline,124,0
+globalgamemanagers.assets:2254,WorldRenderer,globalgamemanagers.assets:2263,WorldGrade,136,0
+globalgamemanagers.assets:2259,WorldOutline,globalgamemanagers.assets:4,Outline,16,
+globalgamemanagers.assets:2263,WorldGrade,globalgamemanagers.assets:3,Grade,16,
+level2:26568,Volume,sharedassets2.assets:493,Day_Global Volume Profile,16,5
+resources.assets:194384,VolumetricLightsDepthRenderer,resources.assets:194385,NewVolumetricLightsTranslucentShadowMapFeature,112,1
